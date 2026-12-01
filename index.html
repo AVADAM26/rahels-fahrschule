@@ -875,7 +875,7 @@ a.draht:hover .pfeil{ transform:translateX(4px); color:var(--blau-hell); }
       <ul class="plaketten">
         <li class="plakette"><span class="pl-label">Kategorie</span><span class="pl-wert">B</span></li>
         <li class="plakette"><span class="pl-label">Getriebe</span><span class="pl-wert">Automat</span></li>
-        <li class="plakette"><span class="pl-label">Lektion</span><span class="pl-wert leer">folgt</span></li>
+        <li class="plakette"><span class="pl-label">Lektion</span><span class="pl-wert">45 Min.</span></li>
       </ul>
 
       <h3 class="klappen-kopf">Rund um die Fahrstunden</h3>
@@ -1087,9 +1087,14 @@ a.draht:hover .pfeil{ transform:translateX(4px); color:var(--blau-hell); }
            bzw. die Anzahl Lektionen in den Titel, sonst ist der Preis nicht
            vergleichbar. -->
       <dl class="preise">
+        <!-- Preise von Rahel über Dani, 1.12.2026 -->
         <div class="preis">
-          <dt>Fahrlektion</dt>
-          <dd><span class="offen">folgt</span></dd>
+          <dt>Einzellektion, 45 Minuten</dt>
+          <dd class="zahl">CHF 90.00</dd>
+        </div>
+        <div class="preis">
+          <dt>Doppellektion, 90 Minuten</dt>
+          <dd class="zahl">CHF 180.00</dd>
         </div>
         <div class="preis">
           <dt>Mehrfachabo</dt>
@@ -1097,7 +1102,8 @@ a.draht:hover .pfeil{ transform:translateX(4px); color:var(--blau-hell); }
         </div>
         <div class="preis">
           <dt>Verkehrskunde&nbsp;VKU</dt>
-          <dd><span class="offen">folgt</span></dd>
+          <!-- Preis der Verkehrsschule Oberbaselbiet (vku-entwurf/daten/kurse.json). Ändert er dort, hier nachziehen. -->
+          <dd class="zahl">CHF 190.00</dd>
         </div>
         <div class="preis">
           <dt>Prüfungsfahrt mit meinem Auto</dt>

@@ -14,7 +14,7 @@ Die Seite nutzt Cal.com (Gratis-Plan). Cal.com schaut in Rahels Apple-Kalender (
 3. **Apple-Kalender in Cal.com verbinden.** In Cal.com unter Einstellungen, Kalender, „Kalender hinzufügen“, „Apple Calendar“ installieren, Apple-ID und das App-Passwort eingeben.
 4. **Kalender wählen.** Festlegen, welche Kalender auf Konflikte geprüft werden (alle, in denen Rahel Termine hat) und in welchen Kalender neue Buchungen kommen (zum Beispiel einen eigenen Kalender „Fahrschule“).
 5. **Verfügbarkeit einstellen.** Wochentage und Zeiten, an denen Fahrstunden möglich sind.
-6. **Terminarten anlegen**, zum Beispiel Fahrlektion und Doppellektion. Dauer und Preis gibt Rahel vor. Pro Terminart einstellen:
+6. **Terminarten anlegen:** Einzellektion 45 Minuten (CHF 90.00) und Doppellektion 90 Minuten (CHF 180.00), Angaben von Rahel, 1.12.2026. Pro Terminart einstellen:
    - Pufferzeit vor und nach dem Termin (Fahrt zum Treffpunkt).
    - Mindestvorlauf (zum Beispiel 24 Stunden).
    - **Bestätigung erforderlich: EIN** (Entscheid Rahel, 1.12.2026). Rahel bestätigt jede Buchung kurz per Mail oder in der App, der Zeitraum ist aber sofort blockiert, niemand sonst kann ihn buchen.

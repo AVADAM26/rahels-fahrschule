@@ -4,6 +4,9 @@ Was wann geändert wurde, neueste Einträge oben.
 
 ## 1. Dezember 2026
 
+**Preise und Dauer einer Lektion** · Dani mit Claude
+Einzellektion 45 Min. CHF 90.00 und Doppellektion 90 Min. CHF 180.00 (Rahel), VKU CHF 190.00 (Verkehrsschule). Plakette „Lektion“ auf 45 Min., Terminarten in `BUCHUNG.md`. Domain-Stand in `CLAUDE.md`.
+
 **Rahmen um „Weniger“ entfernt** · Dani mit Claude
 Der gestrichelte Kasten kam von einer doppelt belegten Klasse „offen“ (gleich wie die folgt-Felder). Zustand heisst jetzt „ist-offen“.
 

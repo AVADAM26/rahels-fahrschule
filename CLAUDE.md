@@ -25,6 +25,11 @@ Eigene Webseite für Rahel Schaffner, Fahrlehrerin in Gelterkinden BL (Kategorie
 - **Fotos:** Bis Adrian am 20.12.2026 fotografiert, ist das Fahrschulauto der Platzhalter im Hero (`bilder/auto-*.webp`, aus dem VKU-Projekt). Danach Rahel mit dem Auto.
 - **Logo:** Rahels echtes Logo (Vektor-PDF von Rahel, 1.12.2026, in `logo/`). Auf der Seite einmal als SVG-Symbol `#rf-logo` oben im HTML, verwendet im Kopf, im Hero und im Fuss. Schreibschrift und Rand passen sich an: dunkel weisse Schrift wie auf dem Auto, hell schwarze Schrift wie auf Rahels Bild. Farben des Logos (Grau, Blau `#3871C1`) nicht verändern. Auf allen Geräten ist das kleine Logo oben unsichtbar, bis man am grossen Logo vorbeigescrollt hat, dann blendet es mit dem Scrollen mit ein: Start, sobald die Oberkante des grossen Logos unter der Kopfzeile verschwindet, kurz vor Schluss rund 90 %, voll, wenn das grosse Logo ganz dahinter ist. Das grosse Logo im Hero ist zugleich die Hauptüberschrift (h1), einen Titel „Fahren lernen. Bei Rahel.“ gibt es nicht mehr (Dani: das Logo sagt alles). Menü in der Kopfzeile mit viel Luft zwischen den Punkten.
 
+## Preise und Domain
+
+- Einzellektion 45 Minuten CHF 90.00, Doppellektion 90 Minuten CHF 180.00 (Rahel, 1.12.2026). VKU CHF 190.00 wie auf der Seite der Verkehrsschule, dort nachschauen, wenn er ändert.
+- Domain: Rahel besitzt `rahels-fahrschule.ch` (hosttech, seit 2022), möchte aber lieber `rahelsfahrschule.ch` ohne Bindestrich. Die schien am 1.12.2026 frei, Dani klärt mit Rahel.
+
 ## Texte aus Sicht 2027
 
 Die Seite geht erst 2027 online. Darum alle Texte so schreiben, als wäre es nie anders gewesen: kein „seit 2027“, kein „neu“, kein „gilt ab“, keine alten Regeln (Dani, 1.12.2026). Gleiche Regel wie bei der Verkehrsschule.
