@@ -4,6 +4,9 @@ Was wann geändert wurde, neueste Einträge oben.
 
 ## 1. Dezember 2026
 
+**Danis Text bei Theorie** · Dani mit Claude
+Einleitung Theorie durch Danis Text ersetzt. Korrigiert: „Du“ klein, „Lokal“ zu „Lokale“. „Hier geht es zu den Lokalen.“ springt zu den drei Lokal-Links weiter unten.
+
 **Danis Text im ersten Abschnitt** · Dani mit Claude
 Rahels Formulartext ersetzt durch Danis Text in zwei Absätzen. Einzige Korrektur: „Dir“ klein, wie überall per du.
 
