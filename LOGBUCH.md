@@ -4,6 +4,9 @@ Was wann geändert wurde, neueste Einträge oben.
 
 ## 1. Dezember 2026
 
+**„Alle 7 Schritte“ in der Mitte, dazu „Weniger“** · Dani mit Claude
+Knopf mittig und blau. Nach dem Aufklappen steht er unten als „Weniger“ (umrandet, Pfeil nach oben), klappt wieder zu und scrollt zurück zum Anfang des Abschnitts.
+
 **Weg zum Führerausweis zugeklappt** · Dani mit Claude
 Der Weg ist bis in Schritt 2 sichtbar und läuft dort weich aus, darunter der Knopf „Alle 7 Schritte“, der den Rest sanft aufklappt. Handy und Computer. Alle Schritte bleiben im HTML.
 
