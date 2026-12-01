@@ -4,6 +4,9 @@ Was wann geändert wurde, neueste Einträge oben.
 
 ## 1. Dezember 2026
 
+**Logo oben blendet mit dem Scrollen ein** · Dani mit Claude
+Statt auf einen Schlag läuft die Deckkraft des kleinen Logos mit dem Scrollen mit, von 0 bis 100 %, während das grosse Logo hinter der Kopfzeile verschwindet.
+
 **Hero nur mit Logo, mehr Luft im Menü** · Dani mit Claude
 Titel „Fahren lernen. Bei Rahel.“ entfernt, das grosse Logo ist jetzt die Hauptüberschrift und etwas grösser. Das kleine Logo oben erscheint auch am Computer erst nach dem grossen Logo. Grössere Abstände zwischen den Menüpunkten.
 

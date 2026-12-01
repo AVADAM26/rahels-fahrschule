@@ -218,10 +218,11 @@ p{ margin:0; }
    Logo vorbeigescrollt hat, dann weich (wie bei Garden Park, Dani 1.12.2026).
    Nur mit JavaScript versteckt, sonst bleibt es einfach stehen. */
 .js .kopf a.marke{
-  opacity:0; visibility:hidden; transform:translateY(-6px);
-  transition:opacity .5s var(--ease), transform .5s var(--ease), visibility .5s;
+  opacity:var(--logo-sicht,0);
+  transform:translateY(calc((1 - var(--logo-sicht,0)) * -6px));
+  visibility:hidden;
 }
-.js .kopf.logo-da a.marke{ opacity:1; visibility:visible; transform:none; }
+.js .kopf.logo-da a.marke{ visibility:visible; }
 @media (prefers-reduced-motion:reduce){ .kopf a.marke{ transition:none !important; } }
 .kopf nav{ display:flex; align-items:center; gap:clamp(1.5rem,2.7vw,2.6rem); }
 .kopf nav a.knopf{ color:#fff; }
@@ -1373,14 +1374,29 @@ a.draht:hover .pfeil{ transform:translateX(4px); color:var(--blau-hell); }
   addEventListener('scroll', gescrollt, {passive:true});
   gescrollt();
 
-  /* --- Kleines Logo oben erst nach dem grossen Logo (Handy/Tablet) --- */
+  /* --- Kleines Logo oben blendet mit dem Scrollen ein ---
+     Start, sobald die Oberkante des grossen Logos unter der Kopfzeile
+     verschwindet. Voll sichtbar, wenn das grosse Logo ganz dahinter ist
+     (Unterkante 15px über der Kopfzeile). Dazwischen weich mitlaufend,
+     kurz vor Schluss rund 90 % (Dani, 1.12.2026). */
   (function(){
     var gross = document.querySelector('.logo-gross');
-    if (!gross || !('IntersectionObserver' in window)){ kopf.classList.add('logo-da'); return; }
-    new IntersectionObserver(function(e){
-      var vorbei = !e[0].isIntersecting && e[0].boundingClientRect.top < 0;
-      kopf.classList.toggle('logo-da', vorbei);
-    }, { rootMargin:'-60px 0px 0px 0px' }).observe(gross);
+    if (!gross){ kopf.style.setProperty('--logo-sicht', 1); kopf.classList.add('logo-da'); return; }
+    var wartet = false;
+    function rechnen(){
+      wartet = false;
+      var kante = kopf.getBoundingClientRect().bottom;
+      var r = gross.getBoundingClientRect();
+      var weg = (kante - r.top) / (r.height + 15);
+      var p = Math.max(0, Math.min(1, weg));
+      p = Math.pow(p, 1.15);              /* gleichmässig, Anfang leicht sanfter */
+      kopf.style.setProperty('--logo-sicht', p.toFixed(3));
+      kopf.classList.toggle('logo-da', p > 0);
+    }
+    function anstossen(){ if (!wartet){ wartet = true; requestAnimationFrame(rechnen); } }
+    addEventListener('scroll', anstossen, { passive:true });
+    addEventListener('resize', anstossen);
+    rechnen();
   })();
 
   /* --- Back-to-Top: zufaelliges Motiv --- */
