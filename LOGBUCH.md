@@ -4,6 +4,9 @@ Was wann geändert wurde, neueste Einträge oben.
 
 ## 1. Dezember 2026
 
+**Fuss-Animation wiederholt sich** · Dani mit Claude
+Verlässt man den Fuss, steht das Auto nach 2 Sekunden wieder an seinem Platz und fährt beim nächsten Erreichen erneut los.
+
 **Fuss: Auto fährt und wird zum Logo** · Dani mit Claude
 Im Fuss steht zuerst nur Rahels Auto. Sobald der Fuss im Bild ist, fährt es nach links, dreht eine Runde genau um das Lenkrad des Logos und zieht eine Spur, dann blendet das Logo ein und die Spur wird zum Lenkrad. Einmal pro Besuch, ohne JavaScript oder mit „Bewegung reduzieren“ steht einfach das Logo da.
 

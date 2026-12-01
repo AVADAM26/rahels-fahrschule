@@ -1600,24 +1600,44 @@ a.draht:hover .pfeil{ transform:translateX(4px); color:var(--blau-hell); }
     }
     /* sanft anfahren, gleichmässig fahren, sanft ankommen */
     function kurve(t){ return t < .5 ? 2 * t * t : 1 - Math.pow(-2 * t + 2, 2) / 2; }
+    var zustand = 'steht';            /* steht, faehrt, fertig */
+    var drin = false, rueckstellen = null;
     function schritt(jetzt){
       if (start === null) start = jetzt;
       var dauer = Math.min(3600, Math.max(2700, laenge / .32));   /* rund 3 Sekunden */
       var t = Math.min(1, (jetzt - start) / dauer);
       setzen(kurve(t));
-      if (t < 1) requestAnimationFrame(schritt);
-      else fuss.classList.add('fahrt-fertig');
+      if (t < 1){ requestAnimationFrame(schritt); return; }
+      fuss.classList.add('fahrt-fertig');
+      zustand = 'fertig';
+      if (!drin) spaeterZurueck();
     }
-    var io = new IntersectionObserver(function(e){
-      if (!e[0].isIntersecting) return;
-      io.disconnect();
+    function losfahren(){
+      if (zustand !== 'steht') return;
+      zustand = 'faehrt'; start = null;
       bauen();
       setTimeout(function(){ requestAnimationFrame(schritt); }, 450);
+    }
+    /* Wer den Fuss verlässt, findet das Auto nach 2 Sekunden wieder parkiert
+       (Dani, 1.12.2026). Kommt man vorher zurück, bleibt das Logo stehen. */
+    function spaeterZurueck(){
+      clearTimeout(rueckstellen);
+      rueckstellen = setTimeout(function(){
+        if (drin || zustand !== 'fertig') return;
+        fuss.classList.remove('fahrt-fertig', 'auf-ring');
+        zustand = 'steht'; start = null;
+        bauen();
+      }, 2000);
+    }
+    var io = new IntersectionObserver(function(e){
+      drin = e[0].isIntersecting;
+      if (drin){ clearTimeout(rueckstellen); losfahren(); }
+      else if (zustand === 'fertig') spaeterZurueck();
     }, { threshold: .6 });
     /* erst bauen, wenn Schriften und Logo stehen, damit das Auto am richtigen Ort parkiert */
     function los(){ bauen(); io.observe(fuss); }
     if (document.fonts && document.fonts.ready) document.fonts.ready.then(los); else los();
-    addEventListener('resize', function(){ if (!fuss.classList.contains('fahrt-fertig') && start === null) bauen(); });
+    addEventListener('resize', function(){ if (zustand === 'steht') bauen(); });
   })();
 
   /* --- Back-to-Top: zufaelliges Motiv --- */
