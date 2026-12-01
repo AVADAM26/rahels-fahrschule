@@ -23,7 +23,7 @@ Eigene Webseite für Rahel Schaffner, Fahrlehrerin in Gelterkinden BL (Kategorie
 - **Hell/Dunkel:** Am Computer und Laptop (ab 1024 px) richtet sich die Seite automatisch nach dem Gerät, ohne Schalter. Auf Handy und Tablet (bis 1023 px) gibt es zusätzlich einen Schalter, die Wahl wird gemerkt. Gilt auch für Impressum und Datenschutz.
 - **Abstände zwischen Knöpfen symmetrisch:** gleicher Abstand waagrecht und senkrecht (`gap` in einer Knopfreihe, nie nur `column-gap`), gleiches Innenpolster links und rechts, auch mit Icon. Bei jeder neuen Knopfgruppe prüfen. (Rahel ist das bei Garden Park aufgefallen.)
 - **Fotos:** Bis Adrian am 20.12.2026 fotografiert, ist das Fahrschulauto der Platzhalter im Hero (`bilder/auto-*.webp`, aus dem VKU-Projekt). Danach Rahel mit dem Auto.
-- **Logo:** Rahel liefert es noch. Bis dahin das nachgebaute Lockup aus Adrians Entwurf (Lenkrad als SVG, Schrift gesetzt).
+- **Logo:** Rahels echtes Logo (Vektor-PDF von Rahel, 1.12.2026, in `logo/`). Auf der Seite einmal als SVG-Symbol `#rf-logo` oben im HTML, verwendet im Kopf, im Hero und im Fuss. Schreibschrift und Rand passen sich an: dunkel weisse Schrift wie auf dem Auto, hell schwarze Schrift wie auf Rahels Bild. Farben des Logos (Grau, Blau `#3871C1`) nicht verändern.
 
 ## Texte aus Sicht 2027
 
@@ -49,6 +49,7 @@ assets/seite.css  Stil der Rechtsseiten
 assets/fonts/     Switzer und Kaushan Script, lokal
 bilder/           Fotos als WebP in mehreren Breiten
 favicon.svg       L-Schild
+logo/             Rahels Logo als Original-PDF
 BUCHUNG.md        Anleitung Cal.com mit Apple-Kalender
 LOGBUCH.md        was wann geändert wurde
 ```

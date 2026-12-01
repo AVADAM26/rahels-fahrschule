@@ -44,4 +44,3 @@ Die Seite ist bewusst aus der Suche genommen, solange sie nicht freigegeben ist.
 - **Buchung.** Cal.com-Konto einrichten (`BUCHUNG.md`). Rahel bestätigt jede Buchung selbst (Entscheid 1.12.2026).
 - **Impressum.** Postadresse, allfällige UID und Rechtsform fehlen, bis entschieden ist, was davon öffentlich stehen soll.
 - **Datenschutz.** Der Hosting-Anbieter ist im Text noch nicht benannt.
-- **Logo.** Rahel liefert es noch. Bis dahin: Lenkrad, Wortmarke und Schreibschrift sind aus den Fotos der Autobeschriftung nachgebaut, das Lenkrad als SVG, die Schrift gesetzt. Taucht die originale Vektordatei des Beschrifters auf, wird das Lockup ersetzt.

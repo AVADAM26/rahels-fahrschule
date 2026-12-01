@@ -4,6 +4,9 @@ Was wann geändert wurde, neueste Einträge oben.
 
 ## 1. Dezember 2026
 
+**Rahels echtes Logo** · Dani mit Claude
+Das nachgebaute Logo aus Adrians Entwurf ersetzt durch Rahels Vektor-Logo (PDF von Rahel). Einmal als SVG-Symbol definiert, im Kopf, im Hero und im Fuss verwendet, passt sich hell/dunkel an. Original-PDF in `logo/`.
+
 **Entscheid Buchung** · Dani
 Rahel bestätigt jede Buchung selbst. In `BUCHUNG.md` und `CLAUDE.md` nachgetragen.
 
