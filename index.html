@@ -583,14 +583,15 @@ select{
   background:linear-gradient(to bottom, color-mix(in srgb, var(--grund) 0%, transparent), var(--grund) 92%);
 }
 .strecke-huelle.geht-auf{ transition:max-height .7s var(--ease); }
-/* Knopf in der Mitte, auffällig blau; offen wird daraus „Weniger“ (Dani). */
+/* Knopf in der Mitte, auffällig blau; offen wird daraus „Weniger“ (Dani).
+   Zustand heisst „ist-offen“, nicht „offen“: das ist die gestrichelte folgt-Pille. */
 .strecke-mehr{ margin-top:.4rem; display:flex; justify-content:center; }
 .strecke-mehr .knopf{ min-width:14rem; }
 .strecke-mehr svg{ width:1.1em; height:1.1em; transition:transform .35s var(--ease); }
-.strecke-mehr.offen{ margin-top:clamp(2rem,4vw,2.6rem); }
-.strecke-mehr.offen .knopf{ background:transparent; color:var(--weiss); border-color:var(--knopf-rand); }
-.strecke-mehr.offen .knopf:hover{ border-color:var(--knopf-rand-hover); background:var(--knopf-hover); }
-.strecke-mehr.offen svg{ transform:rotate(180deg); }
+.strecke-mehr.ist-offen{ margin-top:clamp(2rem,4vw,2.6rem); }
+.strecke-mehr.ist-offen .knopf{ background:transparent; color:var(--weiss); border-color:var(--knopf-rand); }
+.strecke-mehr.ist-offen .knopf:hover{ border-color:var(--knopf-rand-hover); background:var(--knopf-hover); }
+.strecke-mehr.ist-offen svg{ transform:rotate(180deg); }
 @media (prefers-reduced-motion:reduce){ .strecke-huelle.geht-auf{ transition:none; } }
 
 /* ---------- Buchung ---------- */
@@ -1467,7 +1468,7 @@ a.draht:hover .pfeil{ transform:translateX(4px); color:var(--blau-hell); }
       requestAnimationFrame(function(){ huelle.style.maxHeight = huelle.scrollHeight + 'px'; });
       knopf.setAttribute('aria-expanded', 'true');
       text.textContent = 'Weniger';
-      mehr.classList.add('offen');
+      mehr.classList.add('ist-offen');
       setTimeout(function(){ huelle.style.maxHeight = ''; huelle.classList.remove('geht-auf'); laeuft = false; }, 750);
     }
     function zu(){
@@ -1483,7 +1484,7 @@ a.draht:hover .pfeil{ transform:translateX(4px); color:var(--blau-hell); }
       });
       knopf.setAttribute('aria-expanded', 'false');
       text.textContent = 'Alle 7 Schritte';
-      mehr.classList.remove('offen');
+      mehr.classList.remove('ist-offen');
       setTimeout(function(){
         huelle.classList.add('zu'); huelle.style.maxHeight = ''; huelle.classList.remove('geht-auf');
         laeuft = false; hoehe();

@@ -4,6 +4,9 @@ Was wann geändert wurde, neueste Einträge oben.
 
 ## 1. Dezember 2026
 
+**Rahmen um „Weniger“ entfernt** · Dani mit Claude
+Der gestrichelte Kasten kam von einer doppelt belegten Klasse „offen“ (gleich wie die folgt-Felder). Zustand heisst jetzt „ist-offen“.
+
 **„Alle 7 Schritte“ in der Mitte, dazu „Weniger“** · Dani mit Claude
 Knopf mittig und blau. Nach dem Aufklappen steht er unten als „Weniger“ (umrandet, Pfeil nach oben), klappt wieder zu und scrollt zurück zum Anfang des Abschnitts.
 
