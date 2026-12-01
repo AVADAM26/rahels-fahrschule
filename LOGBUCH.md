@@ -4,6 +4,9 @@ Was wann geändert wurde, neueste Einträge oben.
 
 ## 1. Dezember 2026
 
+**Fahrstunden-Fragen: was schon bekannt ist** · Dani mit Claude
+„Wo bin ich unterwegs?“ aus Rahels Formular, „Mit welchem Auto fahre ich?“ aus Danis Text. Startort, Zeiten, Absagen und Dauer einer Lektion bleiben „folgt“, bis Rahel sie liefert.
+
 **Fahrstunden: Danis Text, Getriebe Automat** · Dani mit Claude
 Einleitung Fahrstunden durch Danis Text ersetzt (unverändert). Getriebe „Automat“ eingetragen (Rahel fährt nur Automat). Bei Theorie den Satz „Hier geht es zu den Lokalen.“ samt Link wieder entfernt.
 
