@@ -4,6 +4,9 @@ Was wann geändert wurde, neueste Einträge oben.
 
 ## 1. Dezember 2026
 
+**Logo auf dem Auto der Fuss-Animation** · Dani mit Claude
+Statt des kleinen L trägt das gezeichnete Auto jetzt Rahels Logo auf der Tür, wie das echte Auto: zu klein zum Lesen, aber mit Schwarz, Grau, dem blauen L und weisser Schrift.
+
 **Offene Angaben rot, Texte bereinigt** · Dani mit Claude
 Alle „folgt“ rot und fett, Fragen mit offener Antwort im Entwurf aufgeklappt, damit Rahel sie findet. Vor dem Livegang darf kein „folgt“ mehr stehen. Einleitung bei Preise und der Satz „Ich unterrichte neben meinem Beruf …“ entfernt. Text bei Termin buchen durch Danis Text ersetzt („du“ klein).
 
