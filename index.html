@@ -496,6 +496,11 @@ dl{ margin:0; }
    bekommt eine gestrichelte Grundlinie, wie ein Feld, das ausgefuellt
    werden will. */
 .plaketten{ list-style:none; margin:0; padding:0; display:flex; flex-wrap:wrap; gap:.4rem; }
+/* Handy: untereinander, von klein nach gross (Dani, 1.12.2026) */
+@media (max-width:720px){
+  .plaketten{ flex-direction:column; align-items:flex-start; }
+  .pl-kategorie{ order:1; } .pl-lektion{ order:2; } .pl-getriebe{ order:3; }
+}
 .plakette{
   display:inline-flex; align-items:baseline; gap:.55rem;
   border:1px solid var(--linie); border-radius:6px;
@@ -948,9 +953,9 @@ a.draht:hover .pfeil{ transform:translateX(4px); color:var(--blau-hell); }
            Dauer einer Lektion in Minuten. Sobald bekannt, class="leer" beim
            Wert entfernen und den Text ersetzen. -->
       <ul class="plaketten">
-        <li class="plakette"><span class="pl-label">Kategorie</span><span class="pl-wert">B</span></li>
-        <li class="plakette"><span class="pl-label">Getriebe</span><span class="pl-wert">Automat</span></li>
-        <li class="plakette"><span class="pl-label">Lektion</span><span class="pl-wert">45 Min.</span></li>
+        <li class="plakette pl-kategorie"><span class="pl-label">Kategorie</span><span class="pl-wert">B</span></li>
+        <li class="plakette pl-getriebe"><span class="pl-label">Getriebe</span><span class="pl-wert">Automat</span></li>
+        <li class="plakette pl-lektion"><span class="pl-label">Lektion</span><span class="pl-wert">45 Min.</span></li>
       </ul>
 
       <h3 class="klappen-kopf">Rund um die Fahrstunden</h3>

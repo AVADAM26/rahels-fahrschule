@@ -4,6 +4,9 @@ Was wann geändert wurde, neueste Einträge oben.
 
 ## 1. Dezember 2026
 
+**Plaketten auf dem Handy untereinander** · Dani mit Claude
+Kategorie, Lektion, Getriebe auf dem Handy untereinander, von klein nach gross. Am Computer unverändert nebeneinander.
+
 **Autotür-Intro auf der Seite** · Dani mit Claude
 Variante „öffnet von selbst“ mit dem Gruss „Willkommen auf meiner Webseite“ auf der Seite eingebaut, Testseite `tuer-test.html` entfernt. Einmal pro Sitzung, nach gut 2 Sekunden oder sofort bei Klick, Scrollen, Tippen. „Überspringen“ oben rechts. Nicht bei „Bewegung reduzieren“ und nicht, wenn man direkt auf einen Abschnitt springt.
 
