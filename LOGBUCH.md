@@ -4,6 +4,9 @@ Was wann geändert wurde, neueste Einträge oben.
 
 ## 1. Dezember 2026
 
+**Fahrstunden: Danis Text, Getriebe Automat** · Dani mit Claude
+Einleitung Fahrstunden durch Danis Text ersetzt (unverändert). Getriebe „Automat“ eingetragen (Rahel fährt nur Automat). Bei Theorie den Satz „Hier geht es zu den Lokalen.“ samt Link wieder entfernt.
+
 **Danis Text bei Theorie** · Dani mit Claude
 Einleitung Theorie durch Danis Text ersetzt. Korrigiert: „Du“ klein, „Lokal“ zu „Lokale“. „Hier geht es zu den Lokalen.“ springt zu den drei Lokal-Links weiter unten.
 
