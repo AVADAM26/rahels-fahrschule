@@ -575,6 +575,18 @@ select{
 .faq-liste{ margin:0 0 .8rem; padding-left:1.3rem; display:grid; gap:.3rem; }
 .klappe-inhalt p + p{ margin-top:.6rem; }
 
+/* ---------- Weg: zugeklappt mit weichem Auslauf ---------- */
+.strecke-huelle{ position:relative; }
+.strecke-huelle.zu{ max-height:var(--zu-hoehe, 34rem); overflow:hidden; }
+.strecke-huelle.zu::after{
+  content:''; position:absolute; left:0; right:0; bottom:0; height:9rem; pointer-events:none;
+  background:linear-gradient(to bottom, color-mix(in srgb, var(--grund) 0%, transparent), var(--grund) 92%);
+}
+.strecke-huelle.geht-auf{ transition:max-height .7s var(--ease); }
+.strecke-mehr{ margin-top:.4rem; }
+.strecke-mehr svg{ width:1.1em; height:1.1em; }
+@media (prefers-reduced-motion:reduce){ .strecke-huelle.geht-auf{ transition:none; } }
+
 /* ---------- Buchung ---------- */
 .buchung{ background:var(--flaeche); border-radius:var(--kurve); border:1px solid var(--linie); overflow:hidden; }
 .buchung-platz{ display:grid; justify-items:center; gap:.6rem; text-align:center; padding:clamp(2.2rem,6vw,3.5rem) var(--rand); }
@@ -950,6 +962,10 @@ a.draht:hover .pfeil{ transform:translateX(4px); color:var(--blau-hell); }
         <p class="mass still">In sieben Schritten zum Führerausweis. Das Wichtigste auf einen Blick.</p>
       </div>
 
+      <!-- Zugeklappt bis in Schritt 2, weich ausgeblendet, darunter „Alle 7
+           Schritte“ (Dani, 1.12.2026, Handy und Computer). Alle Schritte
+           stehen trotzdem im HTML, für Google. Nur mit JavaScript zu. -->
+      <div class="strecke-huelle" id="strecke-huelle">
       <ol class="strecke">
         <li class="halt">
           <span class="halt-marke" aria-hidden="true">
@@ -1038,6 +1054,13 @@ a.draht:hover .pfeil{ transform:translateX(4px); color:var(--blau-hell); }
         </li>
 
       </ol>
+      </div>
+      <div class="strecke-mehr" id="strecke-mehr" hidden>
+        <button class="knopf knopf-linie" type="button" aria-expanded="false" aria-controls="strecke-huelle">
+          Alle 7 Schritte
+          <svg viewBox="0 0 20 20" fill="none" aria-hidden="true"><path d="m5 8 5 5 5-5" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/></svg>
+        </button>
+      </div>
     </div>
   </section>
 
@@ -1407,6 +1430,40 @@ a.draht:hover .pfeil{ transform:translateX(4px); color:var(--blau-hell); }
     addEventListener('scroll', anstossen, { passive:true });
     addEventListener('resize', anstossen);
     rechnen();
+  })();
+
+  /* --- Weg zum Führerausweis: zuklappen bis in Schritt 2 --- */
+  (function(){
+    var huelle = document.getElementById('strecke-huelle');
+    var mehr = document.getElementById('strecke-mehr');
+    if (!huelle || !mehr) return;
+    var knopf = mehr.querySelector('button');
+    var marke = huelle.querySelectorAll('.halt')[1].querySelector('.leise');
+    function hoehe(){
+      if (!huelle.classList.contains('zu')) return;
+      var oben = huelle.getBoundingClientRect().top;
+      var h = marke.getBoundingClientRect().bottom - oben + 40;
+      huelle.style.setProperty('--zu-hoehe', Math.round(h) + 'px');
+    }
+    huelle.classList.add('zu');
+    mehr.hidden = false;
+    hoehe();
+    addEventListener('resize', hoehe);
+    if (document.fonts && document.fonts.ready) document.fonts.ready.then(hoehe);
+    function auf(){
+      if (!huelle.classList.contains('zu')) return;
+      huelle.style.maxHeight = huelle.style.getPropertyValue('--zu-hoehe') || getComputedStyle(huelle).maxHeight;
+      huelle.classList.add('geht-auf');
+      huelle.classList.remove('zu');
+      requestAnimationFrame(function(){ huelle.style.maxHeight = huelle.scrollHeight + 'px'; });
+      knopf.setAttribute('aria-expanded', 'true');
+      setTimeout(function(){
+        huelle.style.maxHeight = ''; huelle.classList.remove('geht-auf'); mehr.hidden = true;
+      }, 750);
+    }
+    knopf.addEventListener('click', auf);
+    /* Wer mit der Tastatur in den versteckten Teil springt, klappt auf */
+    huelle.addEventListener('focusin', auf);
   })();
 
   /* --- Back-to-Top: zufaelliges Motiv --- */

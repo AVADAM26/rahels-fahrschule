@@ -4,6 +4,9 @@ Was wann geändert wurde, neueste Einträge oben.
 
 ## 1. Dezember 2026
 
+**Weg zum Führerausweis zugeklappt** · Dani mit Claude
+Der Weg ist bis in Schritt 2 sichtbar und läuft dort weich aus, darunter der Knopf „Alle 7 Schritte“, der den Rest sanft aufklappt. Handy und Computer. Alle Schritte bleiben im HTML.
+
 **Fahrstunden-Fragen: was schon bekannt ist** · Dani mit Claude
 „Wo bin ich unterwegs?“ aus Rahels Formular, „Mit welchem Auto fahre ich?“ aus Danis Text. Startort, Zeiten, Absagen und Dauer einer Lektion bleiben „folgt“, bis Rahel sie liefert.
 
