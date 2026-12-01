@@ -4,6 +4,9 @@ Was wann geändert wurde, neueste Einträge oben.
 
 ## 1. Dezember 2026
 
+**Neuer erster Titel** · Dani mit Claude
+„Eine Fahrlehrerin, ein Auto, dieselbe Person in jeder Lektion.“ ersetzt durch „Mit Spass gemeinsam zur Fahrprüfung.“ (Danis Text), darunter „Deine Fahrlehrerin Rahel“ in der Schreibschrift aus dem Logo. Titelspalte etwas breiter, damit der Titel auf zwei Zeilen passt.
+
 **Texte aus Sicht 2027, Breite genutzt** · Dani mit Claude
 „Seit 2027“ im Abschnitt Theorie und das Schild „Gilt seit 1. Januar 2027“ beim Weg entfernt, die Seite geht erst 2027 online. Abschnittstitel ab 1200 px zweispaltig, Titel links und Text rechts.
 

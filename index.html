@@ -329,16 +329,23 @@ p{ margin:0; }
 /* ---------- Abschnittskopf ---------- */
 .kopfzeile{ display:grid; gap:1.15rem; margin-bottom:clamp(2.1rem,4.5vw,3rem); }
 .kopfzeile p{ max-width:52ch; }
+/* Gruss unter dem ersten Titel, in der Schreibschrift aus Rahels Logo:
+   persönlich wie eine Unterschrift, nicht wie eine Firma (Dani, 1.12.2026). */
+.kopfzeile .gruss{
+  font-family:'Kaushan',cursive; font-size:clamp(1.5rem,3.4vw,2.1rem);
+  line-height:1.2; color:var(--blau-hell); margin-top:.7rem; max-width:none;
+}
 /* Ab Laptop-Breite: Titel links, Text rechts, damit die Breite genutzt wird
    (Wunsch Dani, 1.12.2026). Text unten bündig mit dem Titel. */
 @media (min-width:1024px){ .kopfzeile p{ max-width:72ch; } }
 @media (min-width:1200px){
   .kopfzeile{
-    grid-template-columns:minmax(0,1fr) minmax(0,1fr);
-    column-gap:clamp(3rem,6vw,6rem); align-items:end;
+    grid-template-columns:minmax(0,1.35fr) minmax(0,1fr);
+    column-gap:clamp(2.5rem,5vw,5rem); align-items:end;
   }
   .kopfzeile > :only-child{ grid-column:1 / -1; }
   .kopfzeile p{ max-width:none; font-size:1.125rem; }
+  .kopfzeile .gruss{ font-size:clamp(1.6rem,2.4vw,2.1rem); }
 }
 
 /* ---------- Angebot ---------- */
@@ -780,7 +787,10 @@ a.draht:hover .pfeil{ transform:translateX(4px); color:var(--blau-hell); }
   <section id="warum">
     <div class="bahn">
       <div class="kopfzeile">
-        <h2>Eine Fahrlehrerin,<br>ein Auto, dieselbe<br>Person in jeder Lektion.</h2>
+        <div class="titel-gruss">
+          <h2>Mit Spass gemeinsam<br>zur Fahrprüfung.</h2>
+          <p class="gruss">Deine Fahrlehrerin Rahel</p>
+        </div>
         <p class="mass still">Ich bin Rahel. Wenn du bei mir Fahrstunden nimmst, sitze jedes Mal ich neben dir. Ich betreue bewusst nur eine überschaubare Zahl von Fahrschülerinnen und Fahrschülern gleichzeitig. Keine wechselnden Fahrlehrer, kein fremdes Auto kurz vor der Prüfung, und du musst nichts zweimal erklären.</p>
       </div>
 

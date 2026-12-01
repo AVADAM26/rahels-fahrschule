@@ -31,7 +31,11 @@ Die Seite geht erst 2027 online. Darum alle Texte so schreiben, als wäre es nie
 
 ## Layout
 
-Abschnittstitel ab 1200 px: Titel links, Text rechts (zwei Spalten, unten bündig), damit die Breite genutzt wird. Zwischen 1024 und 1199 px untereinander, Text bis 72 Zeichen breit. Auf dem Handy untereinander (Dani, 1.12.2026).
+Abschnittstitel ab 1200 px: Titel links, Text rechts (Spalten 1.35 zu 1, unten bündig), damit die Breite genutzt wird. Zwischen 1024 und 1199 px untereinander, Text bis 72 Zeichen breit. Auf dem Handy untereinander (Dani, 1.12.2026).
+
+## Ton
+
+Rahel soll als Mensch sichtbar werden, sympathisch und unkompliziert, nicht als Fahrschulunternehmen. Keine Werbesprache (Dani, 1.12.2026). Erster Titel: „Mit Spass gemeinsam zur Fahrprüfung.“ mit dem Gruss „Deine Fahrlehrerin Rahel“ in der Schreibschrift aus ihrem Logo.
 
 ## Aufbau
 
