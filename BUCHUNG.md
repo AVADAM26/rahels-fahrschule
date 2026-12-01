@@ -18,6 +18,7 @@ Die Seite nutzt Cal.com (Gratis-Plan). Cal.com schaut in Rahels Apple-Kalender (
    - Pufferzeit vor und nach dem Termin (Fahrt zum Treffpunkt).
    - Mindestvorlauf (zum Beispiel 24 Stunden).
    - **Bestätigung erforderlich: EIN** (Entscheid Rahel, 1.12.2026). Rahel bestätigt jede Buchung kurz per Mail oder in der App, der Zeitraum ist aber sofort blockiert, niemand sonst kann ihn buchen.
+     **Wichtig:** Die Einstellung, dass unbestätigte Buchungen den Zeitraum blockieren, muss eingeschaltet bleiben (laut Cal.com ist sie das von selbst). Sonst könnten zwei Leute dieselbe Zeit anfragen. Lehnt Rahel eine Anfrage ab, wird die Zeit automatisch wieder frei.
    - Abfragefelder: Name, Handynummer, Stand (zum Beispiel „Lernfahrausweis vorhanden?“).
 7. **Dani Bescheid geben** mit dem Benutzernamen. Dani trägt ihn in `index.html` ein (`var CAL = 'rahels-fahrschule';`), dann erscheint der Kalender direkt auf der Seite und die Anfrage per WhatsApp rutscht in „Lieber zuerst schreiben?“.
 
