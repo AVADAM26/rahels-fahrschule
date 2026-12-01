@@ -69,7 +69,7 @@ Reines HTML, CSS und JavaScript, kein Build-Schritt, kein PHP. Inhalte stehen fe
 - Fuss-Animation: Im Fuss steht zuerst nur Rahels Auto (gezeichneter Ford Puma). Kommt der Fuss ins Bild, fährt es rund 3 Sekunden nach links, dreht eine Runde genau um das Lenkrad im Logo, die gerade Spur verschwindet, der Ring wird zum Lenkrad und das Logo blendet ein. Verlässt man den Fuss, steht das Auto nach 2 Sekunden wieder parkiert und fährt beim nächsten Mal erneut. Ohne JavaScript oder mit „Bewegung reduzieren“ steht nur das Logo da.
 - Externe Links immer `target="_blank" rel="noopener"`, Sprünge innerhalb der Seite nicht.
 - Cal.com lädt erst, wenn man in die Nähe des Abschnitts scrollt (Tempo). Benutzername steht im Skript als `var CAL = ''`.
-- Viele `TODO Rahel`-Kommentare im HTML: offene Angaben, die nur Rahel liefern kann. Nicht selbst ausfüllen, nichts erfinden.
+- Viele `TODO Rahel`-Kommentare im HTML: offene Angaben, die nur Rahel liefern kann. Nicht selbst ausfüllen, nichts erfinden. Auf der Seite stehen sie als rotes, fettes „folgt“, Fragen damit sind im Entwurf aufgeklappt. Vor dem Livegang: kein „folgt“ mehr, rote Regel und `open` an diesen Fragen entfernen.
 
 ## Vor jedem Commit prüfen
 

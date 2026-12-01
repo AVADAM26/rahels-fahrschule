@@ -4,6 +4,9 @@ Was wann geändert wurde, neueste Einträge oben.
 
 ## 1. Dezember 2026
 
+**Offene Angaben rot, Texte bereinigt** · Dani mit Claude
+Alle „folgt“ rot und fett, Fragen mit offener Antwort im Entwurf aufgeklappt, damit Rahel sie findet. Vor dem Livegang darf kein „folgt“ mehr stehen. Einleitung bei Preise und der Satz „Ich unterrichte neben meinem Beruf …“ entfernt. Text bei Termin buchen durch Danis Text ersetzt („du“ klein).
+
 **Fuss-Animation wiederholt sich** · Dani mit Claude
 Verlässt man den Fuss, steht das Auto nach 2 Sekunden wieder an seinem Platz und fährt beim nächsten Erreichen erneut los.
 
