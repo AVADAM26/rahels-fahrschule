@@ -4,6 +4,9 @@ Was wann geändert wurde, neueste Einträge oben.
 
 ## 1. Dezember 2026
 
+**Hero nur mit Logo, mehr Luft im Menü** · Dani mit Claude
+Titel „Fahren lernen. Bei Rahel.“ entfernt, das grosse Logo ist jetzt die Hauptüberschrift und etwas grösser. Das kleine Logo oben erscheint auch am Computer erst nach dem grossen Logo. Grössere Abstände zwischen den Menüpunkten.
+
 **Kleines Logo erscheint erst beim Scrollen** · Dani mit Claude
 Auf Handy und Tablet ist das Logo in der Kopfzeile ganz oben unsichtbar und blendet weich ein, sobald man am grossen Logo vorbei ist, wie bei Garden Park.
 
