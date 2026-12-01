@@ -4,6 +4,9 @@ Was wann geändert wurde, neueste Einträge oben.
 
 ## 1. Dezember 2026
 
+**Facebook im Fuss** · Dani mit Claude
+Link auf Rahels Facebook-Seite unten in der Fusszeile, öffnet in neuem Tab.
+
 **Preise und Dauer einer Lektion** · Dani mit Claude
 Einzellektion 45 Min. CHF 90.00 und Doppellektion 90 Min. CHF 180.00 (Rahel), VKU CHF 190.00 (Verkehrsschule). Plakette „Lektion“ auf 45 Min., Terminarten in `BUCHUNG.md`. Domain-Stand in `CLAUDE.md`.
 
