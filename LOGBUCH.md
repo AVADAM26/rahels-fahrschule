@@ -4,6 +4,9 @@ Was wann geändert wurde, neueste Einträge oben.
 
 ## 1. Dezember 2026
 
+**„Wann kann ich Fahrstunden nehmen?“ beantwortet** · Dani mit Claude
+Aus dem Ablauf, der ab 2027 gilt (gleich wie auf der Seite der Verkehrsschule): nach Theorieprüfung und Lernfahrausweis, fürs Auto ab 17, vorher Nothelfer, Sehtest, VKU.
+
 **Fahrstunden-Fragen neu geordnet** · Dani mit Claude
 Reihenfolge Wann, Wo unterwegs, Auto, Startort, Bezahlen, Absagen. Startort „Das sprechen wir vor der ersten Fahrstunde ab.“, neue Frage „Wie bezahle ich?“ mit „Bar und TWINT geht beides.“ (TWINT in der offiziellen Schreibweise).
 
