@@ -37,6 +37,8 @@ Abschnittstitel ab 1200 px: Titel links, Text rechts (Spalten 1.35 zu 1, unten b
 
 Rahel soll als Mensch sichtbar werden, sympathisch und unkompliziert, nicht als Fahrschulunternehmen. Keine Werbesprache (Dani, 1.12.2026). Erster Titel: „Mit Spass gemeinsam zur Fahrprüfung.“ mit dem Gruss „Deine Fahrlehrerin Rahel“ in der Schreibschrift aus ihrem Logo.
 
+**Texte schreibt Dani.** Alle Texte der Seite kommen von ihm (Entscheid 1.12.2026). Claude schreibt keine eigenen Texte und schlägt keine vor, sondern korrigiert nur Rechtschreibung, Kommas und Satzstellung, wenn Dani es verlangt. Die bisherigen Texte aus Adrians Entwurf sind Platzhalter, bis Danis Texte kommen.
+
 ## Aufbau
 
 ```
