@@ -4,6 +4,9 @@ Was wann geändert wurde, neueste Einträge oben.
 
 ## 1. Dezember 2026
 
+**Autotür-Intro auf der Seite** · Dani mit Claude
+Variante „öffnet von selbst“ mit dem Gruss „Willkommen auf meiner Webseite“ auf der Seite eingebaut, Testseite `tuer-test.html` entfernt. Einmal pro Sitzung, nach gut 2 Sekunden oder sofort bei Klick, Scrollen, Tippen. „Überspringen“ oben rechts. Nicht bei „Bewegung reduzieren“ und nicht, wenn man direkt auf einen Abschnitt springt.
+
 **TEST: Autotür-Intro** · Dani mit Claude
 Experiment auf separater Seite `tuer-test.html` (Rahels Seite unverändert): Das Auto-Foto füllt den Bildschirm, Knopf „Willkommen auf meiner Webseite“, die Tür schwingt auf (Scharnier vorne) und gibt die Seite frei. `tuer-test.html?auto` öffnet von selbst nach gut einer Sekunde oder beim Scrollen. Erzeugt aus `index.html`, bei Änderungen an der Seite neu erzeugen.
 
