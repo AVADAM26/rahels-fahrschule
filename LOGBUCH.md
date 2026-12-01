@@ -4,6 +4,9 @@ Was wann geändert wurde, neueste Einträge oben.
 
 ## 1. Dezember 2026
 
+**Fahrstunden-Fragen neu geordnet** · Dani mit Claude
+Reihenfolge Wann, Wo unterwegs, Auto, Startort, Bezahlen, Absagen. Startort „Das sprechen wir vor der ersten Fahrstunde ab.“, neue Frage „Wie bezahle ich?“ mit „Bar und TWINT geht beides.“ (TWINT in der offiziellen Schreibweise).
+
 **Logo auf dem Auto der Fuss-Animation** · Dani mit Claude
 Statt des kleinen L trägt das gezeichnete Auto jetzt Rahels Logo auf der Tür, wie das echte Auto: zu klein zum Lesen, aber mit Schwarz, Grau, dem blauen L und weisser Schrift.
 
