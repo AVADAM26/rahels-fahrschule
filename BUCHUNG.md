@@ -17,7 +17,7 @@ Die Seite nutzt Cal.com (Gratis-Plan). Cal.com schaut in Rahels Apple-Kalender (
 6. **Terminarten anlegen**, zum Beispiel Fahrlektion und Doppellektion. Dauer und Preis gibt Rahel vor. Pro Terminart einstellen:
    - Pufferzeit vor und nach dem Termin (Fahrt zum Treffpunkt).
    - Mindestvorlauf (zum Beispiel 24 Stunden).
-   - **Bestätigung erforderlich** ein oder aus. Ein: Rahel bestätigt jede Buchung kurz per Mail, der Termin ist aber sofort blockiert. Aus: Termin ist sofort fix. (Entscheid von Rahel offen.)
+   - **Bestätigung erforderlich: EIN** (Entscheid Rahel, 1.12.2026). Rahel bestätigt jede Buchung kurz per Mail oder in der App, der Zeitraum ist aber sofort blockiert, niemand sonst kann ihn buchen.
    - Abfragefelder: Name, Handynummer, Stand (zum Beispiel „Lernfahrausweis vorhanden?“).
 7. **Dani Bescheid geben** mit dem Benutzernamen. Dani trägt ihn in `index.html` ein (`var CAL = 'rahels-fahrschule';`), dann erscheint der Kalender direkt auf der Seite und die Anfrage per WhatsApp rutscht in „Lieber zuerst schreiben?“.
 

@@ -15,7 +15,7 @@ Eigene Webseite für Rahel Schaffner, Fahrlehrerin in Gelterkinden BL (Kategorie
 
 ## Wünsche von Rahel und Dani (1.12.2026)
 
-- **Buchung über Rahels Apple-Kalender.** Umgesetzt mit Cal.com, angeschlossen an ihren iCloud-Kalender, damit es keine Doppeltermine gibt. Einrichtung in `BUCHUNG.md`. Offen: ob Rahel jede Buchung zuerst bestätigt oder ob sie sofort fix ist (Dani fragt Rahel; ist ein Schalter in Cal.com).
+- **Buchung über Rahels Apple-Kalender.** Umgesetzt mit Cal.com, angeschlossen an ihren iCloud-Kalender, damit es keine Doppeltermine gibt. Einrichtung in `BUCHUNG.md`. **Entscheid Rahel (1.12.2026): Sie bestätigt jede Buchung selbst.** In Cal.com bei jeder Terminart „Bestätigung erforderlich“ einschalten. Der Zeitraum ist trotzdem sofort blockiert.
 - **Farben** wie Rahels Wix-Entwurf und ihr Auto: schwarz, weiss, das L-Blau `#0F76D8`.
 - **Menü** wie bei Rahel: Fahrstunden, Theorie, Weg zum Führerausweis, Über mich, Kontakt, dazu „Termin buchen“.
 - **Weg zum Führerausweis und FAQ** sind von der Seite der Verkehrsschule übernommen (`vku-entwurf/neu-ab-2027.html` und `vku-entwurf/index.html#faq`). Ändert sich dort etwas, hier nachziehen (auch das FAQPage-JSON-LD unten in `index.html`). Einzige Anpassung: Schritt 4 zeigt auf Rahel statt auf das Team.

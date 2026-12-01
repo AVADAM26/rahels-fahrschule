@@ -41,7 +41,7 @@ Die Seite ist bewusst aus der Suche genommen, solange sie nicht freigegeben ist.
 
 - **Preise.** Fahrlektion, Mehrfachabo und VKU stehen als sichtbare Lücke auf der Seite. Sobald die Zahlen bestätigt sind, kommen sie in den Abschnitt `#preise`.
 - **Fotos.** Adrian fotografiert am 20.12.2026. Bis dahin ist das Fahrschulauto der Platzhalter im Hero. Gewünscht: Rahel mit dem Auto, bei Tageslicht, kein Text im Bild, keine KI-Bilder.
-- **Buchung.** Cal.com-Konto einrichten (`BUCHUNG.md`), Entscheid Bestätigung ja oder nein von Rahel.
+- **Buchung.** Cal.com-Konto einrichten (`BUCHUNG.md`). Rahel bestätigt jede Buchung selbst (Entscheid 1.12.2026).
 - **Impressum.** Postadresse, allfällige UID und Rechtsform fehlen, bis entschieden ist, was davon öffentlich stehen soll.
 - **Datenschutz.** Der Hosting-Anbieter ist im Text noch nicht benannt.
 - **Logo.** Rahel liefert es noch. Bis dahin: Lenkrad, Wortmarke und Schreibschrift sind aus den Fotos der Autobeschriftung nachgebaut, das Lenkrad als SVG, die Schrift gesetzt. Taucht die originale Vektordatei des Beschrifters auf, wird das Lockup ersetzt.

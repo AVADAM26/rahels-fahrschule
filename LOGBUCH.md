@@ -4,6 +4,9 @@ Was wann geändert wurde, neueste Einträge oben.
 
 ## 1. Dezember 2026
 
+**Entscheid Buchung** · Dani
+Rahel bestätigt jede Buchung selbst. In `BUCHUNG.md` und `CLAUDE.md` nachgetragen.
+
 **Neuer erster Titel** · Dani mit Claude
 „Eine Fahrlehrerin, ein Auto, dieselbe Person in jeder Lektion.“ ersetzt durch „Mit Spass gemeinsam zur Fahrprüfung.“ (Danis Text), darunter „Deine Fahrlehrerin Rahel“ in der Schreibschrift aus dem Logo. Titelspalte etwas breiter, damit der Titel auf zwei Zeilen passt.
 
