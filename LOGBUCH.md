@@ -4,6 +4,9 @@ Was wann geändert wurde, neueste Einträge oben.
 
 ## 1. Dezember 2026
 
+**Vorschaubild und App-Symbol** · Dani mit Claude
+Geteilte Links zeigen jetzt Rahels Logo auf Schwarz wie auf dem Auto (`bilder/vorschau.jpg`, 1200 × 630). iPhone-App-Symbol mit dem L-Schild (`apple-touch-icon.png`). Adressen beim Livegang auf die echte Domain umstellen.
+
 **Titel mit senkrechtem Strich** · Dani mit Claude
 In den Seitentiteln (Google, Browser-Tab, geteilte Links) „|“ statt langem Gedankenstrich.
 

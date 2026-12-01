@@ -59,6 +59,8 @@ assets/seite.css  Stil der Rechtsseiten
 assets/fonts/     Switzer und Kaushan Script, lokal
 bilder/           Fotos als WebP in mehreren Breiten
 favicon.svg       L-Schild
+apple-touch-icon.png  L-Schild als App-Symbol fürs iPhone
+bilder/vorschau.jpg   Vorschaubild für geteilte Links (Logo auf Schwarz, 1200 × 630); beim Livegang og:url und og:image auf die echte Domain
 logo/             Rahels Logo als Original-PDF
 BUCHUNG.md        Anleitung Cal.com mit Apple-Kalender
 LOGBUCH.md        was wann geändert wurde
