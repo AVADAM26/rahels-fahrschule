@@ -321,12 +321,13 @@ p{ margin:0; }
 @media (max-width:520px){ .knopfreihe{ flex-direction:column; } .knopfreihe .knopf{ width:100%; } }
 
 /* ---------- Hero ---------- */
-/* Gleicher Abstand Text bis Knöpfe und Knöpfe bis Foto (Dani, 1.12.2026).
-   Beim Text 3px weniger, weil die Zeilenhöhe unten schon etwas Luft gibt. */
+/* Abstand Text bis Knöpfe etwas kleiner als Knöpfe bis Foto, damit Text und
+   Knöpfe zusammengehören (Dani, 1.12.2026). Beim Text 3px weniger, weil die
+   Zeilenhöhe unten schon etwas Luft gibt. */
 .hero{ --hero-abstand:clamp(2rem,4.5vw,3rem); padding-block:clamp(2.75rem,7vw,4.5rem) 0; text-align:center; }
 .hero .logo{ margin-bottom:clamp(1.6rem,4.5vw,2.6rem); }
 .hero h1.logo-titel{ margin:0; line-height:0; }
-.hero .gross{ margin-inline:auto; margin-bottom:calc(var(--hero-abstand) - 3px); }
+.hero .gross{ margin-inline:auto; margin-bottom:calc(var(--hero-abstand) * .85 - 3px); }
 .hero .knopfreihe{ justify-content:center; }
 .hero-bild{ margin-top:var(--hero-abstand); }
 

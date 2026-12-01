@@ -4,6 +4,9 @@ Was wann geändert wurde, neueste Einträge oben.
 
 ## 1. Dezember 2026
 
+**Hero: Knöpfe etwas näher zum Text** · Dani mit Claude
+Text bis Knöpfe rund 15 % kürzer als Knöpfe bis Foto (Computer 41 statt 48px, Handy 27 statt 32px).
+
 **Hero: gleiche Abstände** · Dani mit Claude
 Abstand vom Text zu den Knöpfen und von den Knöpfen zum Foto jetzt gleich (Computer 48px, Handy 32px, gemessen).
 
