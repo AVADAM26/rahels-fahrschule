@@ -4,6 +4,9 @@ Was wann geändert wurde, neueste Einträge oben.
 
 ## 1. Dezember 2026
 
+**TEST: Autotür-Intro** · Dani mit Claude
+Experiment auf separater Seite `tuer-test.html` (Rahels Seite unverändert): Das Auto-Foto füllt den Bildschirm, Knopf „Willkommen auf meiner Webseite“, die Tür schwingt auf (Scharnier vorne) und gibt die Seite frei. `tuer-test.html?auto` öffnet von selbst nach gut einer Sekunde oder beim Scrollen. Erzeugt aus `index.html`, bei Änderungen an der Seite neu erzeugen.
+
 **„Wann kann ich Fahrstunden nehmen?“ beantwortet** · Dani mit Claude
 Aus dem Ablauf, der ab 2027 gilt (gleich wie auf der Seite der Verkehrsschule): nach Theorieprüfung und Lernfahrausweis, fürs Auto ab 17, vorher Nothelfer, Sehtest, VKU.
 
