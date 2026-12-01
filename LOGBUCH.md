@@ -4,6 +4,9 @@ Was wann geändert wurde, neueste Einträge oben.
 
 ## 1. Dezember 2026
 
+**Texte aus Sicht 2027, Breite genutzt** · Dani mit Claude
+„Seit 2027“ im Abschnitt Theorie und das Schild „Gilt seit 1. Januar 2027“ beim Weg entfernt, die Seite geht erst 2027 online. Abschnittstitel ab 1200 px zweispaltig, Titel links und Text rechts.
+
 **Lokal-Links springen jetzt direkt zu den Terminen** · Dani mit Claude
 Auf der Seite der Verkehrsschule haben die Lokal-Karten Sprungmarken bekommen. Rahels Links landen damit direkt bei der Terminauswahl des Lokals.
 

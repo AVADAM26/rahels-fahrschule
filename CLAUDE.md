@@ -25,6 +25,14 @@ Eigene Webseite für Rahel Schaffner, Fahrlehrerin in Gelterkinden BL (Kategorie
 - **Fotos:** Bis Adrian am 20.12.2026 fotografiert, ist das Fahrschulauto der Platzhalter im Hero (`bilder/auto-*.webp`, aus dem VKU-Projekt). Danach Rahel mit dem Auto.
 - **Logo:** Rahel liefert es noch. Bis dahin das nachgebaute Lockup aus Adrians Entwurf (Lenkrad als SVG, Schrift gesetzt).
 
+## Texte aus Sicht 2027
+
+Die Seite geht erst 2027 online. Darum alle Texte so schreiben, als wäre es nie anders gewesen: kein „seit 2027“, kein „neu“, kein „gilt ab“, keine alten Regeln (Dani, 1.12.2026). Gleiche Regel wie bei der Verkehrsschule.
+
+## Layout
+
+Abschnittstitel ab 1200 px: Titel links, Text rechts (zwei Spalten, unten bündig), damit die Breite genutzt wird. Zwischen 1024 und 1199 px untereinander, Text bis 72 Zeichen breit. Auf dem Handy untereinander (Dani, 1.12.2026).
+
 ## Aufbau
 
 ```

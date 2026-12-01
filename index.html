@@ -329,6 +329,17 @@ p{ margin:0; }
 /* ---------- Abschnittskopf ---------- */
 .kopfzeile{ display:grid; gap:1.15rem; margin-bottom:clamp(2.1rem,4.5vw,3rem); }
 .kopfzeile p{ max-width:52ch; }
+/* Ab Laptop-Breite: Titel links, Text rechts, damit die Breite genutzt wird
+   (Wunsch Dani, 1.12.2026). Text unten bündig mit dem Titel. */
+@media (min-width:1024px){ .kopfzeile p{ max-width:72ch; } }
+@media (min-width:1200px){
+  .kopfzeile{
+    grid-template-columns:minmax(0,1fr) minmax(0,1fr);
+    column-gap:clamp(3rem,6vw,6rem); align-items:end;
+  }
+  .kopfzeile > :only-child{ grid-column:1 / -1; }
+  .kopfzeile p{ max-width:none; font-size:1.125rem; }
+}
 
 /* ---------- Angebot ---------- */
 .angebot{ display:grid; gap:0; border-top:1px solid var(--linie); }
@@ -863,7 +874,7 @@ a.draht:hover .pfeil{ transform:translateX(4px); color:var(--blau-hell); }
     <div class="bahn">
       <div class="kopfzeile">
         <h2>Theorie.</h2>
-        <p class="mass still">Seit 2027 machst du den Verkehrskundeunterricht (VKU) vor der Theorieprüfung. Ich gebe ihn zusammen mit meinen Kolleginnen und Kollegen der Verkehrsschule Oberbaselbiet.</p>
+        <p class="mass still">Den Verkehrskundeunterricht (VKU) machst du vor der Theorieprüfung. Ich gebe ihn zusammen mit meinen Kolleginnen und Kollegen der Verkehrsschule Oberbaselbiet.</p>
       </div>
 
       <dl class="fakten">
@@ -905,7 +916,6 @@ a.draht:hover .pfeil{ transform:translateX(4px); color:var(--blau-hell); }
   <section id="weg">
     <div class="bahn">
       <div class="kopfzeile">
-        <span class="schild">Gilt seit 1. Januar 2027</span>
         <h2>Der Weg zum<br>Führerausweis.</h2>
         <p class="mass still">In sieben Schritten zum Führerausweis. Das Wichtigste auf einen Blick.</p>
       </div>
