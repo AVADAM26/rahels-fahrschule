@@ -4,6 +4,9 @@ Was wann geändert wurde, neueste Einträge oben.
 
 ## 1. Dezember 2026
 
+**Hero: gleiche Abstände** · Dani mit Claude
+Abstand vom Text zu den Knöpfen und von den Knöpfen zum Foto jetzt gleich (Computer 48px, Handy 32px, gemessen).
+
 **Logo oben blendet mit dem Scrollen ein** · Dani mit Claude
 Statt auf einen Schlag läuft die Deckkraft des kleinen Logos mit dem Scrollen mit, von 0 bis 100 %, während das grosse Logo hinter der Kopfzeile verschwindet.
 
