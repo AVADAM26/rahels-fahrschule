@@ -4,6 +4,9 @@ Was wann geändert wurde, neueste Einträge oben.
 
 ## 1. Dezember 2026
 
+**Facebook als Signet** · Dani mit Claude
+Im Fuss statt des Worts „Facebook“ das „f“-Signet, im Grau der anderen Links, beim Darüberfahren dunkel bzw. hell wie die Links, bewusst nicht Facebook-Blau.
+
 **Facebook im Fuss** · Dani mit Claude
 Link auf Rahels Facebook-Seite unten in der Fusszeile, öffnet in neuem Tab.
 
