@@ -1,0 +1,27 @@
+# Online-Buchung mit Rahels Apple-Kalender
+
+Die Seite nutzt Cal.com (Gratis-Plan). Cal.com schaut in Rahels Apple-Kalender (iCloud), zeigt nur freie Zeiten und trägt jede Buchung dort ein. So gibt es keine Doppeltermine, auch wenn Rahel private Termine direkt im iPhone einträgt.
+
+## Was Rahel braucht
+
+- Ihre Apple-ID mit Zwei-Faktor-Authentifizierung (ist bei fast allen schon an).
+- Etwa 20 Minuten, am besten zusammen mit Dani (Bildschirm teilen).
+
+## Schritte
+
+1. **Konto bei Cal.com anlegen** auf cal.com. Benutzername wählen, zum Beispiel `rahels-fahrschule`. Diesen Namen braucht Dani für die Seite.
+2. **App-spezifisches Passwort bei Apple erstellen.** Auf account.apple.com anmelden, „Anmeldung und Sicherheit“, „App-spezifische Passwörter“, ein neues erstellen, Name zum Beispiel „Cal.com“. Das Passwort kopieren. (Das normale Apple-Passwort funktioniert dort nicht.)
+3. **Apple-Kalender in Cal.com verbinden.** In Cal.com unter Einstellungen, Kalender, „Kalender hinzufügen“, „Apple Calendar“ installieren, Apple-ID und das App-Passwort eingeben.
+4. **Kalender wählen.** Festlegen, welche Kalender auf Konflikte geprüft werden (alle, in denen Rahel Termine hat) und in welchen Kalender neue Buchungen kommen (zum Beispiel einen eigenen Kalender „Fahrschule“).
+5. **Verfügbarkeit einstellen.** Wochentage und Zeiten, an denen Fahrstunden möglich sind.
+6. **Terminarten anlegen**, zum Beispiel Fahrlektion und Doppellektion. Dauer und Preis gibt Rahel vor. Pro Terminart einstellen:
+   - Pufferzeit vor und nach dem Termin (Fahrt zum Treffpunkt).
+   - Mindestvorlauf (zum Beispiel 24 Stunden).
+   - **Bestätigung erforderlich** ein oder aus. Ein: Rahel bestätigt jede Buchung kurz per Mail, der Termin ist aber sofort blockiert. Aus: Termin ist sofort fix. (Entscheid von Rahel offen.)
+   - Abfragefelder: Name, Handynummer, Stand (zum Beispiel „Lernfahrausweis vorhanden?“).
+7. **Dani Bescheid geben** mit dem Benutzernamen. Dani trägt ihn in `index.html` ein (`var CAL = 'rahels-fahrschule';`), dann erscheint der Kalender direkt auf der Seite und die Anfrage per WhatsApp rutscht in „Lieber zuerst schreiben?“.
+
+## Wichtig
+
+- Termine, die Cal.com im Apple-Kalender eingetragen hat, dort nicht von Hand verschieben, sondern in Cal.com. Sonst kann die Abstimmung durcheinandergeraten.
+- Sobald die Buchung läuft, muss `datenschutz.html` ergänzt werden (Cal.com als Anbieter, welche Daten bei einer Buchung gespeichert werden).

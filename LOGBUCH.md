@@ -1,0 +1,11 @@
+# Logbuch Rahels Fahrschule
+
+Was wann geändert wurde, neueste Einträge oben.
+
+## 1. Dezember 2026
+
+**Eigenes Repo, Umbau nach Rahels Wünschen** · Dani mit Claude
+Adrians Entwurf aus dem AVADAM-Repo übernommen und weitergebaut. Menü wie bei Rahel (Fahrstunden, Theorie, Weg zum Führerausweis, Über mich, Kontakt) mit „Termin buchen“. Hero mit Termin buchen und WhatsApp, das Fahrschulauto als Foto bis zu Adrians Aufnahmen am 20.12. Abschnitt Theorie mit den drei Lokalen der Verkehrsschule, Gelterkinden zuerst. Weg zum Führerausweis (sieben Schritte, gilt ab 2027) und FAQ von der Seite der Verkehrsschule übernommen, Adrians alte zehn Etappen ersetzt, weil sich die Regeln 2027 ändern. Buchungsbereich für Cal.com mit Apple-Kalender vorbereitet (`BUCHUNG.md`), bis dahin Anfrage per WhatsApp oder Mail. Hellmodus dazu: am Computer automatisch nach Gerät, auf Handy und Tablet mit Schalter. Back-to-Top mit Ampel oder Pylon, Footer „Website by AVADAM“, `DOCTYPE` und Sprache ergänzt. Lighthouse Handy 99, Computer 100, Barrierefreiheit und Best Practices 100.
+
+**Adrians Entwurf übernommen** · Dani
+Unverändert aus `AVADAM26/avadam`, Ordner `rahels-fahrschule/` (Commit 292f196).

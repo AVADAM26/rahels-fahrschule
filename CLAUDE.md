@@ -1,0 +1,69 @@
+# Rahels Fahrschule · Projektbeschreibung für Claude
+
+Diese Datei zuerst lesen, bevor am Projekt gearbeitet wird. Sie geht allen anderen Anleitungen vor.
+
+## Wichtigste Regel
+
+**Nichts verändern, ohne es vorher mit Dani (Daniel Muccio) abzusprechen.** Zuerst sagen, was du ändern willst und warum, dann auf ein Ja warten. Dani leitet dieses Projekt, Adi (Adrian von Arb) hat den ersten Entwurf gebaut und arbeitet derzeit an GuardOpS.
+
+## Worum es geht
+
+Eigene Webseite für Rahel Schaffner, Fahrlehrerin in Gelterkinden BL (Kategorie B, VKU). Auftrag von Rahel an Dani, Dezember 2026. Rahel ist auch eine der acht Fahrlehrer/innen der Verkehrsschule Oberbaselbiet (Repo `AVADAM26/vku-entwurf`).
+
+- Status: **Entwurf**, für Suchmaschinen gesperrt (`noindex` in allen HTML-Dateien und `robots.txt`). Beides erst beim Livegang entfernen, siehe README.
+- Konzept und Umsetzung: AVADAM. In Texten immer „AVADAM“, ohne Bindestrich.
+
+## Wünsche von Rahel und Dani (1.12.2026)
+
+- **Buchung über Rahels Apple-Kalender.** Umgesetzt mit Cal.com, angeschlossen an ihren iCloud-Kalender, damit es keine Doppeltermine gibt. Einrichtung in `BUCHUNG.md`. Offen: ob Rahel jede Buchung zuerst bestätigt oder ob sie sofort fix ist (Dani fragt Rahel; ist ein Schalter in Cal.com).
+- **Farben** wie Rahels Wix-Entwurf und ihr Auto: schwarz, weiss, das L-Blau `#0F76D8`.
+- **Menü** wie bei Rahel: Fahrstunden, Theorie, Weg zum Führerausweis, Über mich, Kontakt, dazu „Termin buchen“.
+- **Weg zum Führerausweis und FAQ** sind von der Seite der Verkehrsschule übernommen (`vku-entwurf/neu-ab-2027.html` und `vku-entwurf/index.html#faq`). Ändert sich dort etwas, hier nachziehen (auch das FAQPage-JSON-LD unten in `index.html`). Einzige Anpassung: Schritt 4 zeigt auf Rahel statt auf das Team.
+- **Theorie:** Links zu den drei Theorielokalen der Verkehrsschule, **Gelterkinden zuerst**, Sprung direkt zur Terminauswahl des Lokals (`…/vku-entwurf/#lokal-<id>`). Die Verkehrsschule-Seite braucht dafür die IDs an den Lokal-Karten. Beim Livegang Links auf die echte Domain der Verkehrsschule umstellen.
+- **Hell/Dunkel:** Am Computer und Laptop (ab 1024 px) richtet sich die Seite automatisch nach dem Gerät, ohne Schalter. Auf Handy und Tablet (bis 1023 px) gibt es zusätzlich einen Schalter, die Wahl wird gemerkt. Gilt auch für Impressum und Datenschutz.
+- **Abstände zwischen Knöpfen symmetrisch:** gleicher Abstand waagrecht und senkrecht (`gap` in einer Knopfreihe, nie nur `column-gap`), gleiches Innenpolster links und rechts, auch mit Icon. Bei jeder neuen Knopfgruppe prüfen. (Rahel ist das bei Garden Park aufgefallen.)
+- **Fotos:** Bis Adrian am 20.12.2026 fotografiert, ist das Fahrschulauto der Platzhalter im Hero (`bilder/auto-*.webp`, aus dem VKU-Projekt). Danach Rahel mit dem Auto.
+- **Logo:** Rahel liefert es noch. Bis dahin das nachgebaute Lockup aus Adrians Entwurf (Lenkrad als SVG, Schrift gesetzt).
+
+## Aufbau
+
+```
+index.html        die ganze Seite, CSS und Skript inline
+impressum.html    Impressum
+datenschutz.html  Datenschutz (muss angepasst werden, sobald Cal.com läuft)
+assets/seite.css  Stil der Rechtsseiten
+assets/fonts/     Switzer und Kaushan Script, lokal
+bilder/           Fotos als WebP in mehreren Breiten
+favicon.svg       L-Schild
+BUCHUNG.md        Anleitung Cal.com mit Apple-Kalender
+LOGBUCH.md        was wann geändert wurde
+```
+
+Reines HTML, CSS und JavaScript, kein Build-Schritt, kein PHP. Inhalte stehen fertig im HTML.
+
+## Eigenheiten
+
+- Erzählperspektive: Rahel spricht in der Ich-Form, Besucher werden geduzt. Übernommene Texte der Verkehrsschule (Weg, FAQ) bleiben wie dort.
+- Back-to-Top: zufällig eine Schweizer Ampel (rot, rot und gelb, grün, dann los) oder ein Pylon, der wackelt und abhebt.
+- Footer: „Website by AVADAM“, Link in neuem Tab.
+- Externe Links immer `target="_blank" rel="noopener"`, Sprünge innerhalb der Seite nicht.
+- Cal.com lädt erst, wenn man in die Nähe des Abschnitts scrollt (Tempo). Benutzername steht im Skript als `var CAL = ''`.
+- Viele `TODO Rahel`-Kommentare im HTML: offene Angaben, die nur Rahel liefern kann. Nicht selbst ausfüllen, nichts erfinden.
+
+## Vor jedem Commit prüfen
+
+- Google PageSpeed bzw. lokal Lighthouse mit gzip-Server, Handy und Computer. Ziel Handy ≥ 95, Barrierefreiheit und Best Practices 100. SEO tiefer nur wegen `noindex` ist normal. Stand 1.12.2026: Handy 99, Computer 100.
+- Screenshots Handy und Computer, hell und dunkel, Breiten 360, 390, 1024, 1440, 1920. Nichts darf seitlich überstehen.
+
+## Git
+
+- Vor dem Arbeiten `git pull`, kleine Commits mit deutscher Beschreibung.
+- **Commits immer im Namen der Person, die gerade arbeitet**, nie nur als „claude“.
+  - Dani: `scotlandbydan` mit `317312833+dmuccios24-oss@users.noreply.github.com`, nie mit seiner Gmail-Adresse (sonst blockt GitHub den Push).
+  - Adi: `f5yct67kcv-source` mit `284693819+f5yct67kcv-source@users.noreply.github.com`.
+- **Arbeit am Ende jeder Sitzung in `main` zurückführen.** Cloud-Sitzungen arbeiten auf einem Zweig `claude/…`: vor dem Ende `git pull origin main`, in `main` übernehmen, hochladen. Nur wenn Dani oder Adi zuerst prüfen wollen, Pull Request.
+- Jede Änderung kurz in `LOGBUCH.md` eintragen.
+
+## Doku
+
+Nach grösseren Schritten die Projekt-Doku auf `E:\Claude\Projekte\Rahels Fahrschule` und in Obsidian unter „Projekte“ nachführen, und bei Ablage auf E: das Dokument `E:\Claude\00 Wo finde ich was.docx` aktualisieren.
