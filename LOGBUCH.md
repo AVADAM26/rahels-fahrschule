@@ -4,6 +4,9 @@ Was wann geändert wurde, neueste Einträge oben.
 
 ## 1. Dezember 2026
 
+**Rahels eigener Text** · Dani mit Claude
+Der Platzhaltertext unter „Mit Spass gemeinsam zur Fahrprüfung.“ ersetzt durch Rahels eigene Beschreibung von ihrem handschriftlichen Formular, unverändert.
+
 **Hero: Knöpfe etwas näher zum Text** · Dani mit Claude
 Text bis Knöpfe rund 15 % kürzer als Knöpfe bis Foto (Computer 41 statt 48px, Handy 27 statt 32px).
 
