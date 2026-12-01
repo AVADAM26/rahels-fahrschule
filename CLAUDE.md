@@ -25,6 +25,11 @@ Eigene Webseite für Rahel Schaffner, Fahrlehrerin in Gelterkinden BL (Kategorie
 - **Fotos:** Bis Adrian am 20.12.2026 fotografiert, ist das Fahrschulauto der Platzhalter im Hero (`bilder/auto-*.webp`, aus dem VKU-Projekt). Danach Rahel mit dem Auto.
 - **Logo:** Rahels echtes Logo (Vektor-PDF von Rahel, 1.12.2026, in `logo/`). Auf der Seite einmal als SVG-Symbol `#rf-logo` oben im HTML, verwendet im Kopf, im Hero und im Fuss. Schreibschrift und Rand passen sich an: dunkel weisse Schrift wie auf dem Auto, hell schwarze Schrift wie auf Rahels Bild. Farben des Logos (Grau, Blau `#3871C1`) nicht verändern. Auf allen Geräten ist das kleine Logo oben unsichtbar, bis man am grossen Logo vorbeigescrollt hat, dann blendet es mit dem Scrollen mit ein: Start, sobald die Oberkante des grossen Logos unter der Kopfzeile verschwindet, kurz vor Schluss rund 90 %, voll, wenn das grosse Logo ganz dahinter ist. Das grosse Logo im Hero ist zugleich die Hauptüberschrift (h1), einen Titel „Fahren lernen. Bei Rahel.“ gibt es nicht mehr (Dani: das Logo sagt alles). Menü in der Kopfzeile mit viel Luft zwischen den Punkten.
 
+## Geplant, nur wenn Adrians Fotos kommen (20.12.2026)
+
+- **Cockpit als fester Hintergrund** der ganzen Seite (Foto vom Cockpit des Ford Puma, ca. 60 Grad vom Beifahrersitz). Über den Abschnitten ein Schleier (hell bzw. dunkel), damit die Texte lesbar bleiben. An **drei Stellen ein „Fenster“ ohne Schleier**, etwa eine halbe bis zwei Drittel Bildschirmhöhe, mit weichem Übergang: nach dem Hero, vor dem Weg zum Führerausweis, vor Termin buchen. Querformat für Computer, Hochformat fürs Handy. Kommen keine passenden Fotos, bleibt es weg (Dani, 1.12.2026).
+- **Autotür-Intro** mit einem echten Foto der Fahrertür (seitlich, Logo in der Mitte) statt des jetzigen Auto-Fotos.
+
 ## Preise und Domain
 
 - Einzellektion 45 Minuten CHF 90.00, Doppellektion 90 Minuten CHF 180.00 (Rahel, 1.12.2026). VKU CHF 190.00 wie auf der Seite der Verkehrsschule, dort nachschauen, wenn er ändert.
