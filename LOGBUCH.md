@@ -4,6 +4,9 @@ Was wann geändert wurde, neueste Einträge oben.
 
 ## 1. Dezember 2026
 
+**Fuss: Auto fährt und wird zum Logo** · Dani mit Claude
+Im Fuss steht zuerst nur Rahels Auto. Sobald der Fuss im Bild ist, fährt es nach links, dreht eine Runde genau um das Lenkrad des Logos und zieht eine Spur, dann blendet das Logo ein und die Spur wird zum Lenkrad. Einmal pro Besuch, ohne JavaScript oder mit „Bewegung reduzieren“ steht einfach das Logo da.
+
 **Facebook als Signet** · Dani mit Claude
 Im Fuss statt des Worts „Facebook“ das „f“-Signet, im Grau der anderen Links, beim Darüberfahren dunkel bzw. hell wie die Links, bewusst nicht Facebook-Blau.
 
