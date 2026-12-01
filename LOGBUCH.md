@@ -4,6 +4,9 @@ Was wann geändert wurde, neueste Einträge oben.
 
 ## 1. Dezember 2026
 
+**Titel mit senkrechtem Strich** · Dani mit Claude
+In den Seitentiteln (Google, Browser-Tab, geteilte Links) „|“ statt langem Gedankenstrich.
+
 **Plaketten auf dem Handy untereinander** · Dani mit Claude
 Kategorie, Lektion, Getriebe auf dem Handy untereinander, von klein nach gross. Am Computer unverändert nebeneinander.
 
