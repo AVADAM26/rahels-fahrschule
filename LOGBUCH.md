@@ -4,6 +4,9 @@ Was wann geändert wurde, neueste Einträge oben.
 
 ## 1. Dezember 2026
 
+**Danis Text im ersten Abschnitt** · Dani mit Claude
+Rahels Formulartext ersetzt durch Danis Text in zwei Absätzen. Einzige Korrektur: „Dir“ klein, wie überall per du.
+
 **Rahels eigener Text** · Dani mit Claude
 Der Platzhaltertext unter „Mit Spass gemeinsam zur Fahrprüfung.“ ersetzt durch Rahels eigene Beschreibung von ihrem handschriftlichen Formular, unverändert.
 

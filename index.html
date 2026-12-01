@@ -354,6 +354,7 @@ p{ margin:0; }
 /* ---------- Abschnittskopf ---------- */
 .kopfzeile{ display:grid; gap:1.15rem; margin-bottom:clamp(2.1rem,4.5vw,3rem); }
 .kopfzeile p{ max-width:52ch; }
+.kopfzeile p + p{ margin-top:1em; }
 /* Gruss unter dem ersten Titel, in der Schreibschrift aus Rahels Logo:
    persönlich wie eine Unterschrift, nicht wie eine Firma (Dani, 1.12.2026). */
 .kopfzeile .gruss{
@@ -804,8 +805,11 @@ a.draht:hover .pfeil{ transform:translateX(4px); color:var(--blau-hell); }
           <h2>Mit Spass gemeinsam<br>zur Fahrprüfung.</h2>
           <p class="gruss">Deine Fahrlehrerin Rahel</p>
         </div>
-        <!-- Rahels eigene Worte, von ihrem handschriftlichen Formular (Dani, 1.12.2026) -->
-        <p class="mass still">Ich bin Rahel Schaffner. Mir ist wichtig, dass ich logisch erkläre, damit du es auf Anhieb verstehst, und dass ich Bilder aus der Fahrpraxis einbaue, in einer lockeren Atmosphäre auf kollegialer Basis. Bei mir lernst du nur mit Automat, im Ford Puma, Kategorie B. Unterwegs bin ich im Ober- und Unterbaselbiet, in Basel-Stadt und im Aargau, zum Beispiel in Rheinfelden. In meiner Freizeit gehe ich mit meinem Hund spazieren, besuche Konzerte und arbeite im Garten, um mein schönes Zuhause zu geniessen.</p>
+        <!-- Text von Dani (1.12.2026), nur korrigiert: „Dir“ klein wie überall per du -->
+        <div class="kopf-text">
+          <p class="mass still">Ich bin Rahel Schaffner. Mir ist wichtig, dass du nicht einfach lernst, wie man ein Auto bedient, sondern auch verstehst, warum man etwas auf eine bestimmte Weise macht. Ich erkläre dir die Dinge verständlich und arbeite gerne mit Beispielen aus dem echten Strassenverkehr. Dabei darf es ruhig locker und kollegial zugehen. Schliesslich lernt es sich leichter, wenn man sich wohlfühlt und auch gemeinsam lachen kann.</p>
+          <p class="mass still">Ich begleite dich persönlich auf deinem Weg zum Führerausweis. Wir fahren Automatik, in meinem Ford Puma, Kategorie B.</p>
+        </div>
       </div>
 
       <!-- Die zweite Bildflaeche ist hier bewusst weg. Das Portraet sitzt
