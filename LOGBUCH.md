@@ -4,6 +4,9 @@ Was wann geändert wurde, neueste Einträge oben.
 
 ## 1. Dezember 2026
 
+**Kleines Logo erscheint erst beim Scrollen** · Dani mit Claude
+Auf Handy und Tablet ist das Logo in der Kopfzeile ganz oben unsichtbar und blendet weich ein, sobald man am grossen Logo vorbei ist, wie bei Garden Park.
+
 **Rahels echtes Logo** · Dani mit Claude
 Das nachgebaute Logo aus Adrians Entwurf ersetzt durch Rahels Vektor-Logo (PDF von Rahel). Einmal als SVG-Symbol definiert, im Kopf, im Hero und im Fuss verwendet, passt sich hell/dunkel an. Original-PDF in `logo/`.
 

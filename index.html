@@ -214,6 +214,17 @@ p{ margin:0; }
 .kopf.fest{ border-bottom-color:var(--linie); }
 .kopf .bahn{ display:flex; align-items:center; justify-content:space-between; gap:1rem; min-height:60px; }
 .kopf a.marke{ color:inherit; text-decoration:none; }
+/* Handy und Tablet: Das kleine Logo oben erscheint erst, wenn man am grossen
+   Logo vorbeigescrollt hat, dann weich (wie bei Garden Park, Dani 1.12.2026).
+   Nur mit JavaScript versteckt, sonst bleibt es einfach stehen. */
+@media (max-width:1023px){
+  .js .kopf a.marke{
+    opacity:0; visibility:hidden; transform:translateY(-6px);
+    transition:opacity .5s var(--ease), transform .5s var(--ease), visibility .5s;
+  }
+  .js .kopf.logo-da a.marke{ opacity:1; visibility:visible; transform:none; }
+}
+@media (prefers-reduced-motion:reduce){ .kopf a.marke{ transition:none !important; } }
 .kopf nav{ display:flex; align-items:center; gap:clamp(1.1rem,1.9vw,1.6rem); }
 .kopf nav a.knopf{ color:#fff; }
 .kopf-rechts{ display:none; align-items:center; gap:.25rem; margin-right:-10px; }
@@ -1362,6 +1373,16 @@ a.draht:hover .pfeil{ transform:translateX(4px); color:var(--blau-hell); }
   }
   addEventListener('scroll', gescrollt, {passive:true});
   gescrollt();
+
+  /* --- Kleines Logo oben erst nach dem grossen Logo (Handy/Tablet) --- */
+  (function(){
+    var gross = document.querySelector('.logo-gross');
+    if (!gross || !('IntersectionObserver' in window)){ kopf.classList.add('logo-da'); return; }
+    new IntersectionObserver(function(e){
+      var vorbei = !e[0].isIntersecting && e[0].boundingClientRect.top < 0;
+      kopf.classList.toggle('logo-da', vorbei);
+    }, { rootMargin:'-60px 0px 0px 0px' }).observe(gross);
+  })();
 
   /* --- Back-to-Top: zufaelliges Motiv --- */
   (function(){
