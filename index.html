@@ -1,0 +1,1281 @@
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Rahels Fahrschule – Fahrstunden und Verkehrskunde in Gelterkinden</title>
+<meta name="description" content="Fahrschule in Gelterkinden BL. Fahrstunden Kategorie B und Verkehrskundeunterricht bei Rahel Schaffner. Terminanfrage über WhatsApp.">
+<meta name="theme-color" content="#171614">
+<!-- ENTWURFSPHASE: Rahel weiss noch nichts von der Seite. Solange sie nicht
+     zugestimmt hat, darf ihr Name nicht in der Google-Suche auftauchen.
+     Diese Zeile und robots.txt beim Livegang entfernen. -->
+<meta name="robots" content="noindex, nofollow">
+<link rel="icon" href="favicon.svg" type="image/svg+xml">
+<meta property="og:type" content="website">
+<meta property="og:title" content="Rahels Fahrschule – Gelterkinden">
+<meta property="og:description" content="Fahrstunden Kategorie B und Verkehrskunde bei Rahel Schaffner in Gelterkinden.">
+<meta property="og:locale" content="de_CH">
+
+<style>
+/* ---------- Schriften ---------- */
+@font-face { font-family:'Switzer'; src:url('assets/fonts/switzer-400.woff2') format('woff2'); font-weight:400; font-style:normal; font-display:swap; }
+@font-face { font-family:'Switzer'; src:url('assets/fonts/switzer-500.woff2') format('woff2'); font-weight:500; font-style:normal; font-display:swap; }
+@font-face { font-family:'Switzer'; src:url('assets/fonts/switzer-600.woff2') format('woff2'); font-weight:600; font-style:normal; font-display:swap; }
+@font-face { font-family:'Switzer'; src:url('assets/fonts/switzer-700.woff2') format('woff2'); font-weight:700; font-style:normal; font-display:swap; }
+@font-face { font-family:'Kaushan'; src:url('assets/fonts/kaushan-script.woff2') format('woff2'); font-weight:400; font-style:normal; font-display:block; }
+
+/* ---------- Marke ----------
+   Register: moderne Schweizer Fahrschule. Funktional, direkt, etwas roh,
+   grafische Anleihen an Strassenmarkierung und Verkehrsfuehrung.
+   Ausdruecklich nicht Premium-Tech.
+   Grund ist ein gebrochenes, leicht warmes Anthrazit, kein Asphaltschwarz
+   mit Koernung: sonst kippt es Richtung Werkstatt und Tuning. Helle Toene
+   sind warm gebrochen, nie reines Weiss. Das Blau bleibt exakt das L-Blau
+   der Klebefolie und ist die einzige Signalfarbe. */
+:root{
+  --grund:#171614;
+  --flaeche:#1F1E1B;
+  --flaeche-2:#262420;
+  --linie:#33312C;
+  --weiss:#F1EDE5;
+  --grau:#A8A296;
+  --grau-still:#8C877C;
+  --markierung:#C9C2B4;
+  --blau:#0F76D8;
+  --blau-hell:#4FA6FF;
+  --blau-tief:#0B5DAC;
+
+  --mass:1180px;
+  --luft:clamp(4rem, 9.5vw, 8rem);
+  --rand:clamp(1.35rem, 5vw, 3.5rem);
+  --kurve:10px;
+  --ease:cubic-bezier(.16,1,.3,1);
+}
+
+*,*::before,*::after{ box-sizing:border-box; }
+html{ -webkit-text-size-adjust:100%; scroll-behavior:smooth; }
+@media (prefers-reduced-motion:reduce){ html{ scroll-behavior:auto; } }
+
+body{
+  margin:0;
+  background:var(--grund);
+  color:var(--weiss);
+  font-family:'Switzer',-apple-system,BlinkMacSystemFont,'Segoe UI',sans-serif;
+  font-size:1.0625rem;
+  line-height:1.62;
+  -webkit-font-smoothing:antialiased;
+  text-rendering:optimizeLegibility;
+  overflow-x:hidden;
+}
+
+/* ---------- Browserflächen ---------- */
+::selection{ background:var(--blau); color:#fff; }
+:root{ accent-color:var(--blau); caret-color:var(--blau-hell); color-scheme:dark; }
+::-webkit-scrollbar{ width:11px; height:11px; }
+::-webkit-scrollbar-track{ background:var(--grund); }
+::-webkit-scrollbar-thumb{ background:#3B3831; border-radius:2px; border:3px solid var(--grund); }
+::-webkit-scrollbar-thumb:hover{ background:#4C483F; }
+html{ scrollbar-color:#3B3831 var(--grund); scrollbar-width:thin; }
+:focus-visible{ outline:2px solid var(--blau-hell); outline-offset:3px; border-radius:3px; }
+a{ color:var(--blau-hell); text-underline-offset:.22em; text-decoration-thickness:1px; }
+
+/* ---------- Raster ---------- */
+.bahn{ width:100%; max-width:var(--mass); margin-inline:auto; padding-inline:var(--rand); }
+section{ padding-block:var(--luft); }
+/* Leitlinie in Fahrtrichtung.
+   Vorher lief der Trenner quer ueber die Seite. Quer zur Fahrtrichtung ist
+   eine Strassenlinie eine Haltelinie oder ein Fussgaengerstreifen, nie eine
+   Leitlinie, deshalb las das Auge sie als blossen Trennstrich. Jetzt laeuft
+   sie senkrecht, also in derselben Richtung, in der man die Seite liest.
+   Verhaeltnis Strich zu Luecke eins zu zwei, wie bei der Teilung 3/6.
+   Breit und hell genug, um Markierung zu sein: auf Asphalt sind die
+   Markierungen das Hellste im Bild, nicht das Blasseste.
+   Der negative Aussenabstand hebt die eigene Hoehe wieder auf, damit die
+   Linie im vorhandenen Abschnittsabstand sitzt und die Seite nicht laenger
+   wird. Gestrichelt heisst Uebergang, durchgezogen heisst Fuehrung: die
+   Schiene der zehn Etappen bleibt deshalb durchgezogen. */
+.strich{
+  border:0; width:6px; height:112px;
+  margin-inline:auto; margin-block:-56px;
+  background-image:repeating-linear-gradient(to bottom,
+    var(--markierung) 0 14px, transparent 14px 42px);
+  opacity:.85;
+}
+
+/* ---------- Typografie ---------- */
+h1,h2,h3{ margin:0; font-weight:600; letter-spacing:-.035em; line-height:1.04; }
+h1{ font-size:clamp(2.85rem,10.5vw,5.75rem); }
+h2{ font-size:clamp(2.1rem,6.2vw,3.65rem); letter-spacing:-.032em; line-height:1.08; }
+h3{ font-size:clamp(1.2rem,2.7vw,1.5rem); letter-spacing:-.022em; line-height:1.24; font-weight:600; }
+p{ margin:0; }
+.gross{ font-size:clamp(1.2rem,2.6vw,1.5rem); line-height:1.5; letter-spacing:-.014em; color:var(--grau); max-width:34ch; }
+.still{ color:var(--grau); }
+.leise{ color:var(--grau-still); font-size:.9375rem; }
+.mass{ max-width:62ch; }
+.zahl{ font-variant-numeric:tabular-nums; font-feature-settings:'tnum' 1; }
+
+/* ---------- Logo ---------- */
+.lockup{ display:inline-flex; flex-direction:column; align-items:center; gap:.1em; line-height:1; }
+.lockup-reihe{ display:flex; align-items:center; gap:.42em; }
+.rad{ width:1.34em; height:1.34em; flex:none; color:var(--weiss); overflow:visible; }
+.rad circle,.rad path{ fill:none; stroke:currentColor; stroke-width:5.5; stroke-linecap:round; }
+.wortmarke{
+  font-weight:600; letter-spacing:-.035em; font-size:1em;
+  display:inline-flex; align-items:center; gap:.03em; white-space:nowrap;
+}
+.tafel{
+  display:inline-flex; align-items:center; justify-content:center;
+  background:var(--blau); color:#fff;
+  width:.78em; height:.78em; border-radius:.1em;
+  font-weight:700; font-size:.86em; letter-spacing:0;
+  transform:translateY(-.02em);
+}
+.script{ font-family:'Kaushan',cursive; font-weight:400; font-size:.62em; letter-spacing:0; margin-top:.12em; }
+
+.marke-gross{ font-size:clamp(2.2rem,8.5vw,3.6rem); }
+.marke-klein{ font-size:1.0625rem; }
+/* Der Fuss traegt das Lockup mit Schreibschrift. Die laeuft auf .62em,
+   deshalb braucht er mehr Grundgroesse, sonst faellt "Fahrschule" unter
+   die Lesbarkeitsgrenze. */
+.marke-fuss{ font-size:1.6rem; }
+
+/* ---------- Kopf ---------- */
+.kopf{
+  position:sticky; top:0; z-index:60;
+  background:color-mix(in srgb, var(--grund) 82%, transparent);
+  backdrop-filter:saturate(1.6) blur(18px);
+  -webkit-backdrop-filter:saturate(1.6) blur(18px);
+  border-bottom:1px solid transparent;
+  transition:border-color .35s var(--ease);
+}
+.kopf.fest{ border-bottom-color:var(--linie); }
+.kopf .bahn{ display:flex; align-items:center; justify-content:space-between; gap:1rem; min-height:60px; }
+.kopf a.marke{ color:inherit; text-decoration:none; }
+.kopf nav{ display:flex; align-items:center; gap:1.6rem; }
+.kopf nav a{ color:var(--grau); text-decoration:none; font-size:.9375rem; font-weight:500; transition:color .2s; }
+.kopf nav a:hover{ color:var(--weiss); }
+
+/* ---------- Menue auf Handybreite ----------
+   Die Seite ist mobil rund 13 Bildschirme hoch und die Preise liegen bei
+   Bildschirm 8. Ohne Sprungmenue ist die meistgesuchte Angabe unerreichbar. */
+.menu-knopf{
+  display:none; width:44px; height:44px; margin-right:-10px;
+  align-items:center; justify-content:center;
+  background:none; border:0; padding:0; cursor:pointer; color:var(--weiss);
+  -webkit-tap-highlight-color:transparent;
+}
+.menu-knopf svg{ width:24px; height:24px; fill:none; stroke:currentColor; stroke-width:1.6; stroke-linecap:round; }
+.menu-knopf path{ transition:transform .34s var(--ease); transform-origin:50% 50%; }
+.menu-knopf[aria-expanded="true"] .strich-o{ transform:translateY(4px) rotate(45deg); }
+.menu-knopf[aria-expanded="true"] .strich-u{ transform:translateY(-4px) rotate(-45deg); }
+
+/* Das Panel faehrt von rechts herein. Kurve und Dauer sind von bio-mio.ch
+   uebernommen, dort am 2026-08-15 aus den berechneten Stilen ausgelesen:
+   transform und visibility, 0.5s, cubic-bezier(.79,.14,.15,.86).
+   visibility statt display, damit die Verweise geschlossen nicht in der
+   Tabreihenfolge liegen und der Uebergang trotzdem laeuft. */
+.menu{
+  position:fixed; inset:0; z-index:50;
+  background:var(--grund);
+  /* 60px Kopfzeile plus Luft. Der Zustandsname heisst bewusst nicht
+     "offen": so heisst schon die Pille fuer die folgt-Platzhalter, und das
+     Panel hat deren padding und den gestrichelten Rahmen geerbt. */
+  padding-top:88px;
+  padding-inline:1.35rem;
+  padding-bottom:2rem;
+  overflow:hidden auto; overscroll-behavior:contain;
+  display:flex; flex-direction:column; gap:2.5rem;
+  transform:translateX(100%); visibility:hidden;
+  transition:transform .5s cubic-bezier(.79,.14,.15,.86),
+             visibility .5s cubic-bezier(.79,.14,.15,.86);
+}
+.menu.sichtbar{ transform:translateX(0); visibility:visible; }
+@supports (padding-bottom: env(safe-area-inset-bottom)){
+  .menu{ padding-bottom:calc(2rem + env(safe-area-inset-bottom)); }
+}
+
+.menu nav{ display:flex; flex-direction:column; align-items:flex-start; gap:0; }
+.menu nav a{
+  display:block; width:100%; padding-block:.72rem;
+  font-size:clamp(1.5rem,6.5vw,2rem); font-weight:600; letter-spacing:-.03em;
+  color:var(--weiss); text-decoration:none;
+}
+.menu nav a:active{ color:var(--blau-hell); }
+.menu-aktionen{ margin-top:auto; padding-top:2rem; border-top:1px solid var(--linie); display:grid; gap:.7rem; }
+
+@media (max-width:720px){
+  .kopf nav{ display:none; }
+  .menu-knopf{ display:flex; }
+}
+@media (min-width:721px){ .menu{ display:none !important; } }
+@media (prefers-reduced-motion:reduce){
+  .menu{ transition:visibility .01s; }
+  .menu-knopf path{ transition:none !important; }
+}
+
+/* ---------- Knöpfe ---------- */
+.knopf{
+  display:inline-flex; align-items:center; justify-content:center; gap:.55em;
+  min-height:52px; padding:0 1.45rem;
+  border-radius:9px; border:1px solid transparent;
+  font:inherit; font-weight:600; font-size:1.0625rem; letter-spacing:-.012em;
+  text-decoration:none; cursor:pointer; white-space:nowrap;
+  transition:background .22s var(--ease), border-color .22s var(--ease), color .22s var(--ease), transform .22s var(--ease);
+}
+.knopf:active{ transform:scale(.985); }
+.knopf-voll{ background:var(--blau); color:#fff; }
+.knopf-voll:hover{ background:#1785EE; }
+.knopf-linie{ border-color:#4A473F; color:var(--weiss); background:transparent; }
+.knopf-linie:hover{ border-color:#66625A; background:#1D1C19; }
+.knopf-breit{ width:100%; }
+.knopf svg{ width:1.15em; height:1.15em; flex:none; }
+.knopfreihe{ display:flex; flex-wrap:wrap; gap:.75rem; }
+@media (max-width:520px){ .knopfreihe{ flex-direction:column; } .knopfreihe .knopf{ width:100%; } }
+
+/* ---------- Hero ---------- */
+.hero{ padding-block:clamp(2.75rem,7vw,4.5rem) 0; text-align:center; }
+.hero .lockup{ margin-bottom:clamp(2rem,5.5vw,3.2rem); }
+.hero h1{ margin-bottom:1.15rem; }
+.hero .gross{ margin-inline:auto; margin-bottom:clamp(1.6rem,4vw,2.1rem); }
+.hero .knopfreihe{ justify-content:center; }
+.hero-bild{ margin-top:clamp(2.6rem,6vw,4rem); }
+
+/* ---------- Bildflächen ---------- */
+.bild{
+  position:relative; margin-top:clamp(2.6rem,6vw,4rem);
+  background:var(--flaeche); border-radius:var(--kurve);
+  overflow:hidden; display:grid; place-items:center;
+}
+/* Das Portraet im Hero ist hochformatig und bleibt es auch auf dem
+   Schreibtisch: ein Mensch im Querformat wird klein, und die Person ist
+   hier das Argument. Breite gedeckelt, damit es nicht ins Plakathafte
+   kippt. */
+.bild-hero{ aspect-ratio:4/5; max-width:30rem; margin-inline:auto; }
+.bild-hoch{ aspect-ratio:4/5; }
+.bild::after{ content:''; position:absolute; inset:0; border-radius:inherit; border:1px solid var(--linie); pointer-events:none; }
+.bild-inhalt{ text-align:center; color:var(--grau-still); display:grid; justify-items:center; gap:.9rem; padding:2rem; }
+.bild-inhalt .rad{ width:44px; height:44px; opacity:.3; }
+.bild-inhalt span{ font-size:.75rem; letter-spacing:.16em; text-transform:uppercase; font-weight:500; }
+.bild img{ width:100%; height:100%; object-fit:cover; display:block; }
+
+/* ---------- Abschnittskopf ---------- */
+.kopfzeile{ display:grid; gap:1.15rem; margin-bottom:clamp(2.1rem,4.5vw,3rem); }
+.kopfzeile p{ max-width:52ch; }
+
+/* ---------- Angebot ---------- */
+.angebot{ display:grid; gap:0; border-top:1px solid var(--linie); }
+.posten{
+  display:grid; gap:.7rem;
+  grid-template-columns:1fr; align-items:start;
+  padding-block:clamp(1.6rem,3.4vw,2.2rem);
+  border-bottom:1px solid var(--linie);
+}
+@media (min-width:820px){
+  .posten{ grid-template-columns:minmax(0,22rem) minmax(0,1fr); gap:3.5rem; }
+}
+.posten p{ max-width:54ch; color:var(--grau); }
+
+/* ---------- Strecke zum Fuehrerausweis ---------- */
+.strecke{ list-style:none; margin:0; padding:0; --marke:46px; }
+@media (min-width:820px){ .strecke{ --marke:54px; } }
+
+.halt{
+  position:relative; display:grid;
+  grid-template-columns:var(--marke) minmax(0,1fr);
+  gap:clamp(1.1rem,3.5vw,1.9rem);
+  padding-bottom:clamp(1.9rem,4.2vw,2.6rem);
+}
+.halt:last-child{ padding-bottom:0; }
+/* Die Schiene laeuft von Marke zu Marke und endet an der letzten. */
+.halt::before{
+  content:''; position:absolute; width:1px; background:var(--linie);
+  left:calc(var(--marke) / 2); top:var(--marke); bottom:0;
+}
+.halt:last-child::before{ display:none; }
+
+.halt-marke{
+  width:var(--marke); height:var(--marke); border-radius:99px;
+  border:1px solid var(--linie); background:var(--grund);
+  display:grid; place-items:center; color:var(--grau);
+}
+.halt-marke svg{
+  width:42%; height:42%; fill:none; stroke:currentColor;
+  stroke-width:1.7; stroke-linecap:round; stroke-linejoin:round;
+}
+.halt.bei-mir .halt-marke{ border-color:var(--blau); color:var(--blau-hell); }
+
+.halt-inhalt{ padding-top:.3rem; }
+.halt-inhalt h3{ margin-bottom:.5rem; }
+.halt-nr{ color:var(--grau-still); font-weight:500; font-variant-numeric:tabular-nums; margin-right:.5em; }
+.halt-inhalt p{ color:var(--grau); max-width:54ch; }
+.halt-inhalt .wer{ margin:0 0 .5rem; }
+
+.wer{
+  display:inline-flex; align-items:center; gap:.45em;
+  font-size:.8125rem; font-weight:600; letter-spacing:.02em;
+  color:var(--grau-still); margin-top:.35rem;
+}
+.wer.bei-ihr{ color:var(--blau-hell); }
+.punkt{ width:6px; height:6px; border-radius:99px; background:currentColor; flex:none; }
+
+/* ---------- Fakten- und Preiszeilen (dieselbe Zeile, zwei Zwecke) ---------- */
+.preise,.fakten{ border-top:1px solid var(--linie); }
+.preis,.faktum{
+  display:flex; align-items:baseline; justify-content:space-between;
+  gap:clamp(1rem,4vw,2rem); flex-wrap:wrap;
+  padding-block:clamp(1.1rem,2.3vw,1.4rem);
+  border-bottom:1px solid var(--linie);
+}
+/* Lange Werte brechen um, statt aus der Zeile zu laufen. */
+.preis dt,.faktum dt,.preis dd,.faktum dd{ min-width:0; overflow-wrap:break-word; }
+.preis dt,.faktum dt{ font-weight:500; font-size:clamp(1.05rem,2.2vw,1.25rem); letter-spacing:-.015em; }
+.preis dd,.faktum dd{ margin:0; color:var(--grau); font-size:1rem; text-align:right; }
+.faktum dt{ font-size:1.0625rem; font-weight:500; color:var(--grau); }
+.faktum dd{ color:var(--weiss); font-weight:500; }
+.offen{
+  display:inline-flex; align-items:center; gap:.6em;
+  padding:.32em .75em; border-radius:5px;
+  border:1px dashed #45423B; color:var(--grau-still);
+  font-size:.8125rem; font-weight:500; letter-spacing:.02em; white-space:nowrap;
+}
+dl{ margin:0; }
+
+/* ---------- Plaketten: die Kernwerte ----------
+   Fuer "Getriebe: Automat" braucht es keine Tabellenzeile. Label und Wert
+   nebeneinander, so eng wie eine Beschriftung. Ein noch unbekannter Wert
+   bekommt eine gestrichelte Grundlinie, wie ein Feld, das ausgefuellt
+   werden will. */
+.plaketten{ list-style:none; margin:0; padding:0; display:flex; flex-wrap:wrap; gap:.4rem; }
+.plakette{
+  display:inline-flex; align-items:baseline; gap:.55rem;
+  border:1px solid var(--linie); border-radius:6px;
+  padding:.42rem .7rem; line-height:1.25;
+}
+.pl-label{
+  font-size:.75rem; font-weight:600; letter-spacing:.14em;
+  text-transform:uppercase; color:var(--grau-still); white-space:nowrap;
+}
+.pl-wert{
+  font-size:1rem; font-weight:600; color:var(--weiss);
+  font-variant-numeric:tabular-nums; white-space:nowrap;
+}
+.pl-wert.leer{
+  color:var(--grau-still); font-weight:500;
+  border-bottom:1px dashed #45423B; padding-bottom:1px;
+}
+
+/* ---------- Klappen ---------- */
+.klappen-kopf{
+  margin:clamp(1.4rem,3vw,1.8rem) 0 .7rem;
+  font-size:.75rem; font-weight:600; letter-spacing:.14em;
+  text-transform:uppercase; color:var(--grau-still);
+}
+.klappen{ border-top:1px solid var(--linie); }
+.klappe{ border-bottom:1px solid var(--linie); }
+.klappe summary{
+  display:flex; align-items:center; justify-content:space-between; gap:1.25rem;
+  padding-block:.72rem; cursor:pointer; list-style:none;
+  font-size:1.0625rem; line-height:1.35; font-weight:500; letter-spacing:-.012em;
+  color:var(--weiss);
+}
+.klappe summary::-webkit-details-marker{ display:none; }
+.klappe summary::after{
+  content:''; flex:none; width:13px; height:13px;
+  background:
+    linear-gradient(var(--grau) 0 0) center/100% 1.5px no-repeat,
+    linear-gradient(var(--grau) 0 0) center/1.5px 100% no-repeat;
+  transition:background-size .25s var(--ease);
+}
+/* Offen wird aus dem Plus ein Minus: der senkrechte Balken faehrt auf
+   null. Bewusst ohne Drehung, sonst steht dort ein senkrechter Strich. */
+.klappe[open] summary::after{ background-size:100% 1.5px, 0 100%; }
+.klappe summary:hover{ color:var(--blau-hell); }
+.klappe-inhalt{ padding:0 0 .95rem; color:var(--grau); max-width:54ch; }
+@media (prefers-reduced-motion:reduce){ .klappe summary::after{ transition:none; } }
+@media (max-width:400px){ .klappe summary{ font-size:1rem; } }
+
+/* ---------- Anfrage ---------- */
+.anfrage{ background:var(--flaeche); border-radius:var(--kurve); padding:clamp(1.4rem,4vw,2.5rem); }
+.feldsatz{ border:0; margin:0; padding:0; display:grid; gap:.7rem; }
+.feldsatz + .feldsatz{ margin-top:1.75rem; }
+legend, .feldname{
+  padding:0; margin-bottom:.55rem; font-size:.8125rem; font-weight:600;
+  letter-spacing:.14em; text-transform:uppercase; color:var(--grau-still);
+}
+.zeile{ display:grid; gap:.7rem; }
+@media (min-width:640px){ .zeile-2{ grid-template-columns:1fr 1fr; } }
+
+label.feld{ display:grid; gap:.4rem; }
+label.feld > span{ font-size:.9375rem; font-weight:500; color:var(--grau); }
+input[type=text],input[type=tel],input[type=email],input[type=date],select,textarea{
+  width:100%; min-height:50px; padding:.75rem .95rem;
+  background:var(--grund); color:var(--weiss);
+  border:1px solid var(--linie); border-radius:8px;
+  font:inherit; font-size:1rem;
+  transition:border-color .2s var(--ease), background .2s var(--ease);
+}
+textarea{ min-height:112px; resize:vertical; line-height:1.55; }
+input:hover,select:hover,textarea:hover{ border-color:#45423B; }
+input:focus,select:focus,textarea:focus{ outline:none; border-color:var(--blau); background:#141311; }
+input::placeholder,textarea::placeholder{ color:var(--grau-still); opacity:1; }
+input[type=date]{ -webkit-appearance:none; appearance:none; }
+input[type=date]::-webkit-calendar-picker-indicator{ filter:invert(1) opacity(.75); cursor:pointer; padding:.25rem; }
+select{
+  -webkit-appearance:none; appearance:none; cursor:pointer;
+  background-image:url("data:image/svg+xml;charset=utf-8,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 12 8'%3E%3Cpath d='M1 1.5 6 6.5l5-5' fill='none' stroke='%239AA1AB' stroke-width='1.6' stroke-linecap='round'/%3E%3C/svg%3E");
+  background-repeat:no-repeat; background-position:right 1rem center; background-size:12px;
+  padding-right:2.75rem;
+}
+
+.wahlreihe{ display:flex; flex-wrap:wrap; gap:.5rem; }
+.wahl{ position:relative; }
+.wahl input{ position:absolute; inset:0; opacity:0; cursor:pointer; }
+.wahl span{
+  display:block; padding:.58rem 1rem; border-radius:7px;
+  border:1px solid var(--linie); color:var(--grau);
+  font-size:.9375rem; font-weight:500; cursor:pointer;
+  transition:border-color .2s var(--ease), color .2s var(--ease), background .2s var(--ease);
+}
+.wahl input:hover + span{ border-color:#30353D; color:var(--weiss); }
+.wahl input:checked + span{ border-color:var(--blau); background:rgba(15,118,216,.14); color:var(--weiss); }
+.wahl input:focus-visible + span{ outline:2px solid var(--blau-hell); outline-offset:3px; }
+
+.anfrage-fuss{ margin-top:1.9rem; display:grid; gap:1rem; }
+.anfrage-fuss .knopfreihe{ gap:.75rem; }
+.hinweis{ font-size:.875rem; color:var(--grau-still); max-width:52ch; }
+
+/* ---------- Kontakt ---------- */
+.kontakt{ display:grid; gap:0; border-top:1px solid var(--linie); }
+.draht{
+  display:flex; align-items:center; justify-content:space-between; gap:1.5rem;
+  padding-block:clamp(1.1rem,2.3vw,1.35rem);
+  border-bottom:1px solid var(--linie);
+  color:inherit; text-decoration:none;
+  transition:padding-inline-start .25s var(--ease);
+}
+a.draht:hover{ padding-inline-start:.6rem; }
+.draht-was{ display:grid; gap:.15rem; }
+.draht-was b{ font-weight:600; font-size:clamp(1.05rem,2.2vw,1.2rem); letter-spacing:-.015em; }
+.draht-was small{ color:var(--grau-still); font-size:.9375rem; }
+.pfeil{ color:var(--grau-still); flex:none; transition:transform .25s var(--ease), color .25s var(--ease); }
+a.draht:hover .pfeil{ transform:translateX(4px); color:var(--blau-hell); }
+
+/* ---------- Fuss ---------- */
+.fuss{ padding-block:clamp(2.3rem,4.5vw,3.4rem) clamp(1.6rem,3vw,2.3rem); border-top:1px solid var(--linie); }
+.fuss .bahn{ display:flex; flex-wrap:wrap; align-items:flex-end; justify-content:space-between; gap:2rem; }
+.fuss-links{ display:flex; flex-wrap:wrap; gap:1.4rem; }
+.fuss-links a{ color:var(--grau-still); text-decoration:none; font-size:.9375rem; }
+.fuss-links a:hover{ color:var(--weiss); }
+
+/* ---------- Bewegung: ein Auftritt ----------
+   Der versteckte Ausgangszustand haengt an .js. Ohne Skript steht der
+   Herotext sofort da, statt unsichtbar zu bleiben. */
+.js .auftritt > *{ opacity:0; transform:translateY(18px); }
+.auftritt.los > *{ opacity:1; transform:none; transition:opacity .9s var(--ease), transform .9s var(--ease); }
+.auftritt.los > *:nth-child(1){ transition-delay:.05s; }
+.auftritt.los > *:nth-child(2){ transition-delay:.16s; }
+.auftritt.los > *:nth-child(3){ transition-delay:.25s; }
+.auftritt.los > *:nth-child(4){ transition-delay:.33s; }
+.auftritt.los > *:nth-child(5){ transition-delay:.4s; }
+.js .rad-zug{ stroke-dasharray:var(--laenge); stroke-dashoffset:var(--laenge); }
+.js .los .rad-zug{ transition:stroke-dashoffset 1.4s var(--ease) .1s; stroke-dashoffset:0; }
+
+@media (prefers-reduced-motion:reduce){
+  .js .auftritt > *{ opacity:1 !important; transform:none !important; transition:none !important; }
+  .js .rad-zug{ stroke-dasharray:none !important; stroke-dashoffset:0 !important; }
+  .knopf,.draht,.pfeil,.wahl span,input,select,textarea{ transition:none !important; }
+}
+
+.versteckt{
+  position:absolute; width:1px; height:1px; padding:0; margin:-1px;
+  overflow:hidden; clip:rect(0 0 0 0); white-space:nowrap; border:0;
+}
+</style>
+
+<script>document.documentElement.className += ' js';</script>
+
+<!--
+  RICHTUNGSVERTRAG · Rahels Fahrschule · One-Pager
+  THESIS: Ein schwarzes Feld, in dem nur ihr eigenes Zeichen, ein Satz und eine
+    Handlung stehen. Verweigert die Kategorie-Anordnung aus Stockfoto, drei
+    Kaertchen und gruenem WhatsApp-Knopf.
+  OWN-WORLD: Warmes Anthrazit #171614, warm gebrochenes Off-White, das L-Blau
+    ihrer Klebefolie als einzige Signalfarbe. Kanten statt Pillen (9-10px),
+    gestrichelte Mittellinie als Abschnittstrenner, durchgezogene Schiene als
+    Fuehrung. Switzer eng gesetzt. Keine Kaertchen, keine Icon-Reihen.
+    Register: moderne Schweizer Fahrschule, nicht Premium-Tech (2026-08-16).
+  STORY: Er versteht in zwei Sekunden, wer sie ist und wo. Er glaubt, dass hier
+    eine Person unterrichtet, keine Firma. Er schreibt ihr, statt anzurufen.
+  FIRST VIEWPORT: Lockup zentriert im schwarzen Feld, darunter die Zeile in
+    Displaygroesse, darunter Ort und Kategorien in Grau, darunter zwei
+    Trefferflaechen nebeneinander, WhatsApp zuerst, darunter die Bildflaeche.
+  FORM: Vom Nutzer gesetzt (edel, Apple-Register), schlaegt den Wurf.
+    Seed 524ecf07, Runde 4, Karte "logogefuehrt" plus Aufbau "fotogefuehrt".
+  FINISH: unreviewed and undocumented is unfinished; this build ends with the
+    finish review, the verdict, and DESIGN.md
+
+  ERZAEHLPERSPEKTIVE: Rahel spricht in der Ich-Form, der Besucher wird geduzt.
+    Festgelegt am 2026-08-15. Die Seite geht nicht live an sie, sondern als
+    Entwurf: sie liest ihre Saetze, aendert sie und hat das letzte Wort.
+    Jede neue Zeile in derselben Stimme schreiben. Ausgenommen sind nur die
+    vorgefertigten WhatsApp-Texte, die schreibt der Besucher an Rahel.
+-->
+
+<header class="kopf" id="kopf">
+  <div class="bahn">
+    <a class="marke" href="#oben" aria-label="Rahels Fahrschule, zum Seitenanfang">
+      <span class="lockup marke-klein">
+        <span class="lockup-reihe">
+          <svg class="rad" viewBox="0 0 100 100" aria-hidden="true" focusable="false">
+            <circle cx="50" cy="50" r="43"/>
+            <circle cx="50" cy="50" r="8.5"/>
+            <path d="M41.5 50H7"/><path d="M58.5 50H93"/><path d="M50 58.5V93"/>
+          </svg>
+          <span class="wortmarke">Rahe<span class="tafel" aria-hidden="true">L</span>s</span>
+        </span>
+      </span>
+    </a>
+    <nav aria-label="Seitenbereiche">
+      <a href="#fahrstunden">Fahrstunden</a>
+      <a href="#preise">Preise</a>
+      <a href="#termin">Termin</a>
+    </nav>
+
+    <button class="menu-knopf" id="menu-knopf" type="button"
+            aria-expanded="false" aria-controls="menu" aria-label="Menü öffnen">
+      <svg viewBox="0 0 24 24" aria-hidden="true" focusable="false">
+        <path class="strich-o" d="M4 8.5h16"/>
+        <path class="strich-u" d="M4 16.5h16"/>
+      </svg>
+    </button>
+  </div>
+</header>
+
+<div class="menu" id="menu">
+  <nav aria-label="Alle Bereiche">
+    <a href="#warum">Warum bei mir</a>
+    <a href="#fahrstunden">Fahrstunden</a>
+    <a href="#vku">Verkehrskunde</a>
+    <a href="#weg">Weg zum Führerausweis</a>
+    <a href="#preise">Preise</a>
+    <a href="#rahel">Zu mir</a>
+    <a href="#termin">Termin anfragen</a>
+    <a href="#kontakt">Kontakt</a>
+  </nav>
+  <div class="menu-aktionen">
+    <a class="knopf knopf-voll knopf-breit" href="#" data-wa="Hallo Rahel, ich möchte mit Fahrstunden starten.">
+      <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12.04 2C6.58 2 2.13 6.45 2.13 11.91c0 1.75.46 3.45 1.32 4.95L2 22l5.25-1.38a9.9 9.9 0 0 0 4.79 1.22h.01c5.46 0 9.91-4.45 9.91-9.91 0-2.65-1.03-5.14-2.9-7.01A9.82 9.82 0 0 0 12.04 2Zm0 18.15h-.01a8.2 8.2 0 0 1-4.19-1.15l-.3-.18-3.12.82.83-3.04-.2-.31a8.22 8.22 0 0 1-1.26-4.38c0-4.54 3.7-8.23 8.25-8.23 2.2 0 4.27.86 5.83 2.42a8.18 8.18 0 0 1 2.41 5.82c0 4.54-3.7 8.23-8.24 8.23Zm4.52-6.16c-.25-.12-1.47-.72-1.69-.81-.23-.08-.39-.12-.56.13-.16.24-.64.8-.78.97-.15.16-.29.18-.53.06-.25-.13-1.05-.39-1.99-1.23-.74-.66-1.23-1.47-1.38-1.72-.14-.25-.01-.38.11-.5.11-.11.25-.29.37-.44.13-.15.17-.25.25-.41.09-.17.04-.31-.02-.43-.06-.12-.56-1.35-.76-1.84-.2-.49-.4-.42-.56-.43h-.47c-.17 0-.43.06-.66.31-.22.25-.86.85-.86 2.07 0 1.22.89 2.39 1.01 2.56.12.16 1.74 2.66 4.22 3.73.59.25 1.05.4 1.41.52.59.19 1.13.16 1.56.1.47-.07 1.47-.6 1.68-1.19.2-.58.2-1.08.14-1.18-.06-.11-.22-.17-.47-.29Z"/></svg>
+      Über WhatsApp schreiben
+    </a>
+    <a class="knopf knopf-linie knopf-breit zahl" href="tel:+41793055570">079 305 55 70</a>
+  </div>
+</div>
+
+<main id="oben">
+
+  <!-- ============ Hero ============ -->
+  <section class="hero">
+    <div class="bahn auftritt" id="hero">
+      <span class="lockup marke-gross">
+        <span class="lockup-reihe">
+          <svg class="rad" viewBox="0 0 100 100" aria-hidden="true" focusable="false">
+            <circle class="rad-zug" cx="50" cy="50" r="43"/>
+            <circle cx="50" cy="50" r="8.5"/>
+            <path d="M41.5 50H7"/><path d="M58.5 50H93"/><path d="M50 58.5V93"/>
+          </svg>
+          <span class="wortmarke">Rahe<span class="tafel" aria-hidden="true">L</span>s</span>
+        </span>
+        <span class="script">Fahrschule</span>
+      </span>
+
+      <h1>Fahren lernen.<br>Bei Rahel.</h1>
+
+      <p class="gross">Kategorie&nbsp;B &amp; VKU · Gelterkinden</p>
+
+      <div class="knopfreihe">
+        <a class="knopf knopf-voll" href="#" data-wa="Hallo Rahel, ich möchte mit Fahrstunden starten.">
+          <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12.04 2C6.58 2 2.13 6.45 2.13 11.91c0 1.75.46 3.45 1.32 4.95L2 22l5.25-1.38a9.9 9.9 0 0 0 4.79 1.22h.01c5.46 0 9.91-4.45 9.91-9.91 0-2.65-1.03-5.14-2.9-7.01A9.82 9.82 0 0 0 12.04 2Zm0 18.15h-.01a8.2 8.2 0 0 1-4.19-1.15l-.3-.18-3.12.82.83-3.04-.2-.31a8.22 8.22 0 0 1-1.26-4.38c0-4.54 3.7-8.23 8.25-8.23 2.2 0 4.27.86 5.83 2.42a8.18 8.18 0 0 1 2.41 5.82c0 4.54-3.7 8.23-8.24 8.23Zm4.52-6.16c-.25-.12-1.47-.72-1.69-.81-.23-.08-.39-.12-.56.13-.16.24-.64.8-.78.97-.15.16-.29.18-.53.06-.25-.13-1.05-.39-1.99-1.23-.74-.66-1.23-1.47-1.38-1.72-.14-.25-.01-.38.11-.5.11-.11.25-.29.37-.44.13-.15.17-.25.25-.41.09-.17.04-.31-.02-.43-.06-.12-.56-1.35-.76-1.84-.2-.49-.4-.42-.56-.43h-.47c-.17 0-.43.06-.66.31-.22.25-.86.85-.86 2.07 0 1.22.89 2.39 1.01 2.56.12.16 1.74 2.66 4.22 3.73.59.25 1.05.4 1.41.52.59.19 1.13.16 1.56.1.47-.07 1.47-.6 1.68-1.19.2-.58.2-1.08.14-1.18-.06-.11-.22-.17-.47-.29Z"/></svg>
+          Über WhatsApp schreiben
+        </a>
+        <!-- Ziel ist bewusst #fahrstunden und nicht #preise: dort beginnt der
+             inhaltliche Teil, und die Preistabelle steht bis auf Weiteres
+             sechsmal auf "folgt". Sobald echte Zahlen drin sind, kann das
+             Ziel auf #preise wechseln. -->
+        <a class="knopf knopf-linie" href="#fahrstunden">Angebot &amp; Preise</a>
+      </div>
+    </div>
+
+    <!--
+      TODO Rahel: Hier gehoert ihr Portraet hin, und es ist das wichtigste
+      fehlende Stueck der Seite. Gebraucht wird eine Aufnahme, auf der sie
+      klar die Hauptperson ist, hochformatig 4:5, am oder beim Auto, bei
+      Tageslicht. Kein Text ins Bild, der steht darueber.
+      Zweitwichtigstes Motiv waere eine echte Fahrsituation von der
+      Beifahrerseite. Keine KI-Bilder neben ihrem Namen.
+    -->
+    <div class="bahn hero-bild">
+      <figure class="bild bild-hero" style="margin-block:0;">
+        <div class="bild-inhalt">
+          <svg class="rad" viewBox="0 0 100 100" aria-hidden="true" focusable="false">
+            <circle cx="50" cy="50" r="43"/><circle cx="50" cy="50" r="8.5"/>
+            <path d="M41.5 50H7"/><path d="M58.5 50H93"/><path d="M50 58.5V93"/>
+          </svg>
+          <span>Porträt von Rahel folgt</span>
+        </div>
+      </figure>
+    </div>
+  </section>
+
+  <!-- ============ Warum bei Rahel ============ -->
+  <section id="warum">
+    <div class="bahn">
+      <div class="kopfzeile">
+        <h2>Eine Fahrlehrerin,<br>ein Auto, dieselbe<br>Person in jeder Lektion.</h2>
+        <p class="mass still">Ich bin Rahel. Wenn du bei mir Fahrstunden nimmst, sitze jedes Mal ich neben dir. Ich betreue bewusst nur eine überschaubare Zahl von Fahrschülerinnen und Fahrschülern gleichzeitig. Keine wechselnden Fahrlehrer, kein fremdes Auto kurz vor der Prüfung, und du musst nichts zweimal erklären.</p>
+      </div>
+
+      <!-- Die zweite Bildflaeche ist hier bewusst weg. Das Portraet sitzt
+           jetzt im Hero, wo es die Aussage traegt. Zwei graue Kaesten auf
+           einer Seite sehen nach Vorlage aus, einer nach Baustelle. -->
+
+      <!--
+        TODO Rahel: Unterrichtsstil. Der wichtigste fehlende Inhalt der ganzen
+        Seite. Hier gehoert hin, wie es ist, bei ihr fahren zu lernen. Nicht
+        selbst formulieren, sondern mit ihren eigenen Antworten fuellen, in
+        der Ich-Form wie der Rest der Seite:
+          - Wie erklaert sie etwas, das nicht auf Anhieb sitzt?
+          - Wie geht sie mit Fehlern um?
+          - Was macht sie mit jemandem, der nervoes ist?
+          - Wie direkt sagt sie, was nicht stimmt?
+          - Was ist ihr beim Fahrenlernen am wichtigsten?
+          - Bei welchen Schuelern funktioniert ihre Art besonders gut?
+        Sobald die Antworten da sind, dieses Kommentarzeichen entfernen und
+        den Block darunter fuellen. Struktur steht, Text fehlt.
+
+        <div class="kopfzeile" style="margin-top:var(--luft);">
+          <h2>Wie es ist, bei mir<br>fahren zu lernen.</h2>
+          <p class="mass still">HIER RAHELS EIGENE WORTE, IN DER ICH-FORM</p>
+        </div>
+      -->
+    </div>
+  </section>
+
+  <hr class="strich">
+
+  <!-- ============ Fahrstunden ============ -->
+  <section id="fahrstunden">
+    <div class="bahn">
+      <div class="kopfzeile">
+        <h2>Fahrstunden.</h2>
+        <p class="mass still">Kategorie B, vom ersten Mal hinter dem Steuer bis zur praktischen Prüfung. So viele Lektionen, wie du brauchst.</p>
+      </div>
+
+      <!-- Drei Kernwerte offen, der organisatorische Rest eingeklappt.
+           TODO Rahel: Getriebe (Automat, Handschaltung oder beides) und die
+           Dauer einer Lektion in Minuten. Sobald bekannt, class="leer" beim
+           Wert entfernen und den Text ersetzen. -->
+      <ul class="plaketten">
+        <li class="plakette"><span class="pl-label">Kategorie</span><span class="pl-wert">B</span></li>
+        <li class="plakette"><span class="pl-label">Getriebe</span><span class="pl-wert leer">folgt</span></li>
+        <li class="plakette"><span class="pl-label">Lektion</span><span class="pl-wert leer">folgt</span></li>
+      </ul>
+
+      <h3 class="klappen-kopf">Rund um die Fahrstunden</h3>
+
+      <!-- TODO Rahel: Alle fuenf Antworten fehlen. Fragen bleiben stehen,
+           die Antwort ersetzt jeweils die folgt-Zeile. Was sich als
+           irrelevant herausstellt, ersatzlos loeschen. -->
+      <div class="klappen">
+        <details class="klappe">
+          <summary>Wo starten die Fahrstunden?</summary>
+          <div class="klappe-inhalt"><span class="offen">folgt</span></div>
+        </details>
+        <details class="klappe">
+          <summary>Wo bin ich unterwegs?</summary>
+          <div class="klappe-inhalt"><span class="offen">folgt</span></div>
+        </details>
+        <details class="klappe">
+          <summary>Wann kann ich Fahrstunden nehmen?</summary>
+          <div class="klappe-inhalt"><span class="offen">folgt</span></div>
+        </details>
+        <details class="klappe">
+          <summary>Mit welchem Auto fahre ich?</summary>
+          <div class="klappe-inhalt"><span class="offen">folgt</span></div>
+        </details>
+        <details class="klappe">
+          <summary>Was gilt, wenn ich absagen muss?</summary>
+          <div class="klappe-inhalt"><span class="offen">folgt</span></div>
+        </details>
+      </div>
+    </div>
+  </section>
+
+  <hr class="strich">
+
+  <!-- ============ VKU ============ -->
+  <section id="vku">
+    <div class="bahn">
+      <div class="kopfzeile">
+        <h2>Verkehrskunde.</h2>
+        <!-- Formulierung zu den gesetzlichen Vorgaben bewusst unveraendert
+             uebernommen. Wird vor der Veroeffentlichung separat geprueft. -->
+        <p class="mass still">Die acht obligatorischen Lektionen, die du vor der praktischen Prüfung gemacht haben musst. Ich habe die Berechtigung dafür und gebe den Kurs selbst.</p>
+      </div>
+
+      <!-- TODO Rahel: Ort, naechste Termine und Anmeldeweg fehlen. Ausserdem
+           bestaetigen lassen, ob sie den Kurs wirklich selbst durchfuehrt
+           oder in einem Verbund. Falls Verbund, den Satz oben anpassen. -->
+      <dl class="fakten">
+        <div class="faktum"><dt>Umfang</dt><dd>Acht Lektionen in vier Teilen</dd></div>
+        <div class="faktum"><dt>Ort</dt><dd><span class="offen">folgt</span></dd></div>
+        <div class="faktum"><dt>Nächste Termine</dt><dd><span class="offen">folgt</span></dd></div>
+        <div class="faktum"><dt>Anmeldung</dt><dd><span class="offen">folgt</span></dd></div>
+      </dl>
+    </div>
+  </section>
+
+  <!-- ============ Weg ============ -->
+  <section id="weg">
+    <div class="bahn">
+      <div class="kopfzeile">
+        <h2>Der Weg zum<br>Führerausweis.</h2>
+        <p class="mass still">Zehn Etappen vom Nothelferkurs bis zum Ausweis. Zwei davon gehst du mit mir, die anderen erledigst du woanders.</p>
+      </div>
+
+      <!--
+        RECHTLICHE ANGABEN: Fristen und Ablauf recherchiert am 2026-08-15.
+        Belegt sind: Nothelferzertifikat sechs Jahre gueltig; Sehtest beim
+        Einreichen des Antrags hoechstens 24 Monate alt; Lernfahrausweis ab
+        17 und 24 Monate gueltig; Theoriepruefung 50 Fragen; VKU acht
+        Lektionen und seit 1.1.2021 unbefristet gueltig, muss vor der
+        praktischen Pruefung erledigt sein; praktische Pruefung ab 18, wer
+        den Lernfahrausweis vor dem 20. Altersjahr erwirbt, muss ihn zwoelf
+        Monate besitzen; Fuehrerausweis auf Probe drei Jahre, der
+        Weiterbildungstag (WAB, ein Tag zu sieben Stunden) muss aber innert
+        zwoelf Monaten nach der Pruefung absolviert sein, sonst Busse.
+        Korrigiert am 2026-08-15: hier stand vorher, der Kurs habe drei Jahre
+        Zeit. Aufgefallen beim Abgleich mit fahrschulelustenberger.ch und
+        danach an kantonalen Quellen geprueft.
+        TODO: Vor der Veroeffentlichung mit Rahel und dem Strassenverkehrsamt
+        Baselland gegenlesen. Kantonale Abweichungen sind moeglich, besonders
+        bei Formularbezug, Wohnsitzbestaetigung und Anmeldeweg.
+        TODO Rahel: Wie lange dauert es in BL vom Anmelden bis zum Termin fuer
+        die praktische Pruefung? Lustenberger nennt drei bis acht Wochen, das
+        gilt aber fuer deren Kanton und wird nicht uebernommen.
+      -->
+      <ol class="strecke">
+
+        <li class="halt">
+          <span class="halt-marke" aria-hidden="true">
+            <svg viewBox="0 0 24 24"><rect x="3" y="6.5" width="18" height="13.5" rx="2"/><path d="M9 6.5V4.5h6v2"/><path d="M12 10.5v6M9 13.5h6"/></svg>
+          </span>
+          <div class="halt-inhalt">
+            <span class="wer"><i class="punkt"></i>Woanders</span>
+            <h3><span class="halt-nr">1</span>Nothelferkurs</h3>
+            <p>Erste Hilfe für den Strassenverkehr. Das Zertifikat ist sechs Jahre gültig, und ohne kommst du nicht an den Lernfahrausweis.</p>
+          </div>
+        </li>
+
+        <li class="halt">
+          <span class="halt-marke" aria-hidden="true">
+            <svg viewBox="0 0 24 24"><path d="M2 12s3.6-6 10-6 10 6 10 6-3.6 6-10 6-10-6-10-6Z"/><circle cx="12" cy="12" r="2.6"/></svg>
+          </span>
+          <div class="halt-inhalt">
+            <span class="wer"><i class="punkt"></i>Optiker</span>
+            <h3><span class="halt-nr">2</span>Sehtest</h3>
+            <p>Beim Optiker oder beim Augenarzt. Das Ergebnis kommt auf dein Antragsformular und darf beim Einreichen höchstens 24 Monate alt sein.</p>
+          </div>
+        </li>
+
+        <li class="halt">
+          <span class="halt-marke" aria-hidden="true">
+            <svg viewBox="0 0 24 24"><rect x="4.5" y="3" width="15" height="18" rx="2"/><path d="M8.5 8h7M8.5 12h7M8.5 16h4"/></svg>
+          </span>
+          <div class="halt-inhalt">
+            <span class="wer"><i class="punkt"></i>Gemeinde</span>
+            <h3><span class="halt-nr">3</span>Antrag ausfüllen</h3>
+            <p>Das Formular bekommst du beim Strassenverkehrsamt oder von mir. Wohnsitz bestätigen lassen bei der Einwohnergemeinde oder auf dem Polizeiposten, aktuelles Passfoto dazu.</p>
+          </div>
+        </li>
+
+        <li class="halt">
+          <span class="halt-marke" aria-hidden="true">
+            <svg viewBox="0 0 24 24"><rect x="2.5" y="5" width="19" height="14" rx="2"/><path d="m3.2 7 8.8 6 8.8-6"/></svg>
+          </span>
+          <div class="halt-inhalt">
+            <span class="wer"><i class="punkt"></i>Strassenverkehrsamt</span>
+            <h3><span class="halt-nr">4</span>Antrag einschicken</h3>
+            <p>Vollständig ausgefüllt ans Strassenverkehrsamt Baselland. Danach bekommst du die Anmeldekarte für die Theorieprüfung.</p>
+          </div>
+        </li>
+
+        <li class="halt">
+          <span class="halt-marke" aria-hidden="true">
+            <svg viewBox="0 0 24 24"><rect x="5" y="4" width="14" height="17" rx="2"/><path d="M9.5 4V2.8h5V4"/><path d="m9.5 12.5 2 2 4-4.5"/></svg>
+          </span>
+          <div class="halt-inhalt">
+            <span class="wer"><i class="punkt"></i>Strassenverkehrsamt</span>
+            <h3><span class="halt-nr">5</span>Theorieprüfung</h3>
+            <p>50 Fragen, bei denen auch mehrere Antworten richtig sein können. Anmelden kannst du dich mit der zugeschickten Karte oder online, sobald du dich bereit fühlst.</p>
+          </div>
+        </li>
+
+        <li class="halt">
+          <span class="halt-marke" aria-hidden="true">
+            <svg viewBox="0 0 24 24"><rect x="2.5" y="5" width="19" height="14" rx="2"/><circle cx="8.5" cy="11" r="2"/><path d="M14 10.5h4M14 14h4M5.4 16c.7-1.3 1.8-2 3.1-2s2.4.7 3.1 2"/></svg>
+          </span>
+          <div class="halt-inhalt">
+            <span class="wer"><i class="punkt"></i>Strassenverkehrsamt</span>
+            <h3><span class="halt-nr">6</span>Lernfahrausweis</h3>
+            <p>Kommt nach bestandener Theorieprüfung und ist 24 Monate gültig. Beantragen kannst du ihn ab 17.</p>
+          </div>
+        </li>
+
+        <li class="halt bei-mir">
+          <span class="halt-marke" aria-hidden="true">
+            <svg viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"/><circle cx="12" cy="12" r="2.1"/><path d="M9.9 12H3M14.1 12H21M12 14.1V21"/></svg>
+          </span>
+          <div class="halt-inhalt">
+            <span class="wer bei-ihr"><i class="punkt"></i>Bei mir</span>
+            <h3><span class="halt-nr">7</span>Fahrstunden</h3>
+            <p>Ab jetzt darfst du fahren. Wir üben, so lange du brauchst, und ich sage dir ehrlich, wo du stehst.</p>
+          </div>
+        </li>
+
+        <li class="halt bei-mir">
+          <span class="halt-marke" aria-hidden="true">
+            <svg viewBox="0 0 24 24"><rect x="3" y="4" width="18" height="12.5" rx="2"/><path d="M12 16.5V21M8.5 21h7"/><path d="M7.5 8.5h9M7.5 12h5.5"/></svg>
+          </span>
+          <div class="halt-inhalt">
+            <span class="wer bei-ihr"><i class="punkt"></i>Bei mir</span>
+            <h3><span class="halt-nr">8</span>Verkehrskunde&nbsp;VKU</h3>
+            <p>Acht Lektionen. Seit 2021 unbefristet gültig, muss aber erledigt sein, bevor du zur praktischen Prüfung antrittst.</p>
+          </div>
+        </li>
+
+        <li class="halt">
+          <span class="halt-marke" aria-hidden="true">
+            <svg viewBox="0 0 24 24"><path d="M5.5 21V3.5"/><path d="M5.5 4.5h11.5l-2.2 3.6 2.2 3.6H5.5"/></svg>
+          </span>
+          <div class="halt-inhalt">
+            <span class="wer"><i class="punkt"></i>Strassenverkehrsamt</span>
+            <h3><span class="halt-nr">9</span>Praktische Prüfung</h3>
+            <p>Frühestens ab 18. Wer den Lernfahrausweis vor dem 20. Geburtstag bekommen hat, muss ihn zwölf Monate besitzen. Ich melde dich an, wenn es so weit ist.</p>
+          </div>
+        </li>
+
+        <li class="halt">
+          <span class="halt-marke" aria-hidden="true">
+            <svg viewBox="0 0 24 24"><rect x="2.5" y="5" width="19" height="14" rx="2"/><path d="m8 12.2 2.6 2.6L16.2 9"/></svg>
+          </span>
+          <div class="halt-inhalt">
+            <span class="wer"><i class="punkt"></i>Woanders</span>
+            <h3><span class="halt-nr">10</span>Führerausweis auf Probe</h3>
+            <p>Drei Jahre auf Probe. Den Weiterbildungstag musst du aber innert eines Jahres nach der Prüfung machen, sonst wird es teuer. Den Kurs biete ich nicht an.</p>
+          </div>
+        </li>
+
+      </ol>
+    </div>
+  </section>
+
+  <hr class="strich">
+
+  <!-- ============ Preise ============ -->
+  <section id="preise">
+    <div class="bahn">
+      <div class="kopfzeile">
+        <h2>Preise.</h2>
+        <p class="mass still">Sie stehen noch nicht fest. Sobald sie es tun, stehen sie hier und nicht auf Anfrage.</p>
+      </div>
+
+      <!-- TODO Rahel: Alle Betraege fehlen. Dazu klaeren, welche Zeilen es
+           ueberhaupt gibt. Was nicht existiert, wird geloescht, nicht mit
+           "auf Anfrage" gefuellt. Bei Fahrlektion und Abo gehoert die Dauer
+           bzw. die Anzahl Lektionen in den Titel, sonst ist der Preis nicht
+           vergleichbar. -->
+      <dl class="preise">
+        <div class="preis">
+          <dt>Fahrlektion</dt>
+          <dd><span class="offen">folgt</span></dd>
+        </div>
+        <div class="preis">
+          <dt>Mehrfachabo</dt>
+          <dd><span class="offen">folgt</span></dd>
+        </div>
+        <div class="preis">
+          <dt>Verkehrskunde&nbsp;VKU</dt>
+          <dd><span class="offen">folgt</span></dd>
+        </div>
+        <div class="preis">
+          <dt>Prüfungsfahrt mit ihrem Auto</dt>
+          <dd><span class="offen">folgt</span></dd>
+        </div>
+        <div class="preis">
+          <dt>Administration</dt>
+          <dd><span class="offen">folgt</span></dd>
+        </div>
+        <div class="preis">
+          <dt>Absagen einer Lektion</dt>
+          <dd><span class="offen">folgt</span></dd>
+        </div>
+      </dl>
+    </div>
+  </section>
+
+  <hr class="strich">
+
+  <!-- ============ Rahel ============ -->
+  <section id="rahel">
+    <div class="bahn">
+      <div class="kopfzeile"><h2>Zu mir.</h2></div>
+
+      <!-- Die vier ausgefuellten Zeilen stammen aus der Fahrlehrerliste des
+           Kantons Basel-Landschaft, Stand 07.08.2026. Nichts davon ist
+           geschaetzt.
+           TODO Rahel: Ausbildung und Berufsjahre fehlen. Wenn sie dazu nichts
+           sagen will, beide Zeilen loeschen statt ungefaehr fuellen. -->
+      <dl class="fakten">
+        <div class="faktum"><dt>Name</dt><dd>Rahel Schaffner</dd></div>
+        <div class="faktum"><dt>Fahrlehrerin</dt><dd>Kategorie B</dd></div>
+        <div class="faktum"><dt>Zusatzberechtigung</dt><dd>Verkehrskunde&nbsp;VKU</dd></div>
+        <div class="faktum"><dt>Eingetragen</dt><dd>Fahrlehrerliste Kanton BL</dd></div>
+        <div class="faktum"><dt>Ausbildung</dt><dd><span class="offen">folgt</span></dd></div>
+        <div class="faktum"><dt>Fahrlehrerin seit</dt><dd><span class="offen">folgt</span></dd></div>
+      </dl>
+
+      <p class="leise" style="margin-top:1.6rem; max-width:54ch;">Ich unterrichte neben meinem Beruf. Daher die kleine Zahl an Fahrschülern und daher läuft der erste Kontakt am besten schriftlich.</p>
+
+      <!-- TODO: Bewertungen. Es gibt keine belegten, deshalb steht hier
+           nichts. Erst einbauen, wenn echte Rueckmeldungen von Schuelern
+           vorliegen und Rahel der Veroeffentlichung zugestimmt hat. -->
+    </div>
+  </section>
+
+  <!-- ============ Termin ============ -->
+  <section id="termin">
+    <div class="bahn">
+      <div class="kopfzeile">
+        <h2>Termin anfragen.</h2>
+        <p class="mass still">Sag mir, wann es dir passt. Ich melde mich und bestätige.</p>
+      </div>
+
+      <form class="anfrage" id="anfrage" novalidate>
+        <fieldset class="feldsatz">
+          <legend>Wer bist du</legend>
+          <div class="zeile zeile-2">
+            <label class="feld"><span>Name</span>
+              <input type="text" name="name" autocomplete="name" placeholder="Vor- und Nachname" required>
+            </label>
+            <label class="feld"><span>Handynummer</span>
+              <input type="tel" name="tel" autocomplete="tel" inputmode="tel" placeholder="079 000 00 00" required>
+            </label>
+          </div>
+        </fieldset>
+
+        <fieldset class="feldsatz">
+          <legend>Worum geht es</legend>
+          <div class="wahlreihe" role="group">
+            <label class="wahl"><input type="radio" name="was" value="Fahrstunden" checked><span>Fahrstunden</span></label>
+            <label class="wahl"><input type="radio" name="was" value="Verkehrskunde VKU"><span>Verkehrskunde VKU</span></label>
+            <label class="wahl"><input type="radio" name="was" value="Beides"><span>Beides</span></label>
+            <label class="wahl"><input type="radio" name="was" value="Weiss noch nicht"><span>Weiss noch nicht</span></label>
+          </div>
+        </fieldset>
+
+        <fieldset class="feldsatz">
+          <legend>Wo stehst du gerade</legend>
+          <div class="wahlreihe" role="group">
+            <label class="wahl"><input type="radio" name="stand" value="Starte gerade erst" checked><span>Starte gerade erst</span></label>
+            <label class="wahl"><input type="radio" name="stand" value="Hatte schon Fahrstunden"><span>Hatte schon Fahrstunden</span></label>
+            <label class="wahl"><input type="radio" name="stand" value="Bereite mich auf die Prüfung vor"><span>Vor der Prüfung</span></label>
+          </div>
+        </fieldset>
+
+        <fieldset class="feldsatz">
+          <legend>Wann würde es dir passen</legend>
+          <div class="zeile zeile-2">
+            <label class="feld"><span>Erster Wunschtag</span>
+              <input type="date" name="tag1" required>
+            </label>
+            <label class="feld"><span>Zweiter Wunschtag</span>
+              <input type="date" name="tag2">
+            </label>
+          </div>
+          <div class="wahlreihe" role="group" aria-label="Tageszeit" style="margin-top:.6rem;">
+            <label class="wahl"><input type="checkbox" name="zeit" value="Vormittag"><span>Vormittag</span></label>
+            <label class="wahl"><input type="checkbox" name="zeit" value="Nachmittag"><span>Nachmittag</span></label>
+            <label class="wahl"><input type="checkbox" name="zeit" value="Abend"><span>Abend</span></label>
+            <label class="wahl"><input type="checkbox" name="zeit" value="Samstag"><span>Samstag</span></label>
+          </div>
+        </fieldset>
+
+        <fieldset class="feldsatz">
+          <legend>Noch etwas</legend>
+          <label class="feld">
+            <span class="versteckt">Nachricht</span>
+            <textarea name="text" placeholder="Hast du schon den Lernfahrausweis? Etwas, das sie wissen sollte?"></textarea>
+          </label>
+        </fieldset>
+
+        <div class="anfrage-fuss">
+          <div class="knopfreihe">
+            <button class="knopf knopf-voll" type="submit" data-weg="wa">
+              <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12.04 2C6.58 2 2.13 6.45 2.13 11.91c0 1.75.46 3.45 1.32 4.95L2 22l5.25-1.38a9.9 9.9 0 0 0 4.79 1.22h.01c5.46 0 9.91-4.45 9.91-9.91 0-2.65-1.03-5.14-2.9-7.01A9.82 9.82 0 0 0 12.04 2Zm0 18.15h-.01a8.2 8.2 0 0 1-4.19-1.15l-.3-.18-3.12.82.83-3.04-.2-.31a8.22 8.22 0 0 1-1.26-4.38c0-4.54 3.7-8.23 8.25-8.23 2.2 0 4.27.86 5.83 2.42a8.18 8.18 0 0 1 2.41 5.82c0 4.54-3.7 8.23-8.24 8.23Zm4.52-6.16c-.25-.12-1.47-.72-1.69-.81-.23-.08-.39-.12-.56.13-.16.24-.64.8-.78.97-.15.16-.29.18-.53.06-.25-.13-1.05-.39-1.99-1.23-.74-.66-1.23-1.47-1.38-1.72-.14-.25-.01-.38.11-.5.11-.11.25-.29.37-.44.13-.15.17-.25.25-.41.09-.17.04-.31-.02-.43-.06-.12-.56-1.35-.76-1.84-.2-.49-.4-.42-.56-.43h-.47c-.17 0-.43.06-.66.31-.22.25-.86.85-.86 2.07 0 1.22.89 2.39 1.01 2.56.12.16 1.74 2.66 4.22 3.73.59.25 1.05.4 1.41.52.59.19 1.13.16 1.56.1.47-.07 1.47-.6 1.68-1.19.2-.58.2-1.08.14-1.18-.06-.11-.22-.17-.47-.29Z"/></svg>
+              Anfrage über WhatsApp senden
+            </button>
+            <button class="knopf knopf-linie" type="submit" data-weg="mail">Lieber per Mail</button>
+          </div>
+          <p class="hinweis" id="anfrage-hinweis" role="status">Der Knopf öffnet WhatsApp oder dein Mailprogramm mit der fertig ausgefüllten Nachricht. Du schickst sie selbst ab, es wird nichts gespeichert.</p>
+        </div>
+      </form>
+    </div>
+  </section>
+
+  <hr class="strich">
+
+  <!-- ============ Kontakt ============ -->
+  <section id="kontakt">
+    <div class="bahn">
+      <div class="kopfzeile"><h2>Kontakt.</h2></div>
+
+      <div class="kontakt">
+        <a class="draht" href="#" data-wa="Hallo Rahel, ich habe eine Frage zur Fahrschule.">
+          <span class="draht-was"><b>WhatsApp</b><small>Der schnellste Weg zu mir</small></span>
+          <svg class="pfeil" width="20" height="20" viewBox="0 0 20 20" fill="none" aria-hidden="true"><path d="M4 10h12m0 0-5-5m5 5-5 5" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/></svg>
+        </a>
+
+        <a class="draht" href="#" data-mail="1">
+          <span class="draht-was"><b>Mail</b><small>Für alles, was etwas länger ist</small></span>
+          <svg class="pfeil" width="20" height="20" viewBox="0 0 20 20" fill="none" aria-hidden="true"><path d="M4 10h12m0 0-5-5m5 5-5 5" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/></svg>
+        </a>
+
+        <a class="draht" href="tel:+41793055570">
+          <span class="draht-was"><b class="zahl">079 305 55 70</b><small>Wenn du lieber sprichst</small></span>
+          <svg class="pfeil" width="20" height="20" viewBox="0 0 20 20" fill="none" aria-hidden="true"><path d="M4 10h12m0 0-5-5m5 5-5 5" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/></svg>
+        </a>
+
+        <div class="draht">
+          <!-- TODO Rahel: Einzugsgebiet bestaetigen. Bis dahin steht hier nur
+               der belegte Ort, nicht die vermutete Region. -->
+          <span class="draht-was"><b>Gelterkinden BL</b><small>Kategorie B und Verkehrskunde</small></span>
+        </div>
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer class="fuss">
+  <div class="bahn">
+    <span class="lockup marke-fuss" style="align-items:flex-start;">
+      <span class="lockup-reihe">
+        <svg class="rad" viewBox="0 0 100 100" aria-hidden="true" focusable="false">
+          <circle cx="50" cy="50" r="43"/><circle cx="50" cy="50" r="8.5"/>
+          <path d="M41.5 50H7"/><path d="M58.5 50H93"/><path d="M50 58.5V93"/>
+        </svg>
+        <span class="wortmarke">Rahe<span class="tafel" aria-hidden="true">L</span>s</span>
+      </span>
+      <span class="script" style="margin-left:1.9em;">Fahrschule</span>
+    </span>
+    <div class="fuss-links">
+      <a href="impressum.html">Impressum</a>
+      <a href="datenschutz.html">Datenschutz</a>
+    </div>
+  </div>
+</footer>
+
+<script>
+(function(){
+  'use strict';
+
+  var NUMMER = '41793055570';
+  var MAIL   = ['rahelschaffner','gmx.ch'].join('@');
+
+  /* --- Lenkrad-Kreis fuer den Strichzug vermessen --- */
+  document.querySelectorAll('.rad-zug').forEach(function(el){
+    var l = el.getTotalLength ? el.getTotalLength() : 270;
+    el.style.setProperty('--laenge', l);
+  });
+
+  /* --- Ein Auftritt, sonst nichts --- */
+  requestAnimationFrame(function(){
+    var hero = document.getElementById('hero');
+    if (hero) hero.classList.add('los');
+  });
+
+  /* --- Kopfzeile bekommt eine Linie, sobald gescrollt wird --- */
+  var kopf = document.getElementById('kopf');
+  var stand = false;
+  addEventListener('scroll', function(){
+    var jetzt = scrollY > 8;
+    if (jetzt !== stand){ stand = jetzt; kopf.classList.toggle('fest', jetzt); }
+  }, {passive:true});
+
+  /* --- Direktverweise auf WhatsApp und Mail --- */
+  function waLink(text){
+    return 'https://wa.me/' + NUMMER + '?text=' + encodeURIComponent(text);
+  }
+  document.querySelectorAll('[data-wa]').forEach(function(a){
+    a.href = waLink(a.getAttribute('data-wa'));
+    a.target = '_blank';
+    a.rel = 'noopener';
+  });
+  document.querySelectorAll('[data-mail]').forEach(function(a){
+    a.href = 'mailto:' + MAIL + '?subject=' + encodeURIComponent('Anfrage Fahrschule');
+  });
+
+  /* --- Menue auf Handybreite --- */
+  (function(){
+    var knopf = document.getElementById('menu-knopf');
+    var panel = document.getElementById('menu');
+    if (!knopf || !panel) return;
+
+    var zuletztFokussiert = null;
+
+    function fokussierbare(){
+      return panel.querySelectorAll('a[href], button:not([disabled])');
+    }
+
+    function istOffen(){ return panel.classList.contains('sichtbar'); }
+
+    function auf(){
+      zuletztFokussiert = document.activeElement;
+      document.documentElement.style.overflow = 'hidden';
+      document.body.style.overflow = 'hidden';
+      panel.classList.add('sichtbar');
+      knopf.setAttribute('aria-expanded', 'true');
+      knopf.setAttribute('aria-label', 'Menü schliessen');
+      /* Erst fokussieren, wenn die Sichtbarkeit umgeschlagen ist. Ein
+         Element mit visibility:hidden nimmt keinen Fokus an, der Aufruf
+         verpufft dann still und der Fokus bleibt am Seitenanfang. */
+      requestAnimationFrame(function(){
+        requestAnimationFrame(function(){
+          var erstes = fokussierbare()[0];
+          /* preventScroll, sonst scrollt der Browser den fokussierten Link
+             in den Blick und schiebt den ersten Eintrag unter die Kopfzeile. */
+          if (erstes && istOffen()) erstes.focus({ preventScroll: true });
+        });
+      });
+    }
+
+    function zu(fokusZurueck){
+      panel.classList.remove('sichtbar');
+      knopf.setAttribute('aria-expanded', 'false');
+      knopf.setAttribute('aria-label', 'Menü öffnen');
+      document.documentElement.style.overflow = '';
+      document.body.style.overflow = '';
+      if (fokusZurueck !== false && zuletztFokussiert) zuletztFokussiert.focus();
+    }
+
+    knopf.addEventListener('click', function(){
+      if (istOffen()) zu(); else auf();
+    });
+
+    /* Ein Sprungziel schliesst das Menue, der Fokus bleibt beim Ziel. */
+    panel.querySelectorAll('nav a').forEach(function(a){
+      a.addEventListener('click', function(){ zu(false); });
+    });
+    panel.querySelectorAll('.menu-aktionen a').forEach(function(a){
+      a.addEventListener('click', function(){ zu(false); });
+    });
+
+    document.addEventListener('keydown', function(e){
+      if (!istOffen()) return;
+      if (e.key === 'Escape'){ e.preventDefault(); zu(); return; }
+      if (e.key !== 'Tab') return;
+      var f = fokussierbare();
+      if (!f.length) return;
+      var erst = f[0], letzt = f[f.length - 1];
+      var ziele = [].slice.call(f).concat([knopf]);
+      if (ziele.indexOf(document.activeElement) === -1){ e.preventDefault(); erst.focus(); return; }
+      if (e.shiftKey && document.activeElement === erst){ e.preventDefault(); knopf.focus(); }
+      else if (!e.shiftKey && document.activeElement === knopf){ e.preventDefault(); erst.focus(); }
+      else if (!e.shiftKey && document.activeElement === letzt){ e.preventDefault(); knopf.focus(); }
+    });
+
+    /* Wird das Fenster breit, verschwindet der Knopf: Menue mitschliessen. */
+    matchMedia('(min-width: 721px)').addEventListener('change', function(e){
+      if (e.matches && istOffen()) zu(false);
+    });
+  })();
+
+  /* --- Terminanfrage: fertige Nachricht bauen --- */
+  var form = document.getElementById('anfrage');
+  if (!form) return;
+  var hinweis = document.getElementById('anfrage-hinweis');
+
+  var heute = new Date();
+  var iso = new Date(heute.getTime() - heute.getTimezoneOffset()*60000).toISOString().slice(0,10);
+  form.querySelectorAll('input[type=date]').forEach(function(f){ f.min = iso; });
+
+  function datum(wert){
+    if (!wert) return '';
+    var t = wert.split('-');
+    return t[2] + '.' + t[1] + '.' + t[0];
+  }
+
+  function nachricht(){
+    var d = new FormData(form);
+    var zeiten = d.getAll('zeit');
+    var z = [];
+    z.push('Hallo Rahel, ich möchte einen Termin abmachen.');
+    z.push('');
+    z.push('Name: ' + (d.get('name') || '').trim());
+    z.push('Nummer: ' + (d.get('tel') || '').trim());
+    z.push('Thema: ' + d.get('was'));
+    z.push('Stand: ' + d.get('stand'));
+    var tage = [datum(d.get('tag1')), datum(d.get('tag2'))].filter(Boolean);
+    if (tage.length) z.push('Wunschtage: ' + tage.join(' oder '));
+    if (zeiten.length) z.push('Tageszeit: ' + zeiten.join(', '));
+    var text = (d.get('text') || '').trim();
+    if (text) { z.push(''); z.push(text); }
+    return z.join('\n');
+  }
+
+  function fehlt(){
+    var leer = [];
+    var name = form.querySelector('[name=name]');
+    var tel  = form.querySelector('[name=tel]');
+    var tag1 = form.querySelector('[name=tag1]');
+    if (!name.value.trim()) leer.push(name);
+    if (!tel.value.trim())  leer.push(tel);
+    if (!tag1.value)        leer.push(tag1);
+    return leer;
+  }
+
+  form.addEventListener('submit', function(e){ e.preventDefault(); });
+
+  form.querySelectorAll('button[type=submit]').forEach(function(knopf){
+    knopf.addEventListener('click', function(e){
+      e.preventDefault();
+      var leer = fehlt();
+      if (leer.length){
+        hinweis.textContent = 'Es fehlt noch: Name, Nummer und ein Wunschtag. Dann kann ich dir antworten.';
+        hinweis.style.color = 'var(--blau-hell)';
+        leer[0].focus();
+        return;
+      }
+      hinweis.textContent = 'Die Nachricht ist fertig. Schick sie im geöffneten Fenster ab.';
+      hinweis.style.color = '';
+      var txt = nachricht();
+      if (knopf.getAttribute('data-weg') === 'mail'){
+        location.href = 'mailto:' + MAIL
+          + '?subject=' + encodeURIComponent('Terminanfrage Fahrschule')
+          + '&body=' + encodeURIComponent(txt);
+      } else {
+        window.open(waLink(txt), '_blank', 'noopener');
+      }
+    });
+  });
+})();
+</script>
+
+<script type="application/ld+json">
+{
+  "@context":"https://schema.org",
+  "@type":"DrivingSchool",
+  "name":"Rahels Fahrschule",
+  "description":"Fahrstunden Kategorie B und Verkehrskundeunterricht in Gelterkinden BL.",
+  "telephone":"+41793055570",
+  "address":{"@type":"PostalAddress","addressLocality":"Gelterkinden","postalCode":"4460","addressRegion":"BL","addressCountry":"CH"},
+  "areaServed":{"@type":"AdministrativeArea","name":"Oberbaselbiet"},
+  "employee":{"@type":"Person","name":"Rahel Schaffner","jobTitle":"Fahrlehrerin"}
+}
+</script>
