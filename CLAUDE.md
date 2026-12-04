@@ -28,7 +28,7 @@ Eigene Webseite für Rahel Schaffner, Fahrlehrerin in Gelterkinden BL (Kategorie
 ## Geplant, nur wenn Adrians Fotos kommen (20.12.2026)
 
 - **Cockpit als fester Hintergrund** der ganzen Seite (Foto vom Cockpit des Ford Puma, ca. 60 Grad vom Beifahrersitz). Über den Abschnitten ein Schleier (hell bzw. dunkel), damit die Texte lesbar bleiben. An **drei Stellen ein „Fenster“ ohne Schleier**, etwa eine halbe bis zwei Drittel Bildschirmhöhe, mit weichem Übergang: nach dem Hero, vor dem Weg zum Führerausweis, vor Termin buchen. Querformat für Computer, Hochformat fürs Handy. Kommen keine passenden Fotos, bleibt es weg (Dani, 1.12.2026).
-- **Autotür-Intro** mit einem echten Foto der Fahrertür (seitlich, Logo in der Mitte) statt des jetzigen Auto-Fotos.
+- **Autotür-Intro** (am 4.12.2026 wieder entfernt, Dani): Beim ersten Besuch pro Sitzung füllt ein Foto der Fahrertür den Bildschirm mit „Willkommen auf meiner Webseite“, nach gut 2 Sekunden oder bei Klick/Scrollen/Tippen schwingt die Tür auf (Scharnier vorne), „Überspringen“ oben rechts, nicht bei „Bewegung reduzieren“ und nicht bei Sprung auf einen Abschnitt. Der fertige Code steht in Commit `9c02736`, wieder einbauen sobald Adrians Foto der Fahrertür (seitlich, Logo in der Mitte) da ist.
 
 ## Preise und Domain
 
@@ -71,7 +71,6 @@ Reines HTML, CSS und JavaScript, kein Build-Schritt, kein PHP. Inhalte stehen fe
 ## Eigenheiten
 
 - Erzählperspektive: Rahel spricht in der Ich-Form, Besucher werden geduzt. Übernommene Texte der Verkehrsschule (Weg, FAQ) bleiben wie dort.
-- **Autotür-Intro** (Dani, 1.12.2026, zum Zeigen für Rahel): Beim ersten Besuch pro Sitzung füllt das Auto-Foto den Bildschirm mit „Willkommen auf meiner Webseite“, nach gut 2 Sekunden oder bei Klick/Scrollen/Tippen schwingt die Tür auf (Scharnier vorne). „Überspringen“ oben rechts. Nicht bei „Bewegung reduzieren“, nicht bei Sprung auf einen Abschnitt (#…). Nach dem 20.12. mit Adrians Foto der Fahrertür ersetzen. Noch nicht entschieden, ob es so live geht.
 - Back-to-Top: zufällig eine Schweizer Ampel (rot, rot und gelb, grün, dann los) oder ein Pylon, der wackelt und abhebt.
 - Footer: „Website by AVADAM“, Link in neuem Tab. Facebook als graues „f“-Signet.
 - Fuss-Animation: Im Fuss steht zuerst nur Rahels Auto (gezeichneter Ford Puma). Kommt der Fuss ins Bild, fährt es rund 3 Sekunden nach links, dreht eine Runde genau um das Lenkrad im Logo, die gerade Spur verschwindet, der Ring wird zum Lenkrad und das Logo blendet ein. Verlässt man den Fuss, steht das Auto nach 2 Sekunden wieder parkiert und fährt beim nächsten Mal erneut. Ohne JavaScript oder mit „Bewegung reduzieren“ steht nur das Logo da.

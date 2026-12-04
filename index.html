@@ -26,10 +26,6 @@
   }
   setz();
   window.rfModus={ setz:setz, schluessel:k };
-  /* Autotür-Intro: einmal pro Sitzung, nicht bei "Bewegung reduzieren", nicht bei Sprung auf einen Abschnitt */
-  try{
-    if (!sessionStorage.getItem('rf-tuer') && !location.hash && !matchMedia('(prefers-reduced-motion: reduce)').matches) d.classList.add('mit-tuer');
-  }catch(e){}
   schmal.addEventListener('change', setz);
   hell.addEventListener('change', setz);
 })();
@@ -214,36 +210,6 @@ p{ margin:0; }
 .logo-kopf{ width:84px; --rad-strich:5; }
 .logo-gross{ width:clamp(16rem,48vw,27rem); margin-inline:auto; --rad-strich:2.6; }
 .logo-fuss{ width:9.5rem; --rad-strich:3.5; }
-
-/* ---------- Autotür-Intro (Dani, 1.12.2026) ----------
-   Beim ersten Besuch pro Sitzung: das Auto-Foto füllt den Bildschirm, darauf
-   „Willkommen auf meiner Webseite“, nach gut 2 Sekunden (oder beim Scrollen,
-   Tippen, Klick) schwingt die Tür nach vorne auf und gibt die Seite frei.
-   Die Seite liegt die ganze Zeit fertig dahinter (für Google). */
-.tuer-buehne{ display:none; position:fixed; inset:0; z-index:200; perspective:1800px; perspective-origin:0% 50%; }
-.mit-tuer .tuer-buehne{ display:block; }
-.mit-tuer, .mit-tuer body{ overflow:hidden; }
-.tuer-buehne.weg{ pointer-events:none; }
-.tuer-schatten{ position:absolute; inset:0; background:#000; opacity:.55; transition:opacity 1.1s ease .15s; }
-.tuer-buehne.auf .tuer-schatten{ opacity:0; }
-.tuer{
-  position:absolute; inset:0; transform-origin:0% 50%;
-  background:#111 url("bilder/auto-1000.webp") 46% 58% / cover no-repeat;
-  transition:transform 1.25s cubic-bezier(.55,.05,.25,1), filter 1.25s ease;
-  will-change:transform;
-}
-.tuer::after{ content:''; position:absolute; inset:0; background:linear-gradient(90deg, transparent 70%, rgba(0,0,0,.45) 100%); }
-@media (max-aspect-ratio:1/1){ .tuer{ background-position:37% 55%; } }
-.tuer-buehne.auf .tuer{ transform:rotateY(-104deg); filter:brightness(.55); }
-.tuer-unten{ position:absolute; left:0; right:0; bottom:clamp(2rem,8vh,5rem); display:grid; justify-items:center; padding:0 1.2rem; transition:opacity .35s ease; }
-.tuer-buehne.auf .tuer-unten, .tuer-buehne.auf .tuer-ueberspringen{ opacity:0; }
-.tuer-knopf{ font:inherit; font-weight:600; font-size:clamp(1.15rem,2.8vw,1.55rem); letter-spacing:-.01em;
-  padding:1.05rem 2.1rem; border-radius:12px; border:0; cursor:pointer; color:#fff; background:#0F76D8;
-  box-shadow:0 10px 30px rgba(0,0,0,.45); animation:tuer-gruss .7s var(--ease) .2s both; }
-.tuer-knopf:hover{ background:#1785EE; }
-@keyframes tuer-gruss{ from{ opacity:0; transform:translateY(14px); } to{ opacity:1; transform:none; } }
-.tuer-ueberspringen{ position:absolute; top:1rem; right:1rem; z-index:2; font:inherit; font-size:.9rem; color:#fff;
-  background:rgba(0,0,0,.45); border:1px solid rgba(255,255,255,.35); border-radius:99px; padding:.45rem .95rem; cursor:pointer; transition:opacity .3s; }
 
 /* ---------- Kopf ---------- */
 .kopf{
@@ -800,16 +766,6 @@ a.draht:hover .pfeil{ transform:translateX(4px); color:var(--blau-hell); }
     Jede neue Zeile in derselben Stimme schreiben. Ausgenommen sind nur die
     vorgefertigten WhatsApp-Texte, die schreibt der Besucher an Rahel.
 -->
-
-<!-- Autotür-Intro, siehe CSS „Autotür-Intro“ -->
-<div class="tuer-buehne" id="tuer-buehne" aria-hidden="true">
-  <div class="tuer-schatten"></div>
-  <div class="tuer"></div>
-  <button class="tuer-ueberspringen" type="button" id="tuer-skip" tabindex="-1">Überspringen</button>
-  <div class="tuer-unten">
-    <button class="tuer-knopf" type="button" id="tuer-knopf" tabindex="-1">Willkommen auf meiner Webseite</button>
-  </div>
-</div>
 
 <!-- Rahels Logo als Vektor, aus ihrer PDF (CorelDRAW, 1.12.2026), einmal
      definiert und dreimal verwendet. Schreibschrift und Rand passen sich
@@ -1940,28 +1896,6 @@ a.draht:hover .pfeil{ transform:translateX(4px); color:var(--blau-hell); }
       }
     });
   });
-})();
-</script>
-
-<script>
-/* Autotür-Intro: öffnet nach gut 2 Sekunden von selbst, sofort bei Klick, Scrollen, Tippen oder Taste */
-(function(){
-  var d = document.documentElement;
-  if (!d.classList.contains('mit-tuer')) return;
-  var b = document.getElementById('tuer-buehne');
-  var offen = false;
-  try { sessionStorage.setItem('rf-tuer', '1'); } catch(e){}
-  function fertig(){ d.classList.remove('mit-tuer'); }
-  function oeffnen(){
-    if (offen) return; offen = true;
-    b.classList.add('auf');
-    setTimeout(function(){ b.classList.add('weg'); }, 1100);
-    setTimeout(fertig, 1450);
-  }
-  document.getElementById('tuer-knopf').addEventListener('click', oeffnen);
-  document.getElementById('tuer-skip').addEventListener('click', function(){ offen = true; fertig(); });
-  setTimeout(oeffnen, 2300);
-  ['wheel','touchmove','keydown'].forEach(function(t){ addEventListener(t, oeffnen, { once:true, passive:true }); });
 })();
 </script>
 

@@ -2,6 +2,11 @@
 
 Was wann geändert wurde, neueste Einträge oben.
 
+## 4. Dezember 2026
+
+**Autotür-Intro wieder entfernt** · Dani mit Claude
+Kommt wieder, sobald Adrians Foto der Fahrertür da ist. Der Code steht in Commit `9c02736`.
+
 ## 1. Dezember 2026
 
 **Vorschaubild und App-Symbol** · Dani mit Claude
