@@ -2,6 +2,11 @@
 
 Was wann geändert wurde, neueste Einträge oben.
 
+## 21. Dezember 2026
+
+**Gutschein und Drucksachen geplant** · Dani mit Claude
+Gutschein mit freiem Betrag, zwei Varianten (mit TWINT-Zahlungslink oder nur Anfrage an Rahel) in der CLAUDE.md festgehalten. Dazu Visitenkarten und Facebook-Bilder aus einer Hand. Noch nichts an der Seite geändert.
+
 ## 4. Dezember 2026
 
 **Autotür-Intro wieder entfernt** · Dani mit Claude
