@@ -7,6 +7,9 @@ Was wann geändert wurde, neueste Einträge oben.
 **Adrians Fotos auf der Seite** · Dani mit Claude
 Hero zeigt Rahel mit dem Auto statt nur das Auto (Computer A7408377 quer, Handy A7408372 hoch). „Über mich“ mit Foto A7408381 neben den Angaben. Alte Autobilder entfernt.
 
+**Andere Fotos** · Dani mit Claude
+Hero auch auf dem Handy 1A (A7408377), weil Rahel dort von innen heraus lacht. „Über mich“ jetzt 1B (A7408379), unten rund 17 % Gras abgeschnitten.
+
 ## 21. Dezember 2026
 
 **Gutschein und Drucksachen geplant** · Dani mit Claude
