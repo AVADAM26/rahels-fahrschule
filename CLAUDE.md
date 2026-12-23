@@ -44,7 +44,7 @@ Mit Logo und Adrians Fotos auch gestalten: Gutschein-Vorlage, Visitenkarten als 
 ## Preise und Domain
 
 - Einzellektion 45 Minuten CHF 90.00, Doppellektion 90 Minuten CHF 180.00 (Rahel, 1.12.2026). VKU CHF 190.00 wie auf der Seite der Verkehrsschule, dort nachschauen, wenn er ändert.
-- Domain: Rahel besitzt `rahels-fahrschule.ch` (hosttech, seit 2022), möchte aber lieber `rahelsfahrschule.ch` ohne Bindestrich. Die schien am 1.12.2026 frei, Dani klärt mit Rahel.
+- Domain: **`rahelsfahrschule.ch`** (ohne Bindestrich), definitiv, von Rahel bezahlt und gesichert (Dani, 23.12.2026). `rahels-fahrschule.ch` (hosttech, seit 2022) gehört ihr ebenfalls. Auf der Visitenkarte steht `rahelsfahrschule.ch`.
 
 ## Texte aus Sicht 2027
 

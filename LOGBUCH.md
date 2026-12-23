@@ -4,6 +4,9 @@ Was wann geändert wurde, neueste Einträge oben.
 
 ## 23. Dezember 2026
 
+**Domain steht fest** · Dani mit Claude
+`rahelsfahrschule.ch` ist von Rahel bezahlt und gesichert. An der Seite noch nichts geändert, Umstellung beim Livegang.
+
 **Administration gestrichen** · Dani mit Claude
 Die Zeile „Administration“ bei den Preisen ist weg.
 
