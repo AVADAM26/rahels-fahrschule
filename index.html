@@ -11,7 +11,8 @@
 <meta name="robots" content="noindex, nofollow">
 <link rel="icon" href="favicon.svg" type="image/svg+xml">
 <link rel="apple-touch-icon" href="apple-touch-icon.png">
-<link rel="preload" as="image" href="bilder/auto-1000.webp" imagesrcset="bilder/auto-480.webp 480w, bilder/auto-800.webp 800w, bilder/auto-1000.webp 1000w" imagesizes="(min-width:1100px) 1000px, 92vw" fetchpriority="high">
+<link rel="preload" as="image" media="(max-width:600px)" href="bilder/hero-hoch-800.webp" imagesrcset="bilder/hero-hoch-480.webp 480w, bilder/hero-hoch-800.webp 800w" imagesizes="92vw" fetchpriority="high">
+<link rel="preload" as="image" media="(min-width:601px)" href="bilder/hero-1200.webp" imagesrcset="bilder/hero-800.webp 800w, bilder/hero-1200.webp 1200w, bilder/hero-1600.webp 1600w" imagesizes="(min-width:1100px) 992px, 92vw" fetchpriority="high">
 <!-- Hell/Dunkel. Am Computer und Laptop (ab 1024px) richtet sich die Seite
      immer nach der Einstellung des Geraets. Auf Handy und Tablet gibt es
      zusaetzlich einen Schalter, die eigene Wahl wird gemerkt. Wunsch Daniel,
@@ -352,8 +353,13 @@ p{ margin:0; }
    kippt. */
 .bild-hero{ aspect-ratio:4/5; max-width:30rem; margin-inline:auto; }
 .bild-hoch{ aspect-ratio:4/5; }
-/* Platzhalter bis zu Adrians Fotos (20.12.2026): das Fahrschulauto. */
-.bild-auto{ aspect-ratio:1000/511; max-width:62rem; margin-inline:auto; }
+.bild-rahel{ aspect-ratio:3/2; max-width:62rem; margin-inline:auto; }
+.bild-rahel picture,.bild-rahel img{ display:block; width:100%; height:100%; object-fit:cover; }
+@media (max-width:600px){ .bild-rahel{ aspect-ratio:4/5; } }
+.ueber-raster{ display:grid; gap:clamp(2rem,5vw,4rem); align-items:end; }
+.ueber-raster .bild{ margin:0 auto; width:100%; max-width:26rem; aspect-ratio:4/5; }
+.ueber-raster img{ display:block; width:100%; height:100%; object-fit:cover; }
+@media (min-width:900px){ .ueber-raster{ grid-template-columns:minmax(0,.8fr) minmax(0,1.2fr); } }
 .bild::after{ content:''; position:absolute; inset:0; border-radius:inherit; border:1px solid var(--linie); pointer-events:none; }
 .bild-inhalt{ text-align:center; color:var(--grau-still); display:grid; justify-items:center; gap:.9rem; padding:2rem; }
 .bild-inhalt .rad{ width:44px; height:44px; opacity:.3; }
@@ -848,15 +854,17 @@ a.draht:hover .pfeil{ transform:translateX(4px); color:var(--blau-hell); }
       </div>
     </div>
 
-    <!-- Platzhalter: das Fahrschulauto (Foto aus dem VKU-Projekt). Adrian
-         fotografiert am 20.12.2026, dann kommt hier Rahel mit dem Auto hin.
-         Die Bildflaeche bleibt querformatig, solange das Auto das Motiv ist. -->
+    <!-- Rahel mit dem Auto, Fotos Adrian von Arb (20.12.2026). Computer A7408377
+         quer, Handy A7408372 hoch mit derselben Geste. -->
     <div class="bahn hero-bild">
-      <figure class="bild bild-auto" style="margin-block:0;">
-        <img src="bilder/auto-1000.webp"
-             srcset="bilder/auto-480.webp 480w, bilder/auto-800.webp 800w, bilder/auto-1000.webp 1000w"
-             sizes="(min-width:1100px) 1000px, 92vw" width="1000" height="511"
-             alt="Rahels Fahrschulauto mit Logo und Telefonnummer" fetchpriority="high" decoding="async">
+      <figure class="bild bild-rahel" style="margin-block:0;">
+        <picture>
+          <source media="(max-width:600px)" srcset="bilder/hero-hoch-480.webp 480w, bilder/hero-hoch-800.webp 800w" sizes="92vw" width="800" height="1000">
+          <img src="bilder/hero-1200.webp"
+               srcset="bilder/hero-800.webp 800w, bilder/hero-1200.webp 1200w, bilder/hero-1600.webp 1600w"
+               sizes="(min-width:1100px) 992px, 92vw" width="1200" height="800"
+               alt="Rahel Schaffner beim Fahrschulauto in Gelterkinden, Daumen hoch" fetchpriority="high" decoding="async">
+        </picture>
       </figure>
     </div>
   </section>
@@ -1183,14 +1191,21 @@ a.draht:hover .pfeil{ transform:translateX(4px); color:var(--blau-hell); }
            geschaetzt.
            TODO Rahel: Ausbildung und Berufsjahre fehlen. Wenn sie dazu nichts
            sagen will, beide Zeilen loeschen statt ungefaehr fuellen. -->
+      <div class="ueber-raster">
+        <figure class="bild">
+          <img src="bilder/rahel-800.webp" srcset="bilder/rahel-480.webp 480w, bilder/rahel-800.webp 800w"
+               sizes="(min-width:900px) 400px, 92vw" width="800" height="1000" loading="lazy" decoding="async"
+               alt="Rahel Schaffner lächelnd vor ihrem Fahrschulauto">
+        </figure>
       <dl class="fakten">
-        <div class="faktum"><dt>Name</dt><dd>Rahel Schaffner</dd></div>
-        <div class="faktum"><dt>Fahrlehrerin</dt><dd>Kategorie B</dd></div>
-        <div class="faktum"><dt>Zusatzberechtigung</dt><dd>Verkehrskunde&nbsp;VKU</dd></div>
-        <div class="faktum"><dt>Eingetragen</dt><dd>Fahrlehrerliste Kanton BL</dd></div>
-        <div class="faktum"><dt>Ausbildung</dt><dd><span class="offen">folgt</span></dd></div>
-        <div class="faktum"><dt>Fahrlehrerin seit</dt><dd><span class="offen">folgt</span></dd></div>
-      </dl>
+          <div class="faktum"><dt>Name</dt><dd>Rahel Schaffner</dd></div>
+          <div class="faktum"><dt>Fahrlehrerin</dt><dd>Kategorie B</dd></div>
+          <div class="faktum"><dt>Zusatzberechtigung</dt><dd>Verkehrskunde&nbsp;VKU</dd></div>
+          <div class="faktum"><dt>Eingetragen</dt><dd>Fahrlehrerliste Kanton BL</dd></div>
+          <div class="faktum"><dt>Ausbildung</dt><dd><span class="offen">folgt</span></dd></div>
+          <div class="faktum"><dt>Fahrlehrerin seit</dt><dd><span class="offen">folgt</span></dd></div>
+        </dl>
+      </div>
 
 
       <!-- TODO: Bewertungen. Es gibt keine belegten, deshalb steht hier
