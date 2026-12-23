@@ -4,6 +4,9 @@ Was wann geändert wurde, neueste Einträge oben.
 
 ## 23. Dezember 2026
 
+**Gutschein statt Mehrfachabo** · Dani mit Claude
+In den Preisen steht „Gutschein“ mit „Anfragen“ statt „Mehrfachabo“. Klick auf die Zeile öffnet WhatsApp mit „Hallo Rahel, ich möchte gerne einen Gutschein kaufen.“
+
 **Links zum Lokal Gelterkinden** · Dani mit Claude
 In „Wann kann ich Fahrstunden nehmen?“ führen „Nothelferkurs“ und „den VKU“ direkt zum Lokal Gelterkinden auf verkehrsschule-oberbaselbiet.ch (neuer Tab). Die drei Lokal-Links bei „Theorie“ zeigen jetzt auch auf die echte Domain statt auf die Vorschau.
 

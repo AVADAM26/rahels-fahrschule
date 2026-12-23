@@ -27,7 +27,7 @@ Eigene Webseite für Rahel Schaffner, Fahrlehrerin in Gelterkinden BL (Kategorie
 
 ## Gutschein (geplant, Dani 21.12.2026)
 
-Freier Betrag. Gültigkeit klärt Dani mit Rahel. Noch nichts eingebaut, zuerst Rahels Antwort abwarten.
+Freier Betrag. Gültigkeit klärt Dani mit Rahel. Eingebaut ist bisher nur die Zeile „Gutschein“ in den Preisen statt „Mehrfachabo“ (Dani, 23.12.2026): ganze Zeile klickbar, öffnet WhatsApp mit einer Anfrage an Rahel. Ob daraus Variante A oder B wird, hängt von Rahels Antwort ab.
 
 - **Variante A, mit TWINT:** Rahel registriert sich im TWINT Business Portal (mit dem privaten TWINT-Konto geht es nicht). Gebühr laut TWINT 1.35 % plus CHF 0.30 pro Zahlung, keine Fixkosten. Ablauf auf der Seite wie beim Anfrageformular: Gutschein wählen, Angaben eintragen, geht per WhatsApp an Rahel, danach Knopf „Mit TWINT bezahlen“ (Zahlungslink aus dem Portal). Rahel schickt den Gutschein als PDF aus einer Vorlage in ihrem Design. Vollautomatisch (Shop mit Zahlungsanbieter) bewusst nicht, lohnt sich nicht.
 - **Variante B, ohne TWINT:** Gutschein auf der Seite erwähnen und klickbar machen, es öffnet sich ein Fenster, in dem man Rahel um einen Gutschein über einen Betrag bittet. Pflichtfelder Vorname, Name, Handynummer, Betrag, ohne die lässt es sich nicht absenden (Schutz vor Spam).
