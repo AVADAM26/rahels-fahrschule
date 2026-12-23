@@ -4,6 +4,9 @@ Was wann geändert wurde, neueste Einträge oben.
 
 ## 23. Dezember 2026
 
+**Administration gestrichen** · Dani mit Claude
+Die Zeile „Administration“ bei den Preisen ist weg.
+
 **Gutschein statt Mehrfachabo** · Dani mit Claude
 In den Preisen steht „Gutschein“ mit „Anfragen“ statt „Mehrfachabo“. Klick auf die Zeile öffnet WhatsApp mit „Hallo Rahel, ich möchte gerne einen Gutschein kaufen.“
 
