@@ -4,6 +4,9 @@ Was wann geändert wurde, neueste Einträge oben.
 
 ## 23. Dezember 2026
 
+**Links zum Lokal Gelterkinden** · Dani mit Claude
+In „Wann kann ich Fahrstunden nehmen?“ führen „Nothelferkurs“ und „den VKU“ direkt zum Lokal Gelterkinden auf verkehrsschule-oberbaselbiet.ch (neuer Tab).
+
 **Adrians Fotos auf der Seite** · Dani mit Claude
 Hero zeigt Rahel mit dem Auto statt nur das Auto (Computer A7408377 quer, Handy A7408372 hoch). „Über mich“ mit Foto A7408381 neben den Angaben. Alte Autobilder entfernt.
 
