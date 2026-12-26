@@ -1441,7 +1441,13 @@ a.draht:hover .pfeil{ transform:translateX(4px); color:var(--blau-hell); }
     </div>
   </section>
 
-  <hr class="strich">
+  <!-- Test: Cockpit-Fenster -->
+  <div class="fenster" aria-hidden="true">
+    <picture>
+      <source media="(max-width:600px)" srcset="bilder/cockpit-hoch-660.webp">
+      <img src="bilder/cockpit-1600.webp" srcset="bilder/cockpit-1100.webp 1100w, bilder/cockpit-1600.webp 1600w" sizes="max(100vw,134vh)" alt="" decoding="async" fetchpriority="low">
+    </picture>
+  </div>
 
   <!-- ============ Kontakt ============ -->
   <section id="kontakt">

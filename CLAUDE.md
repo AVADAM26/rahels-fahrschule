@@ -38,9 +38,9 @@ Mit Logo und Adrians Fotos auch gestalten: Gutschein-Vorlage, Visitenkarten als 
 
 ## Cockpit-Fenster (Test, Dani 26.12.2026)
 
-- **Testseite `test-cockpit.html`**, Kopie von `index.html` mit drei Cockpit-Fenstern. Die richtige Seite ist unverändert, eingebaut wird erst nach Danis Ja. Danach oder bei einem Nein die Testseite löschen.
-- **Idee:** Man sitzt auf dem Fahrersitz, bei Rahel im Auto. Das Cockpit erscheint nur in 2 bis 3 Fenstern (66 % Bildschirmhöhe, weicher Übergang), nicht als Hintergrund der ganzen Seite. Das Foto steht fest, die Seite läuft darüber (`position:fixed` mit `clip-path`, geht auch auf dem iPhone). Bei „Bewegung reduzieren“ steht es normal im Fenster.
-- **Stellen im Test:** vor Fahrstunden, vor Weg zum Führerausweis, vor Termin buchen. Nicht direkt nach dem Hero, sonst stehen zwei Autofotos untereinander.
+- **Testseite `test-cockpit.html`**, Kopie von `index.html` mit vier Cockpit-Fenstern. Die richtige Seite ist unverändert, eingebaut wird erst nach Danis Ja. Danach oder bei einem Nein die Testseite löschen.
+- **Idee:** Man sitzt auf dem Fahrersitz, bei Rahel im Auto. Das Cockpit erscheint nur in einzelnen Fenstern (66 % Bildschirmhöhe, weicher Übergang), nicht als Hintergrund der ganzen Seite. Das Foto steht fest, die Seite läuft darüber (`position:fixed` mit `clip-path`, geht auch auf dem iPhone). Bei „Bewegung reduzieren“ steht es normal im Fenster.
+- **Stellen im Test:** vor Fahrstunden, vor Weg zum Führerausweis, vor Termin buchen, vor Kontakt (viertes auf Danis Wunsch, 26.12.2026, ihm gefällt es, Rahel muss noch zustimmen). Nicht direkt nach dem Hero, sonst stehen zwei Autofotos untereinander.
 - **Foto** von Rahel (nur 1600 × 1200, Original in voller Grösse fehlt noch). Aussicht unscharf, Warnlampen, Kilometerstand und Radiosender entfernt. `bilder/cockpit-*.webp`, fürs Handy hochkant.
 - **Autotür-Intro ist gestrichen** (Dani, 26.12.2026). Der alte Code steht in Commit `9c02736`.
 
