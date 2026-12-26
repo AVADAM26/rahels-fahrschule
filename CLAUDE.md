@@ -22,7 +22,7 @@ Eigene Webseite für Rahel Schaffner, Fahrlehrerin in Gelterkinden BL (Kategorie
 - **Theorie:** Links zu den drei Theorielokalen der Verkehrsschule, **Gelterkinden zuerst**, Sprung direkt zur Terminauswahl des Lokals (`https://verkehrsschule-oberbaselbiet.ch/#lokal-<id>`, echte Domain seit 23.12.2026, vorher die Vorschau auf GitHub). Die IDs an den Lokal-Karten gibt es dort seit 1.12.2026. In der Frage „Wann kann ich Fahrstunden nehmen?“ zeigen „Nothelferkurs“ und „den VKU“ ebenfalls aufs Lokal Gelterkinden (Dani, 23.12.2026).
 - **Hell/Dunkel:** Am Computer und Laptop (ab 1024 px) richtet sich die Seite automatisch nach dem Gerät, ohne Schalter. Auf Handy und Tablet (bis 1023 px) gibt es zusätzlich einen Schalter, die Wahl wird gemerkt. Gilt auch für Impressum und Datenschutz.
 - **Abstände zwischen Knöpfen symmetrisch:** gleicher Abstand waagrecht und senkrecht (`gap` in einer Knopfreihe, nie nur `column-gap`), gleiches Innenpolster links und rechts, auch mit Icon. Bei jeder neuen Knopfgruppe prüfen. Auch die Abstände rund um Knopfreihen gleich halten (im Hero: Knöpfe bis Foto = `--hero-abstand`, Text bis Knöpfe bewusst etwa 15 % näher, damit Text und Knöpfe zusammengehören). (Rahel ist das bei Garden Park aufgefallen.)
-- **Fotos:** Von Adrian, 20.12.2026, Originale auf `E:\Claude\Projekte\Rahels Fahrschule\Fotos Adi`. Dani hat zwei umbenannt: 1A = A7408377, 1B = A7408379. Hero am Computer 1A (Daumen hoch, Hand zum Logo, sie lacht von innen heraus), quer 3:2 (`bilder/hero-*.webp`). Auf dem Handy bis 600 px A7408372, Hochformat, beide Hände zum Logo, 4:5 (`bilder/hero-hoch-*.webp`). „Über mich“ 1B, unten rund 17 % Gras weg, damit es 4:5 ist (`bilder/rahel-*.webp`), am Computer links neben den Angaben, auf dem Handy darüber (Dani, 23.12.2026). Vorgemerkt: A7408364 als Facebook-Titelbild. Cockpit und Fahrertür ohne Rahel fehlen, Rahel macht sie selbst.
+- **Fotos:** Von Adrian, 20.12.2026, Originale auf `E:\Claude\Projekte\Rahels Fahrschule\Fotos Adi`. Dani hat zwei umbenannt: 1A = A7408377, 1B = A7408379. Hero am Computer 1A (Daumen hoch, Hand zum Logo, sie lacht von innen heraus), quer 3:2 (`bilder/hero-*.webp`). Auf dem Handy bis 600 px A7408372, Hochformat, beide Hände zum Logo, 4:5 (`bilder/hero-hoch-*.webp`). „Über mich“ 1B, unten rund 17 % Gras weg, damit es 4:5 ist (`bilder/rahel-*.webp`), am Computer links neben den Angaben, auf dem Handy darüber (Dani, 23.12.2026). Vorgemerkt: A7408364 als Facebook-Titelbild. Cockpitfoto kam von Rahel (26.12.2026).
 - **Logo:** Rahels echtes Logo (Vektor-PDF von Rahel, 1.12.2026, in `logo/`). Auf der Seite einmal als SVG-Symbol `#rf-logo` oben im HTML, verwendet im Kopf, im Hero und im Fuss. Schreibschrift und Rand passen sich an: dunkel weisse Schrift wie auf dem Auto, hell schwarze Schrift wie auf Rahels Bild. Farben des Logos (Grau, Blau `#3871C1`) nicht verändern. Auf allen Geräten ist das kleine Logo oben unsichtbar, bis man am grossen Logo vorbeigescrollt hat, dann blendet es mit dem Scrollen mit ein: Start, sobald die Oberkante des grossen Logos unter der Kopfzeile verschwindet, kurz vor Schluss rund 90 %, voll, wenn das grosse Logo ganz dahinter ist. Das grosse Logo im Hero ist zugleich die Hauptüberschrift (h1), einen Titel „Fahren lernen. Bei Rahel.“ gibt es nicht mehr (Dani: das Logo sagt alles). Menü in der Kopfzeile mit viel Luft zwischen den Punkten.
 
 ## Gutschein (geplant, Dani 21.12.2026)
@@ -36,10 +36,13 @@ Freier Betrag. Gültigkeit klärt Dani mit Rahel. Eingebaut ist bisher nur die Z
 
 Mit Logo und Adrians Fotos auch gestalten: Gutschein-Vorlage, Visitenkarten als Vektor und Vektor-PDF (druckfertig), Profilbild und Titelbild für Rahels Facebook-Seite in den Grössen, die Facebook verlangt. Alles einheitlich mit der Webseite.
 
-## Geplant, nur wenn Adrians Fotos kommen (20.12.2026)
+## Cockpit-Fenster (Test, Dani 26.12.2026)
 
-- **Cockpit als fester Hintergrund** der ganzen Seite (Foto vom Cockpit des Ford Puma, ca. 60 Grad vom Beifahrersitz). Über den Abschnitten ein Schleier (hell bzw. dunkel), damit die Texte lesbar bleiben. An **drei Stellen ein „Fenster“ ohne Schleier**, etwa eine halbe bis zwei Drittel Bildschirmhöhe, mit weichem Übergang: nach dem Hero, vor dem Weg zum Führerausweis, vor Termin buchen. Querformat für Computer, Hochformat fürs Handy. Kommen keine passenden Fotos, bleibt es weg (Dani, 1.12.2026).
-- **Autotür-Intro** (am 4.12.2026 wieder entfernt, Dani): Beim ersten Besuch pro Sitzung füllt ein Foto der Fahrertür den Bildschirm mit „Willkommen auf meiner Webseite“, nach gut 2 Sekunden oder bei Klick/Scrollen/Tippen schwingt die Tür auf (Scharnier vorne), „Überspringen“ oben rechts, nicht bei „Bewegung reduzieren“ und nicht bei Sprung auf einen Abschnitt. Der fertige Code steht in Commit `9c02736`, wieder einbauen sobald Adrians Foto der Fahrertür (seitlich, Logo in der Mitte) da ist.
+- **Testseite `test-cockpit.html`**, Kopie von `index.html` mit drei Cockpit-Fenstern. Die richtige Seite ist unverändert, eingebaut wird erst nach Danis Ja. Danach oder bei einem Nein die Testseite löschen.
+- **Idee:** Man sitzt auf dem Fahrersitz, bei Rahel im Auto. Das Cockpit erscheint nur in 2 bis 3 Fenstern (66 % Bildschirmhöhe, weicher Übergang), nicht als Hintergrund der ganzen Seite. Das Foto steht fest, die Seite läuft darüber (`position:fixed` mit `clip-path`, geht auch auf dem iPhone). Bei „Bewegung reduzieren“ steht es normal im Fenster.
+- **Stellen im Test:** vor Fahrstunden, vor Weg zum Führerausweis, vor Termin buchen. Nicht direkt nach dem Hero, sonst stehen zwei Autofotos untereinander.
+- **Foto** von Rahel (nur 1600 × 1200, Original in voller Grösse fehlt noch). Aussicht unscharf, Warnlampen, Kilometerstand und Radiosender entfernt. `bilder/cockpit-*.webp`, fürs Handy hochkant.
+- **Autotür-Intro ist gestrichen** (Dani, 26.12.2026). Der alte Code steht in Commit `9c02736`.
 
 ## Preise und Domain
 
@@ -64,6 +67,7 @@ Rahel soll als Mensch sichtbar werden, sympathisch und unkompliziert, nicht als 
 
 ```
 index.html        die ganze Seite, CSS und Skript inline
+test-cockpit.html Testseite mit Cockpit-Fenstern, nicht verlinkt
 impressum.html    Impressum
 datenschutz.html  Datenschutz (muss angepasst werden, sobald Cal.com läuft)
 assets/seite.css  Stil der Rechtsseiten

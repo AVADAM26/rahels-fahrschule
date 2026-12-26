@@ -2,6 +2,11 @@
 
 Was wann geändert wurde, neueste Einträge oben.
 
+## 26. Dezember 2026
+
+**Testseite mit Cockpit-Fenstern** · Dani mit Claude
+`test-cockpit.html` mit drei Fenstern, in denen man auf dem Fahrersitz sitzt. `index.html` unverändert. Das Autotür-Intro ist gestrichen.
+
 ## 23. Dezember 2026
 
 **Domain steht fest** · Dani mit Claude
