@@ -36,6 +36,8 @@ Freier Betrag. Gültigkeit klärt Dani mit Rahel. Eingebaut ist bisher nur die Z
 
 Mit Logo und Adrians Fotos auch gestalten: Gutschein-Vorlage, Visitenkarten als Vektor und Vektor-PDF (druckfertig), Profilbild und Titelbild für Rahels Facebook-Seite in den Grössen, die Facebook verlangt. Alles einheitlich mit der Webseite.
 
+- **Visitenkarte, vorgemerkt, noch nicht ändern** (Dani, 29.12.2026): Der QR-Code auf der Rückseite soll auf Rahels Seite zeigen (`https://rahelsfahrschule.ch`) statt auf die Verkehrsschule. Erst auf Danis Zeichen anpassen. Die Druckdateien auf E: haben noch den alten Code, so nicht drucken.
+
 ## Cockpit-Fenster (Test, Dani 26.12.2026)
 
 - **Testseite `test-cockpit.html`**, Kopie von `index.html` mit vier Cockpit-Fenstern. Die richtige Seite ist unverändert, eingebaut wird erst nach Danis Ja. Danach oder bei einem Nein die Testseite löschen.
