@@ -2,6 +2,11 @@
 
 Was wann geändert wurde, neueste Einträge oben.
 
+## 29. Dezember 2026
+
+**Angaben von Rahel eingetragen** · Dani mit Claude
+Preise: Administration und Versicherungskosten einmalig CHF 100.00, Absagen bis 24 Stunden vorher, Prüfungsfahrt gestrichen. Frage zum Absagen beantwortet. Über mich: Ausbildung gestrichen, Fahrlehrerin seit September 2024. Formular in der Ich-Form. Kein „folgt“ mehr auf der Seite. Auch in `test-cockpit.html`.
+
 ## 26. Dezember 2026
 
 **Testseite mit Cockpit-Fenstern** · Dani mit Claude

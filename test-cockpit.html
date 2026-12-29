@@ -457,6 +457,8 @@ p{ margin:0; }
 .preis dt,.faktum dt,.preis dd,.faktum dd{ min-width:0; overflow-wrap:break-word; }
 .preis dt,.faktum dt{ font-weight:500; font-size:clamp(1.05rem,2.2vw,1.25rem); letter-spacing:-.015em; }
 .preis dd,.faktum dd{ margin:0; color:var(--grau); font-size:1rem; text-align:right; }
+/* Handy: lange Zeilen bleiben zweispaltig, Preis immer rechts */
+@media (max-width:600px){ .preis{ flex-wrap:nowrap; } .preis dt{ flex:1 1 auto; } .preis dd{ flex:0 1 auto; max-width:58%; } .preis dd.zahl{ flex:none; white-space:nowrap; } }
 .preis-anfrage{ position:relative; }
 .preis-anfrage a{ display:inline-flex; align-items:center; gap:.45rem; color:var(--blau-hell); font-weight:600; text-decoration:none; }
 .preis-anfrage a svg{ width:1.05em; height:1.05em; flex:none; }
@@ -982,9 +984,9 @@ a.draht:hover .pfeil{ transform:translateX(4px); color:var(--blau-hell); }
           <summary>Wie bezahle ich?</summary>
           <div class="klappe-inhalt">Bar und TWINT geht beides.</div>
         </details>
-        <details class="klappe" open>
+        <details class="klappe">
           <summary>Was gilt, wenn ich absagen muss?</summary>
-          <div class="klappe-inhalt"><span class="offen">folgt</span></div>
+          <div class="klappe-inhalt">Bis 24 Stunden vor der Fahrstunde, sonst wird der volle Betrag verrechnet.</div>
         </details>
       </div>
     </div>
@@ -1168,13 +1170,8 @@ a.draht:hover .pfeil{ transform:translateX(4px); color:var(--blau-hell); }
         <h2>Preise.</h2>
       </div>
 
-      <!-- TODO Rahel: Alle Betraege fehlen. Dazu klaeren, welche Zeilen es
-           ueberhaupt gibt. Was nicht existiert, wird geloescht, nicht mit
-           "auf Anfrage" gefuellt. Bei Fahrlektion und Abo gehoert die Dauer
-           bzw. die Anzahl Lektionen in den Titel, sonst ist der Preis nicht
-           vergleichbar. -->
       <dl class="preise">
-        <!-- Preise von Rahel über Dani, 1.12.2026 -->
+        <!-- Preise von Rahel über Dani, 1.12.2026, Administration und Absagen 29.12.2026 -->
         <div class="preis">
           <dt>Einzellektion, 45 Minuten</dt>
           <dd class="zahl">CHF 90.00</dd>
@@ -1197,12 +1194,12 @@ a.draht:hover .pfeil{ transform:translateX(4px); color:var(--blau-hell); }
           <dd class="zahl">CHF 190.00</dd>
         </div>
         <div class="preis">
-          <dt>Prüfungsfahrt mit meinem Auto</dt>
-          <dd><span class="offen">folgt</span></dd>
+          <dt>Administration und Versicherungskosten, einmalig</dt>
+          <dd class="zahl">CHF 100.00</dd>
         </div>
         <div class="preis">
           <dt>Absagen einer Lektion</dt>
-          <dd><span class="offen">folgt</span></dd>
+          <dd>Bis 24 Stunden vorher, sonst wird der Termin voll verrechnet</dd>
         </div>
       </dl>
     </div>
@@ -1218,8 +1215,7 @@ a.draht:hover .pfeil{ transform:translateX(4px); color:var(--blau-hell); }
       <!-- Die vier ausgefuellten Zeilen stammen aus der Fahrlehrerliste des
            Kantons Basel-Landschaft, Stand 07.08.2026. Nichts davon ist
            geschaetzt.
-           TODO Rahel: Ausbildung und Berufsjahre fehlen. Wenn sie dazu nichts
-           sagen will, beide Zeilen loeschen statt ungefaehr fuellen. -->
+           Fahrlehrerin seit September 2024 (Rahel ueber Dani, 29.12.2026). -->
       <div class="ueber-raster">
         <figure class="bild">
           <img src="bilder/rahel-800.webp" srcset="bilder/rahel-480.webp 480w, bilder/rahel-800.webp 800w"
@@ -1231,8 +1227,7 @@ a.draht:hover .pfeil{ transform:translateX(4px); color:var(--blau-hell); }
           <div class="faktum"><dt>Fahrlehrerin</dt><dd>Kategorie B</dd></div>
           <div class="faktum"><dt>Zusatzberechtigung</dt><dd>Verkehrskunde&nbsp;VKU</dd></div>
           <div class="faktum"><dt>Eingetragen</dt><dd>Fahrlehrerliste Kanton BL</dd></div>
-          <div class="faktum"><dt>Ausbildung</dt><dd><span class="offen">folgt</span></dd></div>
-          <div class="faktum"><dt>Fahrlehrerin seit</dt><dd><span class="offen">folgt</span></dd></div>
+          <div class="faktum"><dt>Fahrlehrerin seit</dt><dd>September 2024</dd></div>
         </dl>
       </div>
 
@@ -1332,7 +1327,7 @@ a.draht:hover .pfeil{ transform:translateX(4px); color:var(--blau-hell); }
           <legend>Noch etwas</legend>
           <label class="feld">
             <span class="versteckt">Nachricht</span>
-            <textarea name="text" placeholder="Hast du schon den Lernfahrausweis? Etwas, das sie wissen sollte?"></textarea>
+            <textarea name="text" placeholder="Hast du schon den Lernfahrausweis? Etwas, das ich wissen sollte?"></textarea>
           </label>
         </fieldset>
 
