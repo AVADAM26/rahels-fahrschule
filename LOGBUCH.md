@@ -2,6 +2,11 @@
 
 Was wann geändert wurde, neueste Einträge oben.
 
+## 31. Dezember 2026
+
+**Angaben für den Kalender** · Dani mit Claude
+Rahel hat ihr Konto bei Cal.com. Zeiten, Pause und Vorlauf stehen in `BUCHUNG.md`. An der Seite noch nichts geändert.
+
 ## 29. Dezember 2026
 
 **Angaben von Rahel eingetragen** · Dani mit Claude

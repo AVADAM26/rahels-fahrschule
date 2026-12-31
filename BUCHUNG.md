@@ -2,6 +2,15 @@
 
 Die Seite nutzt Cal.com (Gratis-Plan). Cal.com schaut in Rahels Apple-Kalender (iCloud), zeigt nur freie Zeiten und trägt jede Buchung dort ein. So gibt es keine Doppeltermine, auch wenn Rahel private Termine direkt im iPhone einträgt.
 
+## Angaben von Rahel (31.12.2026)
+
+- Benutzername bei Cal.com: `rahelsfahrschule`, Konto besteht. Auf der Seite noch nicht eingetragen, zuerst müssen die zwei Terminarten stehen.
+- Montag bis Freitag ab 14.00 Uhr, Samstag den ganzen Tag. Genaue Endzeiten fehlen noch.
+- 30 Minuten Pause zwischen zwei Fahrstunden. In Cal.com nur „After event: 30 minutes“, nicht auch noch vorher, sonst können es 60 werden.
+- Buchen bis 48 Stunden vorher („Minimum notice“).
+- So weit im Voraus wie möglich, also „Limit future bookings“ aus.
+- Die zwei Vorlagen von Cal.com (15 und 30 Minuten) ausschalten oder löschen, sie sind sonst öffentlich buchbar.
+
 ## Was Rahel braucht
 
 - Ihre Apple-ID mit Zwei-Faktor-Authentifizierung (ist bei fast allen schon an).
